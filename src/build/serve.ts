@@ -1,11 +1,17 @@
 import { readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { extname, join, normalize } from "node:path";
+import { parseArgs } from "node:util";
 
 /** A tiny static server for `npm run preview`. Not used in production. */
 
 const ROOT = join(process.cwd(), "dist");
-const PORT = 4321;
+const DEFAULT_PORT = "4321";
+const MAX_PORT = 65_535;
+const { values } = parseArgs({
+  options: { port: { type: "string", default: DEFAULT_PORT } },
+});
+const port = Number(values.port);
 const TYPES: Readonly<Record<string, string>> = {
   ".html": "text/html; charset=utf-8",
   ".css": "text/css",
@@ -25,7 +31,7 @@ const fileFor = (url: string): string => {
   return path.endsWith("/") ? join(file, "index.html") : file;
 };
 
-createServer((request, response) => {
+const server = createServer((request, response) => {
   const file = fileFor(request.url ?? "/");
   readFile(file.startsWith(ROOT) ? file : join(ROOT, "404.html"))
     .then((body) => {
@@ -39,6 +45,21 @@ createServer((request, response) => {
       response.writeHead(404, { "content-type": TYPES[".html"] });
       response.end(await readFile(join(ROOT, "404.html")));
     });
-}).listen(PORT, () => {
-  console.log(`Preview at http://localhost:${String(PORT)}/`);
 });
+
+server.on("error", (error: NodeJS.ErrnoException) => {
+  if (error.code !== "EADDRINUSE") throw error;
+  console.error(
+    `Port ${String(port)} is already in use. Choose a free port with npm run preview -- --port <port>.`,
+  );
+  process.exitCode = 1;
+});
+
+if (/^\d+$/u.test(values.port) && port >= 1 && port <= MAX_PORT) {
+  server.listen(port, () => {
+    console.log(`Preview at http://localhost:${String(port)}/`);
+  });
+} else {
+  console.error(`Choose a preview port between 1 and ${String(MAX_PORT)}.`);
+  process.exitCode = 1;
+}
