@@ -11,67 +11,79 @@ order: 5
 - Sit down, cross-legged if you can.
 - Drink slowly, without gulping.
 - Drink when you are thirsty, and a little more than you need.
-- Don't drink for about 30 minutes before and after a meal.
+- Don't drink during a meal.
+
+Most of what follows is in Sadhguru's own words.
 
 ## How to store water
 
-Today many people have moved to plastic bottles and plastic purifiers, but traditionally water was kept like this:
+> You need to take sufficient care of the water that you consume – not just in terms of its physical purity, it being bacteria-free and so on, but in terms of how you keep the water and how you approach it.
+>
+> Today, many people have shifted to plastic bottles and plastic purifier machines, but traditionally, people would wash the copper vessel in the night with a little tamarind and turmeric, smear sacred ash on it, then fill it with water, put a flower on top of it, light a lamp next to it, and go to bed; the next morning, they drink from that. This water will behave wonderfully within you.
+>
+> – Sadhguru
 
-1. At night, wash a copper vessel with a little tamarind and turmeric.
-2. Smear sacred ash on it.
-3. Fill it with water.
-4. Put a flower on top.
-5. Light a lamp next to it, and go to bed.
-
-The next morning, drink from that vessel. This water will behave wonderfully within you. Any copper vessel will do.
+Any copper vessel will do.
 
 ## Treat water with reverence
 
-Traditionally, in the East, no one drinks water without first bowing down to it, because how water behaves depends on how you treat it.
-
-Spend just one moment in gratitude and reverence before you drink, because this is the material you make your life with. You cannot survive without it, so you bow down to whatever is the basis of your survival.
+> Traditionally, in the East no one drinks water without first bowing down to it because how the water behaves depends on how you treat it.
+>
+> Just spend one moment of gratitude and reverence before you consume water, because this is the material with which you are making your life. The fact is that you cannot survive without it. So you bow down to whatever is the basis of your survival.
+>
+> – Sadhguru
 
 ## Drink from your hands
 
-The best way to drink water is from your own hands. If that is not possible, and someone gives you water in a metal tumbler, hold it with both hands as you drink. Villagers in India still drink this way. Touch the water first and give it a moment before you drink; then it behaves differently.
+> The best way to drink water is with your own hands. If that is not possible, if someone gives water to you in a metal tumbler, you always hold it with both your hands and drink it. Have you seen this? Indian villagers still do it like that. It is important that before you drink water, you touch it first, allow that much time and then drink it. Then it behaves differently.
+>
+> – Sadhguru
 
 ## Drink it at the right temperature
 
-If you are on the path of inner transformation, drink only water that is within four degrees of your body temperature: roughly 32–40°C.
+> In the Yogic culture, if you are on the path of inner transformation and want to transform your system to another dimension of possibility, then you only drink water which is within four degrees of your body temperature. That is, your normal body temperature is somewhere around thirty-seven degrees centigrade, so you can drink water between thirty-three and forty-one degrees.
+>
+> – Sadhguru
+
+In practice: warm, not hot, and never iced.
 
 ## How much to drink
 
-**If you are not thirsty, you don't need to drink.** If you drink a lot in one go, the body decides how much to absorb and how much to throw out. But if you keep sipping all through the day, the body is deceived and tends to absorb more water than it should.
+> If you do not feel thirsty and do not drink water, you will be fine. Nowadays people are carrying a bottle and sipping continuously because the marketing machines have done this to them. When you drink excessive water, especially in small sips, the body absorbs it. If you drink lots of water in one go, the body will decide how much to absorb and how much to throw out. But if you keep sipping throughout the day, the body gets deceived and tends to absorb more water than it should.
+>
+> When you feel thirsty, you must drink water. Just to ensure that you are drinking enough, drink ten percent more than what you actually need. If you are not the kind who is carrying a water bottle with you every minute of the day, then it is good to drink a little extra water.
+>
+> – Sadhguru
 
-**When you are thirsty, drink.** Ignoring thirst harms the system. When the body asks for water, give it water within twenty minutes, or half an hour at the most, and the body will choose how much to take and how much to reject. To be sure you drink enough, drink about ten percent more than you feel you need. This matters especially if you don't carry a water bottle with you all day.
+> When the body indicates you need water, you must give it water within twenty minutes or at the most half an hour. The body will choose how much to take and how much to reject.
+>
+> – Sadhguru
 
-## Drink slowly
-
-Drink in one sitting rather than sipping all day, but drink slowly and without gulping. It is best to sit cross-legged.
+Drink slowly, without gulping, and sit down to drink, cross-legged if you can.
 
 ## Eat your water
 
-Your food should be at least seventy percent water. Food with very little water sits in the stomach like concrete, and eating dry food and then drinking water does not fix this. The water content of your food should be at least the same as that of your own body. This is why vegetables and fruit need to be part of your diet.
+> Your food must have a minimum of seventy percent water content. If you eat food with very low water content, it goes and gets stuck in your stomach like concrete. If you eat dry food and then drink water, it does not work. When you consume food, it must be at least level with the percentage of water content in your own body. This is why vegetables and fruits must be a part of your diet.
+>
+> – Sadhguru
 
 If you eat dried fruit and nuts, soak them overnight.
 
 ## Don't drink with your meal
 
-It is better to drink 20–40 minutes before or after a meal, not during it. Water with food dilutes the stomach acids, which makes it harder for the stomach to digest food and keep it clean.
+It is better to drink a little before a meal or some time after it, not during it. If you eat very dry food, such as a burger or dried fruit, you will of course want to drink. After fruit or other food rich in water, you will notice that you don't feel like drinking.
 
-If you eat very dry food, such as a burger or dried fruit, you will of course want to drink. But after fruit or other food rich in water, you will notice that you don't feel like drinking.
-
-## Choose water over other drinks
-
-The body uses water to clear out toxins, and clean water does this best. So drink plain water rather than tea, coffee, fizzy drinks and other more interesting drinks.
+For everyday drinking, plain clean water is better than tea, coffee or fizzy drinks.
 
 ## Let tap water rest
 
-Don't drink water straight from the tap. Sadhguru says that when water is forcefully pumped through pipes with many bends, a large part of it turns poisonous in its molecular structure. Left to stand in a glass for about 20 minutes, it naturally undoes this. So store your water as described above, or at least let it stand for a while.
+Don't drink water straight from the tap. Sadhguru explains:
 
-## Mineral water
+> If water is being violently pumped and is travelling to your house through many turns in lead or plastic pipes, with all these bends and turns, much negativity happens to the water. But while water has memory, it also has a way of unfolding itself back into its original state. If you just leave this tap water undisturbed for an hour, the negativity will undo itself.
+>
+> – Sadhguru
 
-Some Hatha Yoga teachers advise drinking mineral water only once or twice a month, or less. Taken rarely, good mineral water has a good influence on the system, but drinking it all the time may not suit the body. The minerals in water are also not in a form the body can easily absorb; [A balanced diet](../balanced-diet/) explains more about minerals.
+So store your water as described above, or at least let it stand for an hour.
 
 ## Jeevarasam
 
@@ -79,4 +91,5 @@ Jeevarasam is a small oval container of burnished metal with a copper serpent co
 
 ## Further reading
 
-- [How to store and drink water the right way](https://isha.sadhguru.org/us/en/wisdom/article/how-to-store-drink-water-at-home), Isha
+- [How to Store and Drink Water the Right Way](https://isha.sadhguru.org/us/en/wisdom/article/how-to-store-drink-water-at-home)
+- [Detox with Copper](https://innerengineering.sadhguru.org/online/blog/detox-with-copper) (Inner Engineering blog)

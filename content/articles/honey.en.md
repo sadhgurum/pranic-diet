@@ -1,26 +1,49 @@
 ---
 title: Honey: how to take it
-summary: Why honey is valued in the yogic diet, how to take it, and the few things to avoid.
+summary: How honey acts on the body in Sadhguru's words, how to take it, and the few things to avoid.
 order: 8
 ---
 
-Honey is one of the best foods you can eat. Today scientists widely recognise its benefits for health, and in the yogic tradition it is valued because it acts not only on the physical body but also on your energy system. It is one of the [pranic foods](../pranic-food/).
+Honey is one of the [pranic foods](../pranic-food/). How you take it matters:
+
+> Honey is a substance whose chemical composition is very close to that of human blood, and it has a different impact on the system depending on whether you consume it raw, with cold water, or in warm water.
+>
+> – Sadhguru
 
 ## Before you start
 
-- **Never cook honey or add it to boiling water.** Heated this way, honey can turn poisonous. Mix it with tepid or warm water instead.
+- **Never cook honey or put it in boiling water.** Isha's guidance is that cooking makes honey poisonous. Stir it into tepid or warm water instead, and add it to a dish only once the dish has cooled.
 - **Do not give honey to children under one year old.**
+- **If you have diabetes,** take the same care with honey as with white sugar: both raise blood sugar.
 
-## How you take it matters
+## Honey in warm water every day
 
-The way you take honey changes how it acts on the body:
+> Honey is good against anemia. If you consume a little bit of honey in warm water on a daily basis, you will see, the red blood cell count will gradually go up. Once there is more oxygen in the blood, you will feel a burst of energy. Suddenly, everything will be more active – rejuvenation and cell renewal will go up, and the level of inertia in your body and mind will go down.
+>
+> – Sadhguru
 
-- **In boiling water** it turns poisonous.
-- **With cold water** it can add weight to the body.
-- **With lukewarm water** before your yoga practice, it can be beneficial. Honey brings balance to the blood chemistry and circulation, which matters for anyone practising yoga, since the aim is to bring equanimity to the whole system.
+On blood pressure, he says:
 
-## Honey every day
+> If you are among those who tend to get dizzy when you stand up quickly, you may have low blood pressure. Low blood pressure means not enough blood, but most importantly, not enough oxygen reaches the brain. If you feel dizzy when you put your head down, it could be because you have high blood pressure. Either because of high blood pressure or due to lack of oxygen you feel dizzy.
+>
+> Consuming honey evens out these imbalances.
+>
+> – Sadhguru
 
-Taking honey daily gives a burst of energy and reduces inertia in the body and mind. It can make you more dynamic and vibrant, and bring stability and alertness to the mind.
+## Honey and yoga
 
-Honey is traditionally considered especially good for people with anaemia or blood-pressure problems.
+> For people who are doing yogic practices, it is especially good to consume honey. For a yoga practitioner, who is pushing the body in certain ways, keeping the circulatory system and the blood chemistry in balance is essential. Regular consumption of honey brings that balance and makes you more vibrant. We want to consume it in warm water because we want the system to open up.
+>
+> – Sadhguru
+
+Yoga is practised on an empty stomach, but honey in tepid water is the exception:
+
+> But if you are doing yoga for four, five hours continuously, it is all right to lace the water that you drink with a small spoon of honey. We want the water to be tepid because if you drink cold water, the body has to warm it up, which results in a loss of energy.
+>
+> – Sadhguru
+
+## Further reading
+
+- [The Benefits of Honey](https://web.archive.org/web/20211027035013/https://isha.sadhguru.org/global/en/wisdom/article/is-honey-good-for-you) (archived copy of the Isha article)
+- [4 Foods to Avoid for a Healthy Lifestyle](https://isha.sadhguru.org/en/blog/article/foods-you-should-avoid-in-2020)
+- [Why An Empty Stomach is Essential for Hatha Yoga Practice](https://isha.sadhguru.org/en/wisdom/article/empty-stomach-for-hata-yoga)

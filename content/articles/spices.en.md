@@ -8,7 +8,7 @@ order: 11
 
 How do you make a plain dish appealing? Give it all six tastes: **salty, sweet, sour, bitter, astringent and pungent**.
 
-In the Vedic tradition a main meal is meant to contain all six. When they come together in harmony, the meal feels complete. Taste is closely tied to emotion, which is why sometimes you crave chocolate and at other times something sharp like horseradish. A craving can also be the body asking for something it lacks.
+In Indian cooking a main meal traditionally includes all six. When they come together in harmony, the meal feels complete.
 
 Take a vegetarian pilaf. What turns plain rice into a dish people love? Look at what goes into it:
 
@@ -54,7 +54,13 @@ One more all-purpose sauce:
 
 As you can see, a sauce carries almost all the tastes, and the vegetables and fruit add the rest.
 
-Garlic, which is both pungent and bitter, makes almost any dish more appetising, and many cooks rely on it. It is, however, a negative-pranic food (see [Pranic food](../pranic-food/)), and so is asafoetida, which is often suggested in its place. Ginger, black pepper, lemon and fresh herbs will give a dish plenty of life without them.
+Garlic, which is both pungent and bitter, makes almost any dish more appetising, and many cooks rely on it. Asafoetida is often suggested in its place. In the yogic view, though, both take energy away (see [Pranic food](../pranic-food/)):
+
+> The negative pranic foods are garlic, onion, asafetida, chili, brinjal (eggplant), coffee, tea, alcohol, and all other nervous stimulants and intoxicants.
+>
+> – Sadhguru
+
+Ginger, black pepper, lemon and fresh herbs will give a dish plenty of life without them.
 
 Spices are the easiest way to make a dish richer. Just do not use food to fill an emotional gap: work you love matters far more than what is on your plate.
 
@@ -169,7 +175,7 @@ Some everyday seasonings are worth replacing: refined white sugar, table salt, v
 
 ### Sugar
 
-Honey is a good replacement: it tastes better and is kinder to the body. Stir it into warm food rather than boiling hot food. Jaggery is another good option. If honey does not suit you, try agave, date or grape syrup.
+Honey is a good replacement: it tastes better and is kinder to the body. Stir it into warm food, never into boiling hot food, and do not cook it (see [Honey](../honey/)). Jaggery is another good option. If honey does not suit you, try agave, date or grape syrup.
 
 Much of the "brown cane sugar" in shops is ordinary refined sugar with molasses added. Genuine unrefined cane sugar is dense, dark brown, lumpy and fragrant. Even so, it is still sugar.
 
@@ -224,3 +230,7 @@ Dark flaxseed butter (urbech) mixed with honey.
 ### Mayonnaise
 
 Blend sunflower seeds with water, salt and lemon juice.
+
+## Further reading
+
+- [What Are the Best Foods to Increase Your Energy Level and What to Avoid?](https://isha.sadhguru.org/magazine/forest-flower/2021/10/health-what-are-the-best-foods-to-increase-your-energy-level-and-what-to-avoid.html) (Isha Forest Flower)

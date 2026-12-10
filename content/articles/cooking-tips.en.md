@@ -43,7 +43,17 @@ For pleasure, choose whatever suits your taste and budget: pine nut, sesame, wal
 
 ## A word on fasting
 
-**Ekadashi**, the eleventh day after the new moon and after the full moon, is traditionally a day for fasting or eating very lightly. It is a good day to give both body and mind a rest. If going without food is too much for you, you can eat only fruit that day. Fast gently, and do not force it.
+**Ekadashi** is traditionally a day for fasting or eating very lightly.
+
+> Ekadashi is the 11th day after the full moon and the 11th day after the new moon.
+>
+> – Sadhguru
+
+Fast gently, and do not force it. Sadhguru says:
+
+> It may not be a good thing for everyone to fast, but it has many benefits if it is done with proper understanding. Finding the right situation for the system and taking off food at that time will be a good thing to do. If you are unable to go without food, if your activity levels are such and you do not have the necessary sadhana to support you, then you could go on a fruit diet, which is light on the stomach so that your inner doors will open. Forceful denial of food is not the point. The point is to make everything into a conscious process.
+>
+> – Sadhguru
 
 The yogic tradition also has deeper cleansing practices, such as _shankha prakshalana_, cleansing the whole digestive tract with salt water. It is not something to learn from a web page: if you are interested, learn it from an experienced teacher. It is not suitable:
 
@@ -54,3 +64,7 @@ The yogic tradition also has deeper cleansing practices, such as _shankha praksh
 - soon after a longer fast: wait at least a week after a three-day fast, and at least a month after a week-long fast
 
 These notes come from practical experience, not medical advice. You alone are responsible for what you do with your body. If you have a health condition, ask your doctor first.
+
+## Further reading
+
+- [Ekadashi Fasting Explained + 7 Ekadashi Recipes](https://isha.sadhguru.org/en/wisdom/article/what-is-ekadashi-why-to-fast-on-ekadashi)

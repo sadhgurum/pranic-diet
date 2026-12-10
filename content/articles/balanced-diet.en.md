@@ -8,13 +8,19 @@ When people move to a vegetarian or vegan diet, the same worries come up. Will I
 
 ## Carbohydrates and fats
 
-In yoga, food is not usually described in terms of fats, carbohydrates and proteins, and there is little need to worry about these proportions. Some people eat almost no carbohydrates, others live mostly on fruit and eat a great deal of them.
+Yoga looks at food in a different way:
+
+> In Yoga, we do not look at food in terms of proteins, vitamins, and minerals. Instead, it is categorized in terms of positive pranic, negative pranic and zero pranic.
+>
+> – Sadhguru
+
+[Pranic food](../pranic-food/) explains these groups. As for the proportions of fats, carbohydrates and proteins, there is little need to worry about them. Some people eat almost no carbohydrates, others live mostly on fruit and eat a great deal of them.
 
 What deserves more attention is whether you get enough vitamins and minerals. Yet people often count their macronutrients carefully and overlook the micronutrients altogether.
 
 ## Protein
 
-Many people overestimate how much protein they need. Sadhguru has said that once you have finished growing, protein needs to make up only a small part of your diet, around 3–5%, or 10–12% if you are very active. Some nutritionists go as far as saying that real protein deficiency is very rare.
+Many people overestimate how much protein they need. Some nutritionists go as far as saying that real protein deficiency is very rare.
 
 Eating much more protein than you need is not good for you either, and may lead to health problems.
 
@@ -29,8 +35,6 @@ If your digestion is good and you eat a variety of foods and grains, not only ri
 ## Minerals
 
 Minerals are a little trickier, because the body cannot make them; it can only take them from food. And minerals need to be in the right, organic form for the body to absorb them.
-
-When you boil water in a kettle, a white layer is left behind. These are minerals that were dissolved in the water and settled out when it was heated. No one would think of eating this limescale. Some teachers hold that something similar happens inside a vegetable when it is cooked: the minerals change form and the body absorbs them less well.
 
 ## Why deficiencies happen
 
@@ -53,9 +57,20 @@ It also helps to reduce the causes listed above:
 - Eat more raw food, such as vegetables and sprouts.
 - Talk to your doctor about checking for and treating parasites.
 
+Sadhguru also recommends eating plenty of live, uncooked food:
+
+> If one brings in at least thirty to forty percent live food into their diet – sprouts, fruit, and whatever vegetables that can be consumed in a live condition – you will see, it will sustain the life within you very well.
+>
+> – Sadhguru
+
 ## In short
 
 - Don't worry too much about protein, carbohydrates and fats.
 - If you feel well, have plenty of energy and rarely fall ill, you probably don't need to worry about vitamins and minerals either.
 - A blood test shows where you stand. Your body may take some time to adjust after a change of diet.
 - If a test shows you are short of something, change your diet to include more of it, or take a natural supplement, with your doctor's advice. A targeted supplement is usually better than a general multivitamin.
+
+## Further reading
+
+- [What Are the Best Foods to Increase Your Energy Level and What to Avoid?](https://isha.sadhguru.org/magazine/forest-flower/2021/10/health-what-are-the-best-foods-to-increase-your-energy-level-and-what-to-avoid.html) (Isha Forest Flower)
+- [A Plant-Based Diet and its Benefits](https://isha.sadhguru.org/en/wisdom/article/plant-based-diet-benefits)

@@ -4,14 +4,14 @@ summary: What can cause a B12 deficiency, how to notice it, and what to do about
 order: 7
 ---
 
-Vitamin B12 is one of the biggest worries for people moving to a vegan or vegetarian diet. You will often hear that it can only come from animal foods. Yet many people live well on a plant-based diet for many years, and a healthy gut flora does produce B12.
+Vitamin B12 is one of the biggest worries for people moving to a vegan or vegetarian diet. You will often hear that it can only come from animal foods. Many people live well on a plant-based diet for many years. Bodies differ, though, so it is worth knowing your own level rather than guessing.
 
 ## What can cause a deficiency
 
 The difficulty is that few of us have perfectly healthy digestion or eat perfectly sensibly. The main causes of a deficiency are:
 
 1. **Gut flora that has not yet adjusted.** If you changed your diet recently, your body needs time to adapt.
-2. **Parasites.** These are one of the main causes of vitamin and mineral deficiencies. This is one reason fasting on Ekadashi and other cleansing practices are valued.
+2. **Parasites.** These are one of the main causes of vitamin and mineral deficiencies.
 3. **Digestive problems,** such as leaky gut.
 4. **Alcohol and tobacco.**
 5. **Household chemicals,** such as washing-up liquid, toothpaste, and chemical shampoos and soaps. Natural alternatives are easy to find, for example at [Isha Life](https://ishalife.com/).
@@ -40,3 +40,4 @@ Yes. Many people worry about B12 more than they need to, but the body does need 
 
 1. Deal with the causes listed above, such as parasites or digestive problems.
 2. Until your levels are normal, take B12 as tablets or a spray, with your doctor's advice.
+3. After that, check your level from time to time with a blood test, especially on a vegan diet.

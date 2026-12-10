@@ -4,11 +4,17 @@ summary: Which foods digest well together, which are better eaten apart, and why
 order: 3
 ---
 
-When you eat one food together with another that works in the opposite way, the two end up at war in your system. Sadhguru gives the example of meat: on its own it may not do so much damage, but fatty meat cooked and eaten with rice and ghee is a disaster for the system.
+Some foods digest easily together. Others need such different conditions that, eaten at the same time, they work against each other, and the whole meal sits heavily. This Article brings together some simple guidelines from Ayurveda and from general nutrition.
 
 ## Why combinations matter
 
 Each kind of food needs its own conditions to be digested. The stomach and pancreas produce different enzymes for different foods, and each food is broken down best at its own level of acidity. When you fill yourself with many kinds of food at once, the digestive system has to cope with all of them together.
+
+Different foods also stay in the system for very different lengths of time. Sadhguru:
+
+> If you eat a fruit, within 1.5 to three hours’ time, it will be fully digested. If you eat cooked vegetables, it will take twelve to fifteen hours to digest them. If you eat cooked cereals and other foods, it will take twenty-four to thirty hours. If you eat cooked meat, it will take forty-eight to fifty-two hours. If you eat raw meat, it will take seventy-two hours to digest it. When food remains in the system for such long periods of time, it will rot and cause unnecessary levels of bacteria.
+>
+> – Sadhguru
 
 Vegetables, grains and cereals are alkaline foods, and they pass through the stomach fairly quickly when they are not mixed with protein. Protein needs a strongly acidic environment, many enzymes and a lot of energy. It takes much longer to digest and can feel heavy. Animal proteins are more complex still and take even longer.
 
@@ -62,7 +68,7 @@ Cooked food is digested more easily than raw food, so the two are digested at ve
 
 ### 5. Go easy on dairy
 
-In the yogic diet dairy products, apart from ghee, are best kept to a minimum, and during preparation for Samyama they are not eaten at all. If you do eat dairy, keep it simple:
+Many adults find milk hard to digest, so dairy products, apart from ghee, are best kept to a minimum. During the preparation for Samyama, dairy is not eaten at all. If you do eat dairy, keep it simple:
 
 - Don't mix dairy products: milk with yoghurt, for example, is not a good combination.
 - Drink milk on its own.
@@ -81,7 +87,7 @@ In Ayurveda, all nightshades are considered somewhat hard to digest and able to 
 
 Apart from bell pepper, none of these counts as a [pranic food](../pranic-food/). Nightshades are rich in lectins, proteins that may aggravate inflammation in the body. This matters most for people who already have gut problems such as leaky gut, dysbiosis or bacterial overgrowth. Nightshades are also fairly new to the diet in Asia and Europe: they came from the Americas only a few centuries ago.
 
-At the Isha Yoga Center tomatoes are eaten only rarely.
+[Pranic food](../pranic-food/) has more on tomatoes.
 
 If you do eat tomatoes or bell peppers, remember that they do not combine well with fruit or cucumber.
 
@@ -106,4 +112,5 @@ Follow these guidelines when you can, but don't worry when you break them. Ayurv
 
 ## Further reading
 
+- [Tips for Eating Healthy – How, When and What to Eat](https://isha.sadhguru.org/en/wisdom/article/eating-healthy-tips-how-when-what-to-eat)
 - [Incompatible food combining](https://www.ayurveda.com/incompatible-food-combining/), The Ayurvedic Institute

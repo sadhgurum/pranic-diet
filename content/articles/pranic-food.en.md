@@ -30,13 +30,17 @@ In everyday terms, pranic food includes:
 - honey, coconut, jaggery and simple dairy such as milk and plain yoghurt
 - mild spices and herbs, such as cumin, coriander, turmeric, ginger and cardamom
 
-Honey is worth a special mention. It is a favourite in the yogic kitchen, but it should be stirred into warm or lukewarm water, never into boiling water, and it is not given to children under one year old.
+Honey is worth a special mention. It is a favourite in the yogic kitchen, but it should be stirred into warm or lukewarm water, never into boiling water, and it is not given to children under one year old. See [Honey: how to take it](../honey/) for more.
 
 ## Neutral food: neither adds nor takes away
 
-Neutral food is eaten mostly for its taste. It does not harm you in the way negative-pranic food does, but it does not add much to your vitality either.
+Neutral food is eaten mostly for its taste. Sadhguru calls it zero pranic and names two everyday examples, **potatoes** and **tomatoes**:
 
-Sadhguru names **potatoes** and **tomatoes** as examples. He explains that they tend to bring some inertia to the system, which is why students and meditators are usually advised to go easy on them, and that people with swollen or aching joints are better off avoiding them.
+> There are a few foods which are zero pranic, like potatoes and tomatoes. They can be consumed by healthy adults, but people who have swelling and aching joints should avoid them. They tend to aggravate joint problems like rheumatism or arthritis. Even if you have no specific ailment but your legs tend to get swollen, it is best to avoid these two foods.
+>
+> Zero pranic substances increase your sleep quota because they bring inertia to the system. That is why we usually discourage students and meditators from consuming them.
+>
+> – Sadhguru
 
 The site's Ingredient list also counts **refined and processed foods** as neutral: white sugar, white flour, refined oils, sauces such as soy sauce, and similar products. You will find some of them in our Recipes, usually with a simpler option alongside.
 
@@ -56,12 +60,12 @@ So the negative-pranic list is short:
 - chilli, green or red
 - aubergine (brinjal, eggplant)
 - coffee
-- black tea
+- tea
 - alcohol and other stimulants and intoxicants
 
-Sadhguru does not ask anyone to give these up out of fear or as a rule. Speaking about coffee, he says:
+Sadhguru leaves the choice to you. Speaking about coffee, he says:
 
-> Just do not live like a slave to anything, whatever it is. Learn to live consciously.
+> Does it mean you should give up coffee? That is your choice. Just do not live like a slave to anything, whatever it is. Learn to live consciously.
 >
 > – Sadhguru
 

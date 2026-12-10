@@ -8,9 +8,9 @@ Rinsing vegetables under chlorinated tap water is not the best way to clean them
 
 ## Soak in turmeric water
 
-Add a little vibhuti (sacred ash) and turmeric to a bowl of water and soak the vegetables for 15–20 minutes. This has a much better effect than running them under the tap.
+Add a little vibhuti (sacred ash) and turmeric to a bowl of water and soak the vegetables for 15–20 minutes.
 
-If you don't have sacred ash, turmeric alone will do. A little salt and turmeric will do the job for you.
+If you don't have sacred ash, a little salt and turmeric will do.
 
 ## Or use neem
 
