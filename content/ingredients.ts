@@ -85,10 +85,22 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "liquid",
   },
+  "pineapple-juice": {
+    name: { en: "pineapple juice", ru: "ананасовый сок" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "liquid",
+  },
+  "coconut-water": {
+    name: { en: "coconut water", ru: "кокосовая вода" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "liquid",
+  },
 
   // Oils and fats
   ghee: {
-    name: { en: "ghee", ru: "топлёное масло" },
+    name: { en: "ghee", ru: "топленое масло" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
@@ -203,7 +215,7 @@ export const INGREDIENTS = {
 
   // Sweeteners
   honey: {
-    name: { en: "honey", ru: "мёд" },
+    name: { en: "honey", ru: "мед" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
@@ -261,7 +273,7 @@ export const INGREDIENTS = {
     gramsPerCup: 130,
   },
   "dried-figs": {
-    name: { en: "dried figs", ru: "сушёный инжир" },
+    name: { en: "dried figs", ru: "сушеный инжир" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
@@ -269,7 +281,7 @@ export const INGREDIENTS = {
     pieceNames: pieces(["fig", "figs"], ["инжир", "инжира", "инжиров"]),
   },
   "dried-rosehips": {
-    name: { en: "dried rosehips", ru: "сушёный шиповник" },
+    name: { en: "dried rosehips", ru: "сушеный шиповник" },
     regions: EUROPE_RUSSIA,
     pranic: "pranic",
     measure: "solid",
@@ -311,7 +323,7 @@ export const INGREDIENTS = {
     gramsPerCup: 170,
   },
   "green-buckwheat": {
-    name: { en: "green buckwheat", ru: "зелёная гречка" },
+    name: { en: "green buckwheat", ru: "зеленая гречка" },
     regions: RUSSIA,
     pranic: "pranic",
     measure: "solid",
@@ -368,6 +380,20 @@ export const INGREDIENTS = {
     measure: "solid",
     contains: ["gluten"],
   },
+  "cooked-rice": {
+    name: { en: "cooked rice", ru: "вареный рис" },
+    regions: ALL,
+    pranic: "neutral",
+    measure: "solid",
+    gramsPerCup: 160,
+  },
+  cornflour: {
+    name: { en: "cornflour", ru: "кукурузный крахмал" },
+    regions: ALL,
+    pranic: "neutral",
+    measure: "solid",
+    gramsPerCup: 128,
+  },
   "baking-soda": {
     name: { en: "baking soda", ru: "сода" },
     regions: ALL,
@@ -399,14 +425,14 @@ export const INGREDIENTS = {
     gramsPerCup: 100,
   },
   "chickpeas-cooked": {
-    name: { en: "cooked chickpeas", ru: "варёный нут" },
+    name: { en: "cooked chickpeas", ru: "вареный нут" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
     gramsPerCup: 165,
   },
   "red-beans-cooked": {
-    name: { en: "cooked red beans", ru: "варёная красная фасоль" },
+    name: { en: "cooked red beans", ru: "вареная красная фасоль" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
@@ -490,7 +516,7 @@ export const INGREDIENTS = {
     gramsPerCup: 80,
   },
   "fresh-coconut": {
-    name: { en: "grated fresh coconut", ru: "тёртый свежий кокос" },
+    name: { en: "grated fresh coconut", ru: "тертый свежий кокос" },
     regions: INDIA,
     pranic: "pranic",
     measure: "solid",
@@ -534,14 +560,14 @@ export const INGREDIENTS = {
     ),
   },
   beetroot: {
-    name: { en: "beetroot", ru: "свёкла" },
+    name: { en: "beetroot", ru: "свекла" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
     pieceGrams: 150,
     pieceNames: pieces(
       ["beetroot", "beetroots"],
-      ["свёкла", "свёклы", "свёкол"],
+      ["свекла", "свеклы", "свекол"],
     ),
   },
   pumpkin: {
@@ -567,6 +593,19 @@ export const INGREDIENTS = {
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
+  },
+  cauliflower: {
+    name: { en: "cauliflower", ru: "цветная капуста" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
+  },
+  "green-peas": {
+    name: { en: "green peas (frozen or tinned)", ru: "зеленый горошек" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
+    gramsPerCup: 160,
   },
   "chinese-cabbage": {
     name: { en: "Chinese cabbage", ru: "пекинская капуста" },
@@ -616,6 +655,13 @@ export const INGREDIENTS = {
     pranic: "neutral",
     measure: "solid",
   },
+  "sun-dried-tomatoes": {
+    name: { en: "sun-dried tomatoes", ru: "вяленые помидоры" },
+    regions: EUROPE_RUSSIA,
+    pranic: "neutral",
+    measure: "solid",
+    gramsPerCup: 110,
+  },
   spinach: {
     name: { en: "spinach", ru: "шпинат" },
     regions: ALL,
@@ -660,7 +706,7 @@ export const INGREDIENTS = {
     measure: "solid",
   },
   "green-chilli": {
-    name: { en: "green chilli", ru: "зелёный острый перец" },
+    name: { en: "green chilli", ru: "зеленый острый перец" },
     regions: ALL,
     pranic: "negative",
     measure: "solid",
@@ -753,7 +799,7 @@ export const INGREDIENTS = {
     gramsPerCup: 145,
   },
   "yellow-plums": {
-    name: { en: "yellow plums", ru: "жёлтая слива" },
+    name: { en: "yellow plums", ru: "желтая слива" },
     regions: EUROPE_RUSSIA,
     pranic: "pranic",
     measure: "solid",
@@ -831,7 +877,7 @@ export const INGREDIENTS = {
     gramsPerCup: 300,
   },
   "black-pepper": {
-    name: { en: "ground black pepper", ru: "молотый чёрный перец" },
+    name: { en: "ground black pepper", ru: "молотый черный перец" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
@@ -866,7 +912,7 @@ export const INGREDIENTS = {
     gramsPerCup: 80,
   },
   "mustard-seeds": {
-    name: { en: "mustard seeds", ru: "зёрна горчицы" },
+    name: { en: "mustard seeds", ru: "зерна горчицы" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
@@ -902,7 +948,7 @@ export const INGREDIENTS = {
     pieceNames: pieces(["stick", "sticks"], ["палочка", "палочки", "палочек"]),
   },
   cardamom: {
-    name: { en: "green cardamom pods", ru: "зелёный кардамон" },
+    name: { en: "green cardamom pods", ru: "зеленый кардамон" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
@@ -920,7 +966,7 @@ export const INGREDIENTS = {
     gramsPerCup: 100,
   },
   "black-cardamom": {
-    name: { en: "black cardamom pod", ru: "чёрный кардамон" },
+    name: { en: "black cardamom pod", ru: "черный кардамон" },
     regions: INDIA,
     pranic: "pranic",
     measure: "solid",
@@ -946,7 +992,7 @@ export const INGREDIENTS = {
     pieceGrams: 0.5,
     pieceNames: pieces(
       ["star", "stars"],
-      ["звёздочка", "звёздочки", "звёздочек"],
+      ["звездочка", "звездочки", "звездочек"],
     ),
   },
   fennel: {
@@ -955,6 +1001,13 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "solid",
     gramsPerCup: 95,
+  },
+  "dill-seeds": {
+    name: { en: "dill seeds", ru: "семена укропа" },
+    regions: RUSSIA,
+    pranic: "pranic",
+    measure: "solid",
+    gramsPerCup: 105,
   },
   nutmeg: {
     name: { en: "ground nutmeg", ru: "молотый мускатный орех" },
@@ -991,14 +1044,14 @@ export const INGREDIENTS = {
     gramsPerCup: 110,
   },
   oregano: {
-    name: { en: "dried oregano", ru: "сушёный орегано" },
+    name: { en: "dried oregano", ru: "сушеный орегано" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
     gramsPerCup: 40,
   },
   "dried-basil": {
-    name: { en: "dried basil", ru: "сушёный базилик" },
+    name: { en: "dried basil", ru: "сушеный базилик" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
@@ -1025,8 +1078,15 @@ export const INGREDIENTS = {
     measure: "solid",
     gramsPerCup: 100,
   },
+  hibiscus: {
+    name: { en: "dried hibiscus flowers", ru: "каркаде" },
+    regions: EUROPE_RUSSIA,
+    pranic: "pranic",
+    measure: "solid",
+    gramsPerCup: 40,
+  },
   "black-tea": {
-    name: { en: "black tea", ru: "чёрный чай" },
+    name: { en: "black tea", ru: "черный чай" },
     regions: ALL,
     pranic: "negative",
     measure: "solid",

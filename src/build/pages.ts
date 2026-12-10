@@ -53,6 +53,12 @@ export const homePage = (context: PageContext): PageContent => {
   const intro = findArticle(site.pages, "home", language);
   const quick = site.recipes
     .filter((entry) => entry.tags.includes("under-15-min"))
+    // Dishes with a photo first: the home page should show food, not placeholders.
+    .toSorted(
+      (a, b) =>
+        Number(b.recipe.photo !== undefined) -
+        Number(a.recipe.photo !== undefined),
+    )
     .slice(0, QUICK_ON_HOME);
   return {
     title: strings.siteName,

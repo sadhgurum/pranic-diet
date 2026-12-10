@@ -911,6 +911,11 @@ main:has(> .band:last-child) + .site-footer {
 }
 
 @media (max-width: 600px) {
+  .card-photo.photo-placeholder {
+    aspect-ratio: 4 / 1;
+    font-size: 24px;
+  }
+
   body {
     font-size: 16px;
   }

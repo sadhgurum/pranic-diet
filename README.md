@@ -31,7 +31,7 @@ The build refuses content that breaks a rule, such as a Recipe over 60 minutes, 
 Save photos as AVIF, at most 1200 px wide:
 
 ```sh
-ffmpeg -i photo.jpg -vf "scale='min(1200,iw)':-2" -c:v libsvtav1 -crf 36 -preset 4 \
+ffmpeg -i photo.jpg -vf "scale='trunc(min(1200,iw)/2)*2':-2" -c:v libsvtav1 -crf 36 -preset 4 \
   -pix_fmt yuv420p -still-picture 1 content/photos/<name>.avif
 ```
 

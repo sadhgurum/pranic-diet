@@ -1,0 +1,49 @@
+import type { Recipe } from "../../src/domain/types.ts";
+import type { IngredientId } from "../ingredients.ts";
+
+export default {
+  category: "breakfast",
+  tags: ["raw", "no-cook", "make-ahead"],
+  minutes: 10,
+  ingredients: [
+    {
+      ingredient: "peanuts",
+      amount: 150,
+      note: { en: "raw, soaked overnight", ru: "сырой, замоченный на ночь" },
+    },
+    { ingredient: "banana", amount: 240 },
+    { ingredient: "water", amount: 150 },
+    { ingredient: "ground-cardamom", amount: 0.5 },
+    { ingredient: "honey" },
+  ],
+  en: {
+    title: "Banana and peanut porridge",
+    summary:
+      "A creamy, protein-rich porridge of soaked raw peanuts blended with banana and a little cardamom. Soak the nuts the night before and breakfast takes minutes.",
+    steps: [
+      "The evening before, cover the peanuts with plenty of water and leave them to soak overnight.",
+      "In the morning, drain and rinse the peanuts.",
+      "Blend them with the bananas until smooth.",
+      "Add the cardamom and honey, then pour in water bit by bit until the porridge is as thick as you like. Blend once more and serve.",
+    ],
+    tips: [
+      "Almonds, cashews or a mix of nuts work just as well as peanuts.",
+      "Soaking time is not included in the cooking time.",
+    ],
+  },
+  ru: {
+    title: "Бананово-арахисовая каша",
+    summary:
+      "Сливочная сытная каша из замоченного сырого арахиса, банана и щепотки кардамона. Замочите орехи с вечера, и завтрак готов за несколько минут.",
+    steps: [
+      "Вечером залейте арахис большим количеством воды и оставьте на ночь.",
+      "Утром слейте воду и промойте арахис.",
+      "Взбейте его в блендере с бананами до гладкости.",
+      "Добавьте кардамон и мед, затем понемногу подливайте воду, пока каша не станет нужной густоты. Еще раз взбейте и подавайте.",
+    ],
+    tips: [
+      "Вместо арахиса можно взять миндаль, кешью или смесь орехов.",
+      "Время замачивания в общее время не входит.",
+    ],
+  },
+} satisfies Recipe<IngredientId>;
