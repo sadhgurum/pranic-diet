@@ -22,6 +22,8 @@ What deserves more attention is whether you get enough vitamins and minerals. Ye
 
 Many people overestimate how much protein they need. Some nutritionists go as far as saying that real protein deficiency is very rare.
 
+Sadhguru says that once you are fully grown, protein should make up only 3–5% of your diet, or 10–12% if you are very active.
+
 Eating much more protein than you need is not good for you either, and may lead to health problems.
 
 Building muscle on a vegetarian diet is quite possible, and there are many real examples of it. Even many athletes now agree that the popular idea of how much protein we need is exaggerated.

@@ -10,6 +10,8 @@ Honey is one of the [pranic foods](../pranic-food/). How you take it matters:
 >
 > – Sadhguru
 
+Sadhguru says that honey taken with cold water can add weight to the body. Taken in warm water, it works as described below.
+
 ## Before you start
 
 - **Never cook honey or put it in boiling water.** Isha's guidance is that cooking makes honey poisonous. Stir it into tepid or warm water instead, and add it to a dish only once the dish has cooled.

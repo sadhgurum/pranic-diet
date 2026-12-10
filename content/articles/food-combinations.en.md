@@ -16,6 +16,8 @@ Different foods also stay in the system for very different lengths of time. Sadh
 >
 > – Sadhguru
 
+Sadhguru also explains that when you eat one food together with another that works the opposite way, there is a war in your system. Meat by itself may not do this much damage, he says, but fatty meat cooked and eaten with rice and ghee is a disaster for the system.
+
 Vegetables, grains and cereals are alkaline foods, and they pass through the stomach fairly quickly when they are not mixed with protein. Protein needs a strongly acidic environment, many enzymes and a lot of energy. It takes much longer to digest and can feel heavy. Animal proteins are more complex still and take even longer.
 
 Starches and proteins call for different digestive conditions, so when they are eaten together, neither is digested as well. Protein that has not been fully digested in the stomach moves on into the intestine, and the pancreas has to work harder to finish the job. Over time this can wear it out. Undigested protein may also start to ferment in the intestines, feeding harmful bacteria and producing gas. Some of it may pass into the blood, adding to the work of the liver and possibly provoking a reaction from the immune system.

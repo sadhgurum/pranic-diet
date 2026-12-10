@@ -20,6 +20,8 @@ Sadhguru on how much to eat, and why it matters for your alertness:
 
 ## An empty stomach is not a problem
 
+Sadhguru says that if you eat just 24 mouthfuls at your morning meal, you will not feel sleepy until dinner. After an hour and a half or two hours you will be hungry, and that is the best way to be. An empty stomach does not mean you have to eat: drink some water, and you will stay alert and energetic through the day.
+
 > You may think that eating something through the day will help you be more active. But if you look at how your body feels when there is food in the stomach and how the body feels when the stomach is empty, you will see your body and brain work best when your stomach is empty.
 >
 > – Sadhguru
