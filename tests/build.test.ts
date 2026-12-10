@@ -1,0 +1,128 @@
+import { mkdtemp, readFile, rm, stat } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { BuildError, buildSite } from "../src/build/site.ts";
+
+const FIXTURES = join(import.meta.dirname, "fixtures");
+let out = "";
+
+const read = async (path: string): Promise<string> =>
+  readFile(join(out, path), "utf8");
+
+const exists = async (path: string): Promise<boolean> =>
+  stat(join(out, path))
+    .then(() => true)
+    .catch(() => false);
+
+beforeAll(async () => {
+  out = await mkdtemp(join(tmpdir(), "pranic-diet-"));
+  await buildSite({
+    contentDir: join(FIXTURES, "content"),
+    outDir: out,
+    base: "/pranic-diet/",
+  });
+}, 30_000);
+
+afterAll(async () => {
+  await rm(out, { recursive: true, force: true });
+});
+
+describe("build", () => {
+  it("writes every page in both Languages", async () => {
+    const paths = [
+      "",
+      "recipes/",
+      "recipes/oat-porridge/",
+      "recipes/garlic-toast/",
+      "categories/breakfast/",
+      "categories/snack/",
+      "articles/",
+      "articles/pranic-food/",
+      "about/",
+    ];
+    const written = await Promise.all(
+      ["en", "ru"].flatMap((language) =>
+        paths.map(async (path) => exists(`${language}/${path}index.html`)),
+      ),
+    );
+
+    expect(written.every(Boolean)).toBe(true);
+    await expect(exists("categories/main/index.html")).resolves.toBe(false);
+    await expect(exists("index.html")).resolves.toBe(true);
+    await expect(exists("404.html")).resolves.toBe(true);
+    await expect(exists("assets/site.js")).resolves.toBe(true);
+    await expect(exists("assets/site.css")).resolves.toBe(true);
+    await expect(exists("assets/fonts/IshaHand-Regular.woff2")).resolves.toBe(
+      true,
+    );
+  });
+
+  it("writes Recipe data with Regions, Substitutes, Tags and notices", async () => {
+    const recipes: unknown = JSON.parse(await read("data/recipes.json"));
+
+    expect(recipes).toMatchObject([
+      {
+        slug: "oat-porridge",
+        regions: ["india", "europe", "russia"],
+        tags: ["one-pot", "vegan", "nut-free", "under-15-min", "under-30-min"],
+        negative: [],
+        ingredients: [
+          { ingredient: "oats", substitutes: { india: "poha" } },
+          {},
+          {},
+        ],
+        ru: { title: "Каша с бананом" },
+      },
+      {
+        slug: "garlic-toast",
+        tags: ["vegan", "nut-free", "under-30-min"],
+        negative: ["garlic"],
+      },
+    ]);
+  });
+
+  it("renders a Recipe page with quantities, hints, Substitutes and the language switch", async () => {
+    const page = await read("en/recipes/oat-porridge/index.html");
+
+    expect(page).toContain("<h1>Banana porridge</h1>");
+    expect(page).toContain(
+      '<span class="ingredient-amount">90 g <span class="hint">(1 cup)</span></span>',
+    );
+    expect(page).toContain("in India: poha");
+    expect(page).toContain('href="/pranic-diet/ru/recipes/oat-porridge/"');
+    expect(page).toContain(
+      "Made by Isha volunteers. Not an official Isha Foundation site.",
+    );
+  });
+
+  it("adds the notice to Recipes with Negative-pranic ingredients", async () => {
+    const page = await read("ru/recipes/garlic-toast/index.html");
+
+    expect(page).toContain("Содержит: чеснок.");
+    expect(page).toContain('href="/pranic-diet/ru/articles/pranic-food/"');
+  });
+
+  it("renders Markdown Articles", async () => {
+    const page = await read("en/articles/pranic-food/index.html");
+
+    expect(page).toContain("<strong>give</strong>");
+  });
+
+  it("fails with a readable message when content breaks a rule", async () => {
+    const failed = buildSite({
+      contentDir: join(FIXTURES, "bad-content"),
+      outDir: join(out, "bad"),
+      base: "/",
+    });
+
+    await expect(failed).rejects.toBeInstanceOf(BuildError);
+    await expect(failed).rejects.toThrow(
+      [
+        "The content has 2 problem(s):",
+        '  - Recipe "slow-stew" takes 90 minutes; it must take 1 to 60.',
+        '  - Recipe "slow-stew" uses unknown Ingredient "dragonfruit".',
+      ].join("\n"),
+    );
+  });
+});

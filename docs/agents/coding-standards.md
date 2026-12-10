@@ -18,12 +18,12 @@ Rules for anyone (agent or human) changing this repo. Read `GLOSSARY.md` and `do
 
 ## Where code lives
 
-| Folder | Runs in | May import | Holds |
-|---|---|---|---|
-| `src/domain/` | anywhere | nothing outside itself | Pure logic: Servings scaling, Display hints, Region matching, Substitutes, content checks |
-| `src/build/` | Node | `src/domain/`, `content/` | Reads content, writes static pages and JSON |
-| `src/browser/` | DOM | `src/domain/` | Search, filters, Region selector, Servings calculator |
-| `content/` | — | domain types, `content/ingredients.ts` | Recipes and Ingredients (TypeScript data), Articles (Markdown) |
+| Folder         | Runs in  | May import                             | Holds                                                                                     |
+| -------------- | -------- | -------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `src/domain/`  | anywhere | nothing outside itself                 | Pure logic: Servings scaling, Display hints, Region matching, Substitutes, content checks |
+| `src/build/`   | Node     | `src/domain/`, `content/`              | Reads content, writes static pages and JSON                                               |
+| `src/browser/` | DOM      | `src/domain/`                          | Search, filters, Region selector, Servings calculator                                     |
+| `content/`     | —        | domain types, `content/ingredients.ts` | Recipes and Ingredients (TypeScript data), Articles (Markdown)                            |
 
 `src/browser/` never imports `src/build/`. Build-time pages and the browser calculator must use the same `src/domain/` functions so they never disagree.
 

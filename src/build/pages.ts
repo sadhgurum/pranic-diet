@@ -1,0 +1,197 @@
+import { STRINGS } from "../domain/strings.ts";
+import type { Category, Language } from "../domain/types.ts";
+import { AUTHORED_TAGS, CATEGORIES, DERIVED_TAGS } from "../domain/types.ts";
+import { inCategory, recipeGrid } from "./cards.ts";
+import type { SafeHtml } from "./html.ts";
+import { html, raw } from "./html.ts";
+import type { PageContent, PageContext } from "./layout.ts";
+import { pageUrl, siteUrl } from "./layout.ts";
+import type { Site } from "./model.ts";
+import { findArticle } from "./model.ts";
+import type { ArticleFile } from "./load.ts";
+
+const QUICK_ON_HOME = 6;
+
+const searchForm = (context: PageContext): SafeHtml => {
+  const strings = STRINGS[context.language];
+  return html`<form class="search" role="search" action="${pageUrl(context.site, context.language, "recipes/")}" method="get">
+    <label class="visually-hidden" for="search-input">${strings.searchLabel}</label>
+    <input id="search-input" type="search" name="q" placeholder="${strings.searchPlaceholder}" autocomplete="off" data-search-input>
+    <button type="submit" class="button">${strings.searchLabel}</button>
+  </form>`;
+};
+
+const categoryTiles = (context: PageContext): SafeHtml => {
+  const { site, language } = context;
+  const strings = STRINGS[language];
+  return html`<ul class="category-tiles">${CATEGORIES.filter(
+    (category) => inCategory(site, category).length > 0,
+  ).map(
+    (category) =>
+      html`<li><a class="category-tile placeholder-${category}" href="${pageUrl(site, language, `categories/${category}/`)}"><span class="category-name">${strings.categories[category]}</span><span class="count">${inCategory(site, category).length}</span></a></li>`,
+  )}</ul>`;
+};
+
+const articleList = (
+  context: PageContext,
+  articles: readonly ArticleFile[],
+): SafeHtml =>
+  html`<ul class="article-list">${articles.map(
+    (article) =>
+      html`<li><a href="${pageUrl(context.site, context.language, `articles/${article.slug}/`)}"><h3>${article.title}</h3>${article.summary === "" ? "" : html`<p>${article.summary}</p>`}</a></li>`,
+  )}</ul>`;
+
+const articlesIn = (site: Site, language: Language): readonly ArticleFile[] =>
+  site.articles
+    .filter((article) => article.language === language)
+    .toSorted((a, b) => a.order - b.order || a.title.localeCompare(b.title));
+
+/** The home page: introduction, search, Categories, quick Recipes, Articles. */
+export const homePage = (context: PageContext): PageContent => {
+  const { site, language } = context;
+  const strings = STRINGS[language];
+  const intro = findArticle(site.pages, "home", language);
+  const quick = site.recipes
+    .filter((entry) => entry.tags.includes("under-15-min"))
+    .slice(0, QUICK_ON_HOME);
+  return {
+    title: strings.siteName,
+    description: strings.tagline,
+    body: html`<section class="hero">
+      <div class="container hero-inner">
+        <h1 class="hand">${intro?.title ?? strings.siteName}</h1>
+        <div class="hero-text prose">${raw(intro?.html ?? html`<p>${strings.tagline}</p>`.value)}</div>
+        ${searchForm(context)}
+      </div>
+    </section>
+    <section class="container section">
+      <h2>${strings.browseByCategory}</h2>
+      ${categoryTiles(context)}
+    </section>
+    ${quick.length === 0 ? "" : html`<section class="container section"><h2>${strings.quickRecipes}</h2>${recipeGrid(context, quick)}<p><a class="button" href="${pageUrl(site, language, "recipes/")}">${strings.allRecipes}</a></p></section>`}
+    <section class="section band"><div class="container"><h2>${strings.nav.articles}</h2>${articleList(context, articlesIn(site, language).slice(0, 4))}</div></section>`,
+  };
+};
+
+const filterChips = (context: PageContext): SafeHtml => {
+  const strings = STRINGS[context.language];
+  const used = new Set(context.site.recipes.flatMap((entry) => entry.tags));
+  const tags = [...DERIVED_TAGS, ...AUTHORED_TAGS].filter((tag) =>
+    used.has(tag),
+  );
+  const categories = CATEGORIES.filter(
+    (category) => inCategory(context.site, category).length > 0,
+  );
+  return html`<div class="filters" data-filters>
+    ${searchForm(context)}
+    <div class="chips" role="group" aria-label="${strings.nav.recipes}">
+      <button type="button" class="chip" data-category-filter="" aria-pressed="true">${strings.allCategories}</button>
+      ${categories.map((category) => html`<button type="button" class="chip" data-category-filter="${category}" aria-pressed="false">${strings.categories[category]}</button>`)}
+    </div>
+    <div class="chips" role="group" aria-label="Tags">
+      ${tags.map((tag) => html`<button type="button" class="chip chip-tag" data-tag-filter="${tag}" aria-pressed="false">${strings.tags[tag]}</button>`)}
+    </div>
+  </div>`;
+};
+
+/** Every Recipe, with search and filters. */
+export const recipesPage = (context: PageContext): PageContent => {
+  const strings = STRINGS[context.language];
+  return {
+    title: strings.allRecipes,
+    description: strings.tagline,
+    body: html`<div class="container section">
+      <h1>${strings.allRecipes}</h1>
+      ${filterChips(context)}
+      ${recipeGrid(context, context.site.recipes)}
+    </div>`,
+  };
+};
+
+/** The Recipes of one Category. */
+export const categoryPage = (
+  context: PageContext,
+  category: Category,
+): PageContent => {
+  const strings = STRINGS[context.language];
+  return {
+    title: strings.categories[category],
+    description: strings.tagline,
+    body: html`<div class="container section">
+      <p class="eyebrow"><a href="${pageUrl(context.site, context.language, "recipes/")}">${strings.nav.recipes}</a></p>
+      <h1>${strings.categories[category]}</h1>
+      ${recipeGrid(context, inCategory(context.site, category))}
+    </div>`,
+  };
+};
+
+/** The list of Articles. */
+export const articlesPage = (context: PageContext): PageContent => {
+  const strings = STRINGS[context.language];
+  return {
+    title: strings.nav.articles,
+    description: strings.tagline,
+    body: html`<div class="container section narrow">
+      <h1>${strings.nav.articles}</h1>
+      ${articleList(context, articlesIn(context.site, context.language))}
+    </div>`,
+  };
+};
+
+/** One Article, or a page such as About. */
+export const articlePage = (
+  _context: PageContext,
+  article: ArticleFile,
+): PageContent => ({
+  title: article.title,
+  description: article.summary,
+  body: html`<article class="container section narrow">
+    <h1>${article.title}</h1>
+    <div class="prose">${raw(article.html)}</div>
+  </article>`,
+});
+
+/** The site root: sends visitors to their Language. */
+export const rootPage = (site: Site): string =>
+  `<!DOCTYPE html>\n${
+    html`<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${STRINGS.en.siteName}</title>
+  <link rel="alternate" hreflang="en" href="${siteUrl(site, "en/")}">
+  <link rel="alternate" hreflang="ru" href="${siteUrl(site, "ru/")}">
+  <script>
+    (() => {
+      const stored = localStorage.getItem("pranic-diet:language");
+      const browser = (navigator.languages || [navigator.language]).some((l) => /^(ru|be|uk|kk)/i.test(l)) ? "ru" : "en";
+      location.replace(${raw(JSON.stringify(site.base))} + (stored === "en" || stored === "ru" ? stored : browser) + "/");
+    })();
+  </script>
+</head>
+<body>
+  <p><a href="${siteUrl(site, "en/")}">English</a> · <a href="${siteUrl(site, "ru/")}">Русский</a></p>
+</body>
+</html>`.value
+  }\n`;
+
+/** The page GitHub Pages serves for a missing path, in both Languages. */
+export const notFoundPage = (site: Site): string =>
+  `<!DOCTYPE html>\n${
+    html`<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${STRINGS.en.notFound} · ${STRINGS.en.siteName}</title>
+  <link rel="stylesheet" href="${siteUrl(site, "assets/site.css")}">
+</head>
+<body>
+  <main class="container section narrow">
+    <h1>${STRINGS.en.notFound}</h1>
+    <p>${STRINGS.en.notFoundText} <a href="${siteUrl(site, "en/")}">${STRINGS.en.backHome}</a></p>
+    <h2 lang="ru">${STRINGS.ru.notFound}</h2>
+    <p lang="ru">${STRINGS.ru.notFoundText} <a href="${siteUrl(site, "ru/")}">${STRINGS.ru.backHome}</a></p>
+  </main>
+</body>
+</html>`.value
+  }\n`;

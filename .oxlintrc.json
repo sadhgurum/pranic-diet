@@ -1,0 +1,167 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+
+  // The straitjacket, adapted from mattpocock/sandcastle. Every category below
+  // is an error. Never write a disable comment and never add a per-file rule
+  // override: fix the code instead. The single exception is the content/**
+  // override at the bottom (ADR-0003). See docs/agents/coding-standards.md.
+  //
+  // Categories left off:
+  // - restriction: bans ordinary language features; useful rules cherry-picked.
+  // - nursery: unstable rules that change between oxlint releases.
+  "plugins": [
+    "eslint",
+    "typescript",
+    "unicorn",
+    "oxc",
+    "import",
+    "promise",
+    "node",
+    "vitest"
+  ],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "pedantic": "error",
+    "perf": "error",
+    "style": "error"
+  },
+  "options": {
+    "typeAware": true,
+    "reportUnusedDisableDirectives": "error"
+  },
+  "ignorePatterns": ["dist/**", "node_modules/**", "coverage/**"],
+
+  "rules": {
+    // --- Cherry-picked from `restriction` ---------------------------------
+    "eslint/complexity": ["error", { "max": 15, "variant": "modified" }],
+    "eslint/no-alert": "error",
+    "eslint/no-bitwise": "error",
+    "eslint/no-empty": "error",
+    "eslint/no-empty-function": "error",
+    "eslint/no-eq-null": "error",
+    "eslint/no-implicit-globals": "error",
+    "eslint/no-param-reassign": "error",
+    "eslint/no-proto": "error",
+    "eslint/no-regex-spaces": "error",
+    "eslint/no-sequences": "error",
+    "eslint/no-var": "error",
+    "eslint/unicode-bom": "error",
+    "import/no-amd": "error",
+    "import/no-commonjs": "error",
+    "import/no-cycle": "error",
+    "import/no-dynamic-require": "error",
+    "oxc/bad-bitwise-operator": "error",
+    "oxc/no-const-enum": "error",
+    "promise/catch-or-return": "error",
+    "typescript/no-dynamic-delete": "error",
+    "typescript/no-empty-object-type": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/no-import-type-side-effects": "error",
+    "typescript/no-invalid-void-type": "error",
+    "typescript/no-namespace": "error",
+    "typescript/no-non-null-asserted-nullish-coalescing": "error",
+    "typescript/no-non-null-assertion": "error",
+    "typescript/no-require-imports": "error",
+    "typescript/no-var-requires": "error",
+    "typescript/prefer-literal-enum-member": "error",
+    "typescript/promise-function-async": "error",
+    "typescript/use-unknown-in-catch-callback-variable": "error",
+    "unicorn/no-abusive-eslint-disable": "error",
+    "unicorn/no-array-for-each": "error",
+    "unicorn/no-length-as-slice-end": "error",
+    "unicorn/no-magic-array-flat-depth": "error",
+    "unicorn/no-process-exit": "error",
+    "unicorn/prefer-modern-math-apis": "error",
+    "unicorn/prefer-module": "error",
+    "unicorn/prefer-node-protocol": "error",
+    "unicorn/prefer-number-properties": "error",
+
+    // --- Configured, not off ----------------------------------------------
+    "eslint/one-var": ["error", "never"],
+    "typescript/prefer-nullish-coalescing": [
+      "error",
+      { "ignorePrimitives": { "string": true } }
+    ],
+    "eslint/max-statements": ["error", { "max": 20 }],
+    "unicorn/filename-case": ["error", { "cases": { "kebabCase": true } }],
+
+    // --- Off: they fight the formatter (Biome) ------------------------------
+    "unicorn/number-literal-case": "off",
+    "unicorn/empty-brace-spaces": "off",
+    "unicorn/no-nested-ternary": "off",
+    "eslint/curly": "off",
+
+    // --- Off: they duplicate or contradict another enabled rule -------------
+    "eslint/no-duplicate-imports": "off",
+    "eslint/require-await": "off",
+    "typescript/require-await": "off",
+    "eslint/no-negated-condition": "off",
+    "unicorn/no-static-only-class": "off",
+    "typescript/dot-notation": "off",
+    "eslint/init-declarations": "off",
+    "import/no-named-export": "off",
+    "import/prefer-default-export": "off",
+    "import/group-exports": "off",
+    "import/exports-last": "off",
+    "vitest/prefer-to-be-truthy": "off",
+    "vitest/prefer-to-be-falsy": "off",
+    "vitest/prefer-called-once": "off",
+    "vitest/no-importing-vitest-globals": "off",
+
+    // --- Off: they fight correct code ----------------------------------------
+    "typescript/no-unnecessary-boolean-literal-compare": "off",
+    "unicorn/no-typeof-undefined": "off",
+    "eslint/no-redeclare": "off",
+    "typescript/consistent-return": "off",
+    "unicorn/no-useless-undefined": "off",
+    "promise/prefer-await-to-then": "off",
+    "vitest/require-top-level-describe": "off",
+    // Domain and content types are plain readonly data; deep-readonly
+    // parameter types add noise without catching bugs here.
+    "typescript/prefer-readonly-parameter-types": "off",
+
+    // --- Off: wrong for this codebase ---------------------------------------
+    "import/no-nodejs-modules": "off",
+    "eslint/no-ternary": "off",
+    "eslint/sort-keys": "off",
+    "eslint/sort-imports": "off",
+    "eslint/no-magic-numbers": "off",
+    "eslint/id-length": "off",
+    "eslint/capitalized-comments": "off",
+    "eslint/no-inline-comments": "off",
+    "eslint/no-continue": "off",
+    "unicorn/no-null": "off",
+    "vitest/prefer-expect-assertions": "off",
+    "vitest/no-hooks": "off",
+    "vitest/require-hook": "off",
+    "vitest/prefer-lowercase-title": "off",
+    "vitest/prefer-describe-function-title": "off"
+  },
+
+  "overrides": [
+    {
+      // Tests. Only rules that are wrong for a test file are loosened.
+      "files": ["**/*.test.ts", "**/*.test-helper.ts", "tests/**/*.ts"],
+      "rules": {
+        "eslint/max-lines-per-function": "off",
+        "eslint/max-statements": "off",
+        "eslint/max-lines": "off",
+        "vitest/max-expects": "off",
+        "node/no-sync": "off",
+        "unicorn/consistent-function-scoping": "off"
+      }
+    },
+    {
+      // Content is data, not code (ADR-0003). Only rules meaningless on data
+      // are relaxed; never widen this list for anything else.
+      "files": ["content/**"],
+      "rules": {
+        "eslint/max-lines": "off",
+        "eslint/max-lines-per-function": "off",
+        "unicorn/no-zero-fractions": "off",
+        "unicorn/numeric-separators-style": "off"
+      }
+    }
+  ]
+}

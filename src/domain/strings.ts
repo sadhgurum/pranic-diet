@@ -1,0 +1,164 @@
+import type { Category, Language, Region, Tag } from "./types.ts";
+
+/** Interface text, per Language. Shared by the build and the browser. */
+export interface Strings {
+  readonly siteName: string;
+  readonly tagline: string;
+  readonly nav: {
+    readonly recipes: string;
+    readonly articles: string;
+    readonly about: string;
+  };
+  readonly languageName: string;
+  readonly region: string;
+  readonly allRegions: string;
+  readonly regions: Readonly<Record<Region, string>>;
+  readonly categories: Readonly<Record<Category, string>>;
+  readonly tags: Readonly<Record<Tag, string>>;
+  readonly searchPlaceholder: string;
+  readonly searchLabel: string;
+  readonly allCategories: string;
+  readonly noResults: string;
+  readonly minutes: (count: number) => string;
+  readonly servings: string;
+  readonly fewerServings: string;
+  readonly moreServings: string;
+  readonly ingredients: string;
+  readonly method: string;
+  readonly tips: string;
+  readonly optional: string;
+  readonly insteadOf: (name: string) => string;
+  readonly substituteIn: (region: string, name: string) => string;
+  readonly negativeNotice: (names: string) => string;
+  readonly pranicLink: string;
+  readonly quickRecipes: string;
+  readonly browseByCategory: string;
+  readonly allRecipes: string;
+  readonly readMore: string;
+  readonly footerMadeBy: string;
+  readonly footerLicence: string;
+  readonly notFound: string;
+  readonly notFoundText: string;
+  readonly backHome: string;
+}
+
+const EN: Strings = {
+  siteName: "Pranic Diet",
+  tagline: "Quick, simple vegetarian food that leaves you light and alert.",
+  nav: { recipes: "Recipes", articles: "Articles", about: "About" },
+  languageName: "English",
+  region: "Region",
+  allRegions: "All regions",
+  regions: { india: "India", europe: "Europe", russia: "Russia" },
+  categories: {
+    breakfast: "Breakfast",
+    main: "Mains",
+    soup: "Soups",
+    salad: "Salads",
+    side: "Sides",
+    sauce: "Sauces",
+    snack: "Snacks",
+    dessert: "Desserts",
+    drink: "Drinks",
+  },
+  tags: {
+    raw: "raw",
+    "no-cook": "no cooking",
+    sprouts: "sprouts",
+    "one-pot": "one pot",
+    "make-ahead": "make ahead",
+    vegan: "vegan",
+    "gluten-free": "gluten-free",
+    "nut-free": "nut-free",
+    "under-15-min": "under 15 min",
+    "under-30-min": "under 30 min",
+  },
+  searchPlaceholder: "Search recipes or ingredients",
+  searchLabel: "Search",
+  allCategories: "All",
+  noResults: "No recipes match. Try fewer words or another Region.",
+  minutes: (count) => `${String(count)} min`,
+  servings: "Servings",
+  fewerServings: "Fewer servings",
+  moreServings: "More servings",
+  ingredients: "Ingredients",
+  method: "Method",
+  tips: "Tips",
+  optional: "optional",
+  insteadOf: (name) => `instead of ${name}`,
+  substituteIn: (region, name) => `in ${region}: ${name}`,
+  negativeNotice: (names) =>
+    `Contains ${names}: not pranic; you can leave it out.`,
+  pranicLink: "Why?",
+  quickRecipes: "Ready in 15 minutes",
+  browseByCategory: "Browse by kind of dish",
+  allRecipes: "All recipes",
+  readMore: "Read",
+  footerMadeBy:
+    "Made by Isha volunteers. Not an official Isha Foundation site.",
+  footerLicence: "Code and content under the MIT licence.",
+  notFound: "Page not found",
+  notFoundText: "This page does not exist, or it has moved.",
+  backHome: "Back to the home page",
+};
+
+const RU: Strings = {
+  siteName: "Праническая диета",
+  tagline: "Быстрая и простая вегетарианская еда, после которой легко и бодро.",
+  nav: { recipes: "Рецепты", articles: "Статьи", about: "О сайте" },
+  languageName: "Русский",
+  region: "Регион",
+  allRegions: "Все регионы",
+  regions: { india: "Индия", europe: "Европа", russia: "Россия" },
+  categories: {
+    breakfast: "Завтраки",
+    main: "Основные блюда",
+    soup: "Супы",
+    salad: "Салаты",
+    side: "Гарниры",
+    sauce: "Соусы",
+    snack: "Закуски",
+    dessert: "Десерты",
+    drink: "Напитки",
+  },
+  tags: {
+    raw: "сыроедение",
+    "no-cook": "без варки",
+    sprouts: "проростки",
+    "one-pot": "в одной кастрюле",
+    "make-ahead": "можно заранее",
+    vegan: "веганское",
+    "gluten-free": "без глютена",
+    "nut-free": "без орехов",
+    "under-15-min": "до 15 минут",
+    "under-30-min": "до 30 минут",
+  },
+  searchPlaceholder: "Найти рецепт или продукт",
+  searchLabel: "Поиск",
+  allCategories: "Все",
+  noResults: "Ничего не нашлось. Попробуйте меньше слов или другой регион.",
+  minutes: (count) => `${String(count)} мин`,
+  servings: "Порции",
+  fewerServings: "Меньше порций",
+  moreServings: "Больше порций",
+  ingredients: "Ингредиенты",
+  method: "Приготовление",
+  tips: "Советы",
+  optional: "по желанию",
+  insteadOf: (name) => `в оригинале: ${name}`,
+  substituteIn: (region, name) => `${region}: ${name}`,
+  negativeNotice: (names) =>
+    `Содержит: ${names}. Это не пранические продукты, их можно не добавлять.`,
+  pranicLink: "Почему?",
+  quickRecipes: "Готово за 15 минут",
+  browseByCategory: "Выберите блюдо",
+  allRecipes: "Все рецепты",
+  readMore: "Читать",
+  footerMadeBy: "Сделано волонтёрами Иши. Это не официальный сайт Фонда Иша.",
+  footerLicence: "Код и тексты под лицензией MIT.",
+  notFound: "Страница не найдена",
+  notFoundText: "Такой страницы нет, или она переехала.",
+  backHome: "На главную",
+};
+
+export const STRINGS: Readonly<Record<Language, Strings>> = { en: EN, ru: RU };

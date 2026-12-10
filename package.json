@@ -1,0 +1,50 @@
+{
+  "name": "pranic-diet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quick, easy, healthy vegetarian recipes in English and Russian, in the spirit of Isha's guidance on pranic food.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "build": "tsx src/build/main.ts",
+    "preview": "tsx src/build/main.ts --base / && tsx src/build/serve.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint --type-aware --deny-warnings && depcruise src content tests --config .dependency-cruiser.mjs",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "check": "npm run format:check && npm run typecheck && npm run lint && npm run coverage && npm run build",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sadhgurum/pranic-diet"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "dependency-cruiser": "^18.9.1",
+    "esbuild": "^0.28.2",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "tsx": "^4.23.15",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/fira-sans": "^5.3.1",
+    "@fontsource/literata": "^5.3.1",
+    "marked": "^18.4.1"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}
