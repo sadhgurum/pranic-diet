@@ -29,9 +29,9 @@ const notice = (context: PageContext, entry: RecipeEntry): SafeHtml => {
   if (entry.negative.length === 0) return html``;
   const { site, language } = context;
   const strings = STRINGS[language];
-  const names = entry.negative
-    .map((id) => site.ingredients[id]?.name[language] ?? id)
-    .join(", ");
+  const names = entry.negative.map(
+    (id) => site.ingredients[id]?.name[language] ?? id,
+  );
   const why =
     findArticle(site.articles, PRANIC_ARTICLE, language) === undefined
       ? ""

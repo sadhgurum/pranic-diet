@@ -29,7 +29,7 @@ export interface Strings {
   readonly optional: string;
   readonly insteadOf: (name: string) => string;
   readonly substituteIn: (region: string, name: string) => string;
-  readonly negativeNotice: (names: string) => string;
+  readonly negativeNotice: (names: readonly string[]) => string;
   readonly pranicLink: string;
   readonly quickRecipes: string;
   readonly browseByCategory: string;
@@ -41,6 +41,10 @@ export interface Strings {
   readonly notFoundText: string;
   readonly backHome: string;
 }
+
+/** Joins names as a sentence list: "a, b and c". */
+const list = (language: Language, names: readonly string[]): string =>
+  new Intl.ListFormat(language, { type: "conjunction" }).format(names);
 
 const EN: Strings = {
   siteName: "Pranic Diet",
@@ -88,7 +92,9 @@ const EN: Strings = {
   insteadOf: (name) => `instead of ${name}`,
   substituteIn: (region, name) => `in ${region}: ${name}`,
   negativeNotice: (names) =>
-    `Contains ${names}: not pranic; you can leave it out.`,
+    names.length === 1
+      ? `Contains ${list("en", names)}, which is not pranic. You can leave it out.`
+      : `Contains ${list("en", names)}, which are not pranic. You can leave them out.`,
   pranicLink: "Why?",
   quickRecipes: "Ready in 15 minutes",
   browseByCategory: "Browse by kind of dish",
@@ -148,7 +154,9 @@ const RU: Strings = {
   insteadOf: (name) => `в оригинале: ${name}`,
   substituteIn: (region, name) => `${region}: ${name}`,
   negativeNotice: (names) =>
-    `Содержит: ${names}. Это не пранические продукты, их можно не добавлять.`,
+    names.length === 1
+      ? `Содержит: ${list("ru", names)}. Это не пранический продукт, его можно не добавлять.`
+      : `Содержит: ${list("ru", names)}. Это не пранические продукты, их можно не добавлять.`,
   pranicLink: "Почему?",
   quickRecipes: "Готово за 15 минут",
   browseByCategory: "Выберите блюдо",

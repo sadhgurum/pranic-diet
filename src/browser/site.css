@@ -271,8 +271,6 @@ h3 {
 
 .eyebrow {
   font: 500 13px / 1.5 var(--font-sans);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   margin: 0 0 8px;
   color: var(--ink-subtle);
 }

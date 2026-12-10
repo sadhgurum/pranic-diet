@@ -1,4 +1,4 @@
-import { join } from "node:path";
+import { resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { BuildError, buildSite } from "./site.ts";
 
@@ -12,8 +12,8 @@ const { values } = parseArgs({
 
 try {
   const site = await buildSite({
-    contentDir: join(process.cwd(), values.content),
-    outDir: join(process.cwd(), values.out),
+    contentDir: resolve(values.content),
+    outDir: resolve(values.out),
     base: values.base,
   });
   console.log(
