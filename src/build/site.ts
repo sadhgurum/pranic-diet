@@ -41,6 +41,13 @@ export const checkContent = (content: Content): readonly string[] => [
   ),
   ...checkArticleLanguages(content.articles),
   ...checkArticleLanguages(content.pages),
+  ...content.recipes.flatMap(({ slug, recipe }) =>
+    recipe.photo === undefined || content.photos.includes(recipe.photo)
+      ? []
+      : [
+          `Recipe "${slug}" names photo "${recipe.photo}", which is not in content/photos.`,
+        ],
+  ),
 ];
 
 const writePages = async (outDir: string, pages: Pages): Promise<void> => {

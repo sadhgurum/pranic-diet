@@ -26,6 +26,8 @@ export interface Content {
   readonly recipes: readonly RecipeFile[];
   readonly articles: readonly ArticleFile[];
   readonly pages: readonly ArticleFile[];
+  /** File names in content/photos. */
+  readonly photos: readonly string[];
 }
 
 /** A content file that cannot be read; the message says which and why. */
@@ -146,11 +148,15 @@ const loadMarkdownDir = async (
 
 /** Reads every content file under `dir`. */
 export const loadContent = async (dir: string): Promise<Content> => {
-  const [ingredients, recipes, articles, pages] = await Promise.all([
-    loadIngredients(dir),
-    loadRecipes(dir),
-    loadMarkdownDir(dir, "articles"),
-    loadMarkdownDir(dir, "pages"),
-  ]);
-  return { ingredients, recipes, articles, pages };
+  const [ingredients, recipes, articles, pages, photoPaths] = await Promise.all(
+    [
+      loadIngredients(dir),
+      loadRecipes(dir),
+      loadMarkdownDir(dir, "articles"),
+      loadMarkdownDir(dir, "pages"),
+      sorted("photos/*", dir),
+    ],
+  );
+  const photos = photoPaths.map((path) => path.slice("photos/".length));
+  return { ingredients, recipes, articles, pages, photos };
 };

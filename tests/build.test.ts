@@ -119,9 +119,10 @@ describe("build", () => {
     await expect(failed).rejects.toBeInstanceOf(BuildError);
     await expect(failed).rejects.toThrow(
       [
-        "The content has 2 problem(s):",
+        "The content has 3 problem(s):",
         '  - Recipe "slow-stew" takes 90 minutes; it must take 1 to 60.',
         '  - Recipe "slow-stew" uses unknown Ingredient "dragonfruit".',
+        '  - Recipe "slow-stew" names photo "stew.avif", which is not in content/photos.',
       ].join("\n"),
     );
   });
