@@ -18,6 +18,7 @@ export interface Strings {
   readonly searchPlaceholder: string;
   readonly searchLabel: string;
   readonly allCategories: string;
+  readonly filterTags: string;
   readonly noResults: string;
   readonly minutes: (count: number) => string;
   readonly servings: string;
@@ -34,6 +35,7 @@ export interface Strings {
   readonly quickRecipes: string;
   readonly browseByCategory: string;
   readonly allRecipes: string;
+  readonly allArticles: string;
   readonly readMore: string;
   readonly footerMadeBy: string;
   readonly footerLicence: string;
@@ -80,6 +82,7 @@ const EN: Strings = {
   searchPlaceholder: "Search recipes or ingredients",
   searchLabel: "Search",
   allCategories: "All",
+  filterTags: "Recipe tags",
   noResults: "No recipes match. Try fewer words or another Region.",
   minutes: (count) => `${String(count)} min`,
   servings: "Servings",
@@ -97,8 +100,9 @@ const EN: Strings = {
       : `Contains ${list("en", names)}, which are not pranic. You can leave them out.`,
   pranicLink: "Why?",
   quickRecipes: "Ready in 15 minutes",
-  browseByCategory: "Browse by kind of dish",
+  browseByCategory: "Browse by Category",
   allRecipes: "All recipes",
+  allArticles: "All articles",
   readMore: "Read",
   footerMadeBy:
     "Made by Isha volunteers. Not an official Isha Foundation site.",
@@ -142,6 +146,7 @@ const RU: Strings = {
   searchPlaceholder: "Найти рецепт или продукт",
   searchLabel: "Поиск",
   allCategories: "Все",
+  filterTags: "Теги рецептов",
   noResults: "Ничего не нашлось. Попробуйте меньше слов или другой регион.",
   minutes: (count) => `${String(count)} мин`,
   servings: "Порции",
@@ -159,8 +164,9 @@ const RU: Strings = {
       : `Содержит: ${list("ru", names)}. Это не пранические продукты, их можно не добавлять.`,
   pranicLink: "Почему?",
   quickRecipes: "Готово за 15 минут",
-  browseByCategory: "Выберите блюдо",
+  browseByCategory: "Категории рецептов",
   allRecipes: "Все рецепты",
+  allArticles: "Все статьи",
   readMore: "Читать",
   footerMadeBy: "Сделано волонтерами Иши. Это не официальный сайт Фонда Иша.",
   footerLicence: "Код и тексты под лицензией MIT.",

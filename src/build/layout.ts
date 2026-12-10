@@ -50,8 +50,15 @@ const languageLinks = (context: PageContext): SafeHtml[] =>
 const header = (context: PageContext): SafeHtml => {
   const { site, language } = context;
   const strings = STRINGS[language];
-  const link = (path: string, label: string): SafeHtml =>
-    html`<a href="${pageUrl(site, language, path)}"${context.path.startsWith(path) && path !== "" ? html` aria-current="page"` : ""}>${label}</a>`;
+  const link = (path: string, label: string): SafeHtml => {
+    if (context.path === path) {
+      return html`<a href="${pageUrl(site, language, path)}" aria-current="page">${label}</a>`;
+    }
+    const inSection =
+      context.path.startsWith(path) ||
+      (path === "recipes/" && context.path.startsWith("categories/"));
+    return html`<a href="${pageUrl(site, language, path)}"${inSection ? html` aria-current="location"` : ""}>${label}</a>`;
+  };
   return html`<header class="site-header">
     <div class="container header-row">
       <a class="brand" href="${pageUrl(site, language, "")}">${strings.siteName}</a>

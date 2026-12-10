@@ -1,6 +1,6 @@
 ---
-title: Pranic Diet
+title: Simple Vegetarian Food
 summary: Quick, simple vegetarian recipes for people with little time.
 ---
 
-Simple vegetarian food that is quick to make and leaves you light and energetic. Every recipe here takes an hour or less, most take under thirty minutes, and all use ingredients you can find in an ordinary shop.
+Quick recipes with ingredients you can find in an ordinary shop. Most take under 30 minutes, and all are ready within an hour.

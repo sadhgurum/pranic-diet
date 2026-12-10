@@ -32,9 +32,9 @@ export const recipeCard = (
       ${recipePhoto(context, entry, "card-photo")}
       <div class="card-body">
         <p class="card-category">${strings.categories[entry.recipe.category]}</p>
+        <p class="card-meta"><span class="time">${strings.minutes(entry.recipe.minutes)}</span></p>
         <h3 class="card-title">${text.title}</h3>
         <p class="card-summary">${text.summary}</p>
-        <p class="card-meta"><span class="time">${strings.minutes(entry.recipe.minutes)}</span></p>
       </div>
     </a>
   </li>`;

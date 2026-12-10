@@ -11,6 +11,7 @@ import { findArticle } from "./model.ts";
 import type { ArticleFile } from "./load.ts";
 
 const QUICK_ON_HOME = 6;
+const HOME_FEATURE = "namaste-buckwheat";
 
 const searchForm = (context: PageContext): SafeHtml => {
   const strings = STRINGS[context.language];
@@ -51,6 +52,8 @@ export const homePage = (context: PageContext): PageContent => {
   const { site, language } = context;
   const strings = STRINGS[language];
   const intro = findArticle(site.pages, "home", language);
+  const feature = site.recipes.find((entry) => entry.slug === HOME_FEATURE);
+  const photo = feature?.recipe.photo;
   const quick = site.recipes
     .filter((entry) => entry.tags.includes("under-15-min"))
     // Dishes with a photo first: the home page should show food, not placeholders.
@@ -65,17 +68,27 @@ export const homePage = (context: PageContext): PageContent => {
     description: strings.tagline,
     body: html`<section class="hero">
       <div class="container hero-inner">
-        <h1 class="hand">${intro?.title ?? strings.siteName}</h1>
-        <div class="hero-text prose">${raw(intro?.html ?? html`<p>${strings.tagline}</p>`.value)}</div>
-        ${searchForm(context)}
+        <div class="hero-copy">
+          <h1>${intro?.title ?? strings.siteName}</h1>
+          <div class="hero-text">${raw(intro?.html ?? html`<p>${strings.tagline}</p>`.value)}</div>
+          ${searchForm(context)}
+        </div>
+        ${
+          feature === undefined || photo === undefined
+            ? ""
+            : html`<a class="hero-feature" href="${pageUrl(site, language, `recipes/${feature.slug}/`)}">
+          <img src="${siteUrl(site, `photos/${photo}`)}" alt="" fetchpriority="high">
+          <span class="feature-caption"><span>${feature.recipe[language].title}</span><span aria-hidden="true">↗</span></span>
+        </a>`
+        }
       </div>
     </section>
     <section class="container section">
       <h2>${strings.browseByCategory}</h2>
       ${categoryTiles(context)}
     </section>
-    ${quick.length === 0 ? "" : html`<section class="container section"><h2>${strings.quickRecipes}</h2>${recipeGrid(context, quick)}<p><a class="button" href="${pageUrl(site, language, "recipes/")}">${strings.allRecipes}</a></p></section>`}
-    <section class="section band"><div class="container"><h2>${strings.nav.articles}</h2>${articleList(context, articlesIn(site, language).slice(0, 4))}</div></section>`,
+    ${quick.length === 0 ? "" : html`<section class="container section"><div class="section-heading"><h2>${strings.quickRecipes}</h2><a class="text-link" href="${pageUrl(site, language, "recipes/")}">${strings.allRecipes} <span aria-hidden="true">↗</span></a></div>${recipeGrid(context, quick)}</section>`}
+    <section class="section band"><div class="container"><div class="section-heading"><h2>${strings.nav.articles}</h2><a class="text-link" href="${pageUrl(site, language, "articles/")}">${strings.allArticles} <span aria-hidden="true">↗</span></a></div>${articleList(context, articlesIn(site, language).slice(0, 4))}</div></section>`,
   };
 };
 
@@ -90,11 +103,11 @@ const filterChips = (context: PageContext): SafeHtml => {
   );
   return html`<div class="filters" data-filters>
     ${searchForm(context)}
-    <div class="chips" role="group" aria-label="${strings.nav.recipes}">
+    <div class="chips" role="group" aria-label="${strings.browseByCategory}">
       <button type="button" class="chip" data-category-filter="" aria-pressed="true">${strings.allCategories}</button>
       ${categories.map((category) => html`<button type="button" class="chip" data-category-filter="${category}" aria-pressed="false">${strings.categories[category]}</button>`)}
     </div>
-    <div class="chips" role="group" aria-label="Tags">
+    <div class="chips" role="group" aria-label="${strings.filterTags}">
       ${tags.map((tag) => html`<button type="button" class="chip chip-tag" data-tag-filter="${tag}" aria-pressed="false">${strings.tags[tag]}</button>`)}
     </div>
   </div>`;
