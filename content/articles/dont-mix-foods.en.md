@@ -2,7 +2,7 @@
 title: Why not to mix many foods in one meal
 summary: Why a meal of two or three well-matched dishes is easier on the body than a little of everything.
 order: 4
-photo: dont-mix-foods.avif
+photo: dont-mix-foods.jpg
 tags: digestion, pranic-food
 ---
 

@@ -5,7 +5,7 @@ export default {
   category: "soup",
   tags: ["one-pot"],
   minutes: 15,
-  photo: "broccoli.avif",
+  photo: "broccoli.jpg",
   ingredients: [
     { ingredient: "ghee", amount: 13 },
     { ingredient: "cinnamon-stick", amount: 3 },

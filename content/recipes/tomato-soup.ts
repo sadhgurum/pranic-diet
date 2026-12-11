@@ -5,7 +5,7 @@ export default {
   category: "soup",
   tags: ["one-pot"],
   minutes: 15,
-  photo: "tomatoe-soup.avif",
+  photo: "tomatoe-soup.jpg",
   ingredients: [
     { ingredient: "ghee", amount: 6 },
     { ingredient: "wheat-flour", amount: 3.5 },

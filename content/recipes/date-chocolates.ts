@@ -5,7 +5,7 @@ export default {
   category: "dessert",
   tags: ["no-cook"],
   minutes: 20,
-  photo: "choco.avif",
+  photo: "choco.jpg",
   ingredients: [
     {
       ingredient: "green-buckwheat",

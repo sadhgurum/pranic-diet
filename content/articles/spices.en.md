@@ -2,7 +2,7 @@
 title: Spices
 summary: The six tastes that make any dish complete, which spices to keep at hand, their many names, how to fry them, and what to use instead of sugar, salt and vinegar.
 order: 11
-photo: article-spices.avif
+photo: article-spices.jpg
 tags: ingredients, cooking
 ---
 
@@ -66,7 +66,7 @@ Ginger, black pepper, lemon and fresh herbs will give a dish plenty of life with
 
 Spices are the easiest way to make a dish richer. Just do not use food to fill an emotional gap: work you love matters far more than what is on your plate.
 
-![The six tastes](../../../photos/six-tastes.avif)
+![The six tastes](../../../photos/six-tastes.jpg)
 
 ## Spices to keep at hand
 
@@ -116,7 +116,7 @@ The simplest way to store them is in small airtight jars, one for each spice. Th
 
 ## Spice names
 
-![Spices](../../../photos/spices.avif)
+![Spices](../../../photos/spices.jpg)
 
 People often get confused in the shop because one spice can go by several names. Here are the most common ones:
 

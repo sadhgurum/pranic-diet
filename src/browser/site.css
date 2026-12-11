@@ -477,7 +477,7 @@ h3 {
 
 .hero-feature img {
   width: 100%;
-  aspect-ratio: 6 / 5;
+  aspect-ratio: 40 / 21;
   object-fit: cover;
   border-radius: inherit;
 }
@@ -658,7 +658,7 @@ h3 {
 .card-photo,
 .recipe-photo {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 40 / 21;
   object-fit: cover;
   border-radius: var(--radius);
 }
@@ -937,7 +937,7 @@ h3 {
 
 .article-thumbnail {
   width: clamp(4.5rem, 18vw, 8rem);
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 40 / 21;
   object-fit: cover;
   border-radius: var(--radius);
   flex: none;
@@ -945,7 +945,7 @@ h3 {
 
 .article-photo {
   width: 100%;
-  max-height: 28rem;
+  aspect-ratio: 40 / 21;
   object-fit: cover;
   border-radius: var(--radius-large);
   margin-block-end: 1.5rem;
@@ -1132,10 +1132,6 @@ main:has(> .band:last-child) + .site-footer {
 
   .hero h1 {
     max-width: 15ch;
-  }
-
-  .hero-feature img {
-    aspect-ratio: 16 / 10;
   }
 
   .card-grid {

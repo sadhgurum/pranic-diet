@@ -5,7 +5,7 @@ export default {
   category: "salad",
   tags: ["raw", "no-cook"],
   minutes: 10,
-  photo: "salat-tomato.avif",
+  photo: "salat-tomato.jpg",
   ingredients: [
     { ingredient: "olive-oil", amount: 24, optional: true },
     { ingredient: "lemon-juice", amount: 24 },

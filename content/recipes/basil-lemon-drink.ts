@@ -5,7 +5,7 @@ export default {
   category: "drink",
   tags: ["no-cook"],
   minutes: 15,
-  photo: "basil.avif",
+  photo: "basil.jpg",
   ingredients: [
     { ingredient: "basil", amount: 10 },
     { ingredient: "boiling-water", amount: 500 },

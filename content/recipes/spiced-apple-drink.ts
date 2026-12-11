@@ -5,7 +5,7 @@ export default {
   category: "drink",
   tags: ["one-pot"],
   minutes: 10,
-  photo: "apple.avif",
+  photo: "apple.jpg",
   ingredients: [
     {
       ingredient: "apple",

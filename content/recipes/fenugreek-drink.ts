@@ -5,7 +5,7 @@ export default {
   category: "drink",
   tags: ["one-pot"],
   minutes: 20,
-  photo: "fenugreek.avif",
+  photo: "fenugreek.jpg",
   ingredients: [
     { ingredient: "boiling-water", amount: 500 },
     { ingredient: "fenugreek", amount: 11 },

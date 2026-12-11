@@ -5,7 +5,7 @@ export default {
   category: "salad",
   tags: ["sprouts", "make-ahead", "raw", "no-cook"],
   minutes: 5,
-  photo: "sweet-mung-sprout-salad.avif",
+  photo: "sweet-mung-sprout-salad.jpg",
   ingredients: [
     { ingredient: "mung-sprouts", amount: 300 },
     {

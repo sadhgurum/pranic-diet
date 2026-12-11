@@ -2,7 +2,7 @@
 title: Мед: как его употреблять
 summary: Как мед действует на организм — словами Садхгуру, как его принимать и чего следует избегать.
 order: 8
-photo: honey.avif
+photo: honey.jpg
 tags: ingredients, pranic-food
 ---
 

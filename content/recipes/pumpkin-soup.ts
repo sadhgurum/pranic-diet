@@ -5,7 +5,7 @@ export default {
   category: "soup",
   tags: ["one-pot"],
   minutes: 15,
-  photo: "soup2.avif",
+  photo: "soup2.jpg",
   ingredients: [
     {
       ingredient: "pumpkin",

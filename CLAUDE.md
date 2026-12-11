@@ -15,3 +15,7 @@ Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/ag
 ### Coding standards
 
 Lint straitjacket, folder boundaries, tests and content rules. See `docs/agents/coding-standards.md`.
+
+### Images
+
+Use a single JPEG cover for each recipe or article, sized 1200 × 630 pixels for the page and social previews. Use the same cover in Open Graph metadata. Optimise the file size while preserving image quality.

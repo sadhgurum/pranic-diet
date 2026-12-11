@@ -5,7 +5,7 @@ export default {
   category: "snack",
   tags: ["raw", "no-cook"],
   minutes: 10,
-  photo: "balls.avif",
+  photo: "balls.jpg",
   ingredients: [
     { ingredient: "walnuts", amount: 40 },
     { ingredient: "coriander", amount: 16 },

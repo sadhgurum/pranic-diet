@@ -2,7 +2,7 @@
 title: Вода: как и когда пить
 summary: Как хранить воду, сколько и какой температуры ее пить и почему к ней стоит относиться с почтением.
 order: 5
-photo: water.avif
+photo: water.jpg
 tags: hydration, pranic-food
 ---
 

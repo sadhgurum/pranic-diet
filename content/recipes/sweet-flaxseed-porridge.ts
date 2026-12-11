@@ -5,7 +5,7 @@ export default {
   category: "breakfast",
   tags: ["raw", "no-cook"],
   minutes: 5,
-  photo: "len.avif",
+  photo: "len.jpg",
   ingredients: [
     {
       ingredient: "flaxseed",

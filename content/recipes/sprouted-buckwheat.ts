@@ -5,7 +5,7 @@ export default {
   category: "side",
   tags: ["raw", "no-cook", "sprouts", "make-ahead"],
   minutes: 10,
-  photo: "grech.avif",
+  photo: "grech.jpg",
   ingredients: [
     {
       ingredient: "green-buckwheat",

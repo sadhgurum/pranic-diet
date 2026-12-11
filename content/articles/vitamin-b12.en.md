@@ -2,7 +2,7 @@
 title: Vitamin B12
 summary: What can cause a B12 deficiency, how to notice it, and what to do about it on a vegetarian or vegan diet.
 order: 7
-photo: vitamin-b12.avif
+photo: vitamin-b12.jpg
 tags: nutrition
 ---
 

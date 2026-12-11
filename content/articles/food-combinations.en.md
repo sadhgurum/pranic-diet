@@ -2,7 +2,7 @@
 title: Food combinations
 summary: Which foods digest well together, which are better eaten apart, and why.
 order: 3
-photo: food-combinations.avif
+photo: food-combinations.jpg
 tags: digestion, pranic-food
 ---
 

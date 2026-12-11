@@ -5,7 +5,7 @@ export default {
   category: "side",
   tags: ["one-pot"],
   minutes: 25,
-  photo: "buckwheat.avif",
+  photo: "buckwheat.jpg",
   ingredients: [
     { ingredient: "buckwheat", amount: 100 },
     { ingredient: "ghee", amount: 5 },

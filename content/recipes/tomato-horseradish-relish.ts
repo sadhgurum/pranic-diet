@@ -5,7 +5,7 @@ export default {
   category: "sauce",
   tags: ["raw", "no-cook", "make-ahead"],
   minutes: 15,
-  photo: "khren.avif",
+  photo: "khren.jpg",
   ingredients: [
     { ingredient: "tomato", amount: 80, note: { en: "ripe", ru: "спелые" } },
     {

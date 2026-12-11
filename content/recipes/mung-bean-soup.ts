@@ -5,7 +5,7 @@ export default {
   category: "soup",
   tags: ["one-pot"],
   minutes: 45,
-  photo: "mash.avif",
+  photo: "mash.jpg",
   ingredients: [
     { ingredient: "mung-beans", amount: 88 },
     {

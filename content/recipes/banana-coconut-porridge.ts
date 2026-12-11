@@ -5,7 +5,7 @@ export default {
   category: "breakfast",
   tags: ["no-cook"],
   minutes: 10,
-  photo: "banana-coconut-porridge.avif",
+  photo: "banana-coconut-porridge.jpg",
   ingredients: [
     { ingredient: "banana", amount: 420, note: { en: "ripe", ru: "спелые" } },
     {

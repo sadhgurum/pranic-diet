@@ -5,7 +5,7 @@ export default {
   category: "drink",
   tags: ["one-pot"],
   minutes: 15,
-  photo: "tea.avif",
+  photo: "tea.jpg",
   ingredients: [
     { ingredient: "boiling-water", amount: 290 },
     { ingredient: "nutmeg", amount: 0.6 },

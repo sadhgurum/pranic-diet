@@ -5,7 +5,7 @@ export default {
   category: "drink",
   tags: ["one-pot"],
   minutes: 15,
-  photo: "ginger.avif",
+  photo: "ginger.jpg",
   ingredients: [
     {
       ingredient: "ginger",

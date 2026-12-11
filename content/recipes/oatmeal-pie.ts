@@ -5,7 +5,7 @@ export default {
   category: "dessert",
   tags: [],
   minutes: 35,
-  photo: "oatmeal-pie.avif",
+  photo: "oatmeal-pie.jpg",
   ingredients: [
     { ingredient: "sugar", amount: 32 },
     { ingredient: "kefir", amount: 40, substitutes: { india: "yoghurt" } },

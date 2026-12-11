@@ -5,7 +5,7 @@ export default {
   category: "soup",
   tags: ["one-pot"],
   minutes: 35,
-  photo: "beetroot-coconut-soup.avif",
+  photo: "beetroot-coconut-soup.jpg",
   ingredients: [
     {
       ingredient: "beetroot",

@@ -5,7 +5,7 @@ export default {
   category: "dessert",
   tags: ["raw", "no-cook"],
   minutes: 20,
-  photo: "lemon-balls.avif",
+  photo: "lemon-balls.jpg",
   ingredients: [
     { ingredient: "dried-apricots", amount: 125 },
     { ingredient: "desiccated-coconut", amount: 25 },

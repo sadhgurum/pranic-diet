@@ -3,6 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "breakfast",
+  photo: "vegetable-upma.jpg",
   tags: ["one-pot"],
   minutes: 25,
   ingredients: [

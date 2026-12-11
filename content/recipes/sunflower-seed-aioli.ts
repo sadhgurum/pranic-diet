@@ -5,7 +5,7 @@ export default {
   category: "sauce",
   tags: ["raw", "no-cook"],
   minutes: 10,
-  photo: "aiolli.avif",
+  photo: "aiolli.jpg",
   ingredients: [
     {
       ingredient: "sunflower-seeds",

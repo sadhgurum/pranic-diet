@@ -182,5 +182,12 @@ export const loadContent = async (dir: string): Promise<Content> => {
       contentAddedDates(dir),
     ]);
   const photos = photoPaths.map((path) => path.slice("photos/".length));
-  return { ingredients, recipes, articles, pages, photos, addedDates };
+  return {
+    ingredients,
+    recipes,
+    articles,
+    pages,
+    photos,
+    addedDates,
+  };
 };

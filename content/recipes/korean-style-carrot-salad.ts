@@ -5,7 +5,7 @@ export default {
   category: "salad",
   tags: ["raw", "no-cook", "make-ahead"],
   minutes: 10,
-  photo: "carrot.avif",
+  photo: "carrot.jpg",
   ingredients: [
     {
       ingredient: "carrot",

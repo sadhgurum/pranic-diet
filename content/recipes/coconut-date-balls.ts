@@ -5,7 +5,7 @@ export default {
   category: "dessert",
   tags: ["raw", "no-cook"],
   minutes: 20,
-  photo: "raf.avif",
+  photo: "raf.jpg",
   ingredients: [
     {
       ingredient: "dates",

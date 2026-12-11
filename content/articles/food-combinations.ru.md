@@ -2,7 +2,7 @@
 title: Сочетание продуктов
 summary: Какие продукты хорошо перевариваются вместе, какие лучше есть отдельно и почему.
 order: 3
-photo: food-combinations.avif
+photo: food-combinations.jpg
 tags: digestion, pranic-food
 ---
 

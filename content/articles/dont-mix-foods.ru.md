@@ -2,7 +2,7 @@
 title: Почему не стоит смешивать много продуктов за один прием пищи
 summary: Почему два-три хорошо сочетающихся блюда легче для тела, чем понемногу от всего.
 order: 4
-photo: dont-mix-foods.avif
+photo: dont-mix-foods.jpg
 tags: digestion, pranic-food
 ---
 

@@ -5,7 +5,7 @@ export default {
   category: "side",
   tags: ["one-pot"],
   minutes: 10,
-  photo: "beans.avif",
+  photo: "beans.jpg",
   ingredients: [
     { ingredient: "ghee", amount: 33 },
     {

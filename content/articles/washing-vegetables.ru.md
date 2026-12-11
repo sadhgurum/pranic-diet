@@ -2,7 +2,7 @@
 title: Как мыть овощи
 summary: Традиционные способы мытья овощей с куркумой, солью или листьями нима, о которых рассказывает Садхгуру, и рекомендации FDA.
 order: 9
-photo: washing-vegetables.avif
+photo: washing-vegetables.jpg
 tags: cooking
 ---
 

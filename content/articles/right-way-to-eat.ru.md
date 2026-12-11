@@ -2,7 +2,7 @@
 title: Сколько есть и как жевать
 summary: Йогическое правило 24 ложек пищи, каждую из которых пережевывают не меньше 24 раз, словами Садхгуру.
 order: 2
-photo: right-way-to-eat.avif
+photo: right-way-to-eat.jpg
 tags: digestion, pranic-food
 ---
 

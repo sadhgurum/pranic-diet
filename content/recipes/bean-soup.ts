@@ -5,7 +5,7 @@ export default {
   category: "soup",
   tags: [],
   minutes: 40,
-  photo: "beans-soup.avif",
+  photo: "beans-soup.jpg",
   ingredients: [
     {
       ingredient: "red-beans-cooked",

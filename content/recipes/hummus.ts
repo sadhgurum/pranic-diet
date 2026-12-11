@@ -5,7 +5,7 @@ export default {
   category: "sauce",
   tags: ["no-cook", "make-ahead"],
   minutes: 10,
-  photo: "humus.avif",
+  photo: "humus.jpg",
   ingredients: [
     { ingredient: "chickpeas-cooked", amount: 44 },
     { ingredient: "lemon-juice", amount: 2.5 },

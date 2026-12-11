@@ -2,7 +2,7 @@
 title: How to wash vegetables
 summary: Sadhguru’s traditional ways to wash vegetables with turmeric, salt or neem, with a note on FDA guidance.
 order: 9
-photo: washing-vegetables.avif
+photo: washing-vegetables.jpg
 tags: cooking
 ---
 

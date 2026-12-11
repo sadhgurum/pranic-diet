@@ -122,6 +122,7 @@ export const recipePage = (
   return {
     title: text.title,
     description: text.summary,
+    photo: entry.recipe.photo,
     body: body(context, entry),
   };
 };

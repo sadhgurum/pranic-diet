@@ -2,7 +2,7 @@
 title: Витамин B12
 summary: Отчего возникает дефицит B12, как его заметить и что с ним делать при вегетарианском или веганском питании.
 order: 7
-photo: vitamin-b12.avif
+photo: vitamin-b12.jpg
 tags: nutrition
 ---
 

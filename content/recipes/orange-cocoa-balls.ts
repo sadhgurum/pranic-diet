@@ -5,7 +5,7 @@ export default {
   category: "dessert",
   tags: ["raw", "no-cook"],
   minutes: 20,
-  photo: "orange-balls.avif",
+  photo: "orange-balls.jpg",
   ingredients: [
     {
       ingredient: "green-buckwheat",

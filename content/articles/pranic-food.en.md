@@ -2,7 +2,7 @@
 title: Positive & Negative Pranic Food
 summary: How the yogic tradition sorts food by what it does to your vitality, with a simple list of what is pranic, neutral and negative-pranic.
 order: 1
-photo: pranic-food.avif
+photo: pranic-food.jpg
 tags: pranic-food, nutrition
 ---
 

@@ -5,7 +5,7 @@ export default {
   category: "drink",
   tags: ["no-cook"],
   minutes: 15,
-  photo: "royal.avif",
+  photo: "royal.jpg",
   ingredients: [
     { ingredient: "boiling-water", amount: 500 },
     { ingredient: "saffron", amount: 0.1 },

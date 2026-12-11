@@ -5,7 +5,7 @@ export default {
   category: "dessert",
   tags: ["raw", "no-cook"],
   minutes: 5,
-  photo: "halva.avif",
+  photo: "halva.jpg",
   ingredients: [
     {
       ingredient: "sunflower-seeds",

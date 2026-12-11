@@ -5,7 +5,7 @@ export default {
   category: "main",
   tags: ["one-pot"],
   minutes: 30,
-  photo: "lobio.avif",
+  photo: "lobio.jpg",
   ingredients: [
     {
       ingredient: "red-beans-cooked",

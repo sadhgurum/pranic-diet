@@ -5,7 +5,7 @@ export default {
   category: "soup",
   tags: ["one-pot"],
   minutes: 20,
-  photo: "soup-lentils.avif",
+  photo: "soup-lentils.jpg",
   ingredients: [
     { ingredient: "red-lentils", amount: 65 },
     { ingredient: "boiling-water", amount: 500 },

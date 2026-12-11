@@ -235,6 +235,7 @@ export const articlePage = (
 ): PageContent => ({
   title: article.title,
   description: article.summary,
+  photo: article.photo,
   body: html`<article class="container section narrow">
     ${context.path.startsWith("articles/") ? html`<div class="article-metadata">${articleTopics(context, article, true)}${addedDate(context, articleSource(article))}</div>` : ""}
     <h1>${article.title}</h1>
