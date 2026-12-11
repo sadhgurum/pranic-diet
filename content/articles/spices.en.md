@@ -183,7 +183,9 @@ Some everyday seasonings are worth replacing: refined white sugar, table salt, v
 
 ### Sugar
 
-Honey is a good replacement: it tastes better and is kinder to the body. Stir it into warm food, never into boiling hot food, and do not cook it (see [Honey](../honey/)). Jaggery is another good option. If honey does not suit you, try agave, date or grape syrup.
+Honey is a good replacement: it tastes better and is kinder to the body. Stir it into warm food, never into boiling hot food, and do not cook it (see [Honey](../honey/)). If honey does not suit you, try agave, date or grape syrup.
+
+Jaggery, also sold as _gur_, is made by boiling down sugarcane juice or palm sap. It adds a caramel-like flavour and still counts as added sugar. Grate a hard block or shave off a small piece so it dissolves easily. Try stirring it into [sukku coffee](../../recipes/sukku-coffee/) or [ginger and tulsi tea](../../recipes/ginger-tulsi-tea/) a little at a time, tasting as you go. [Indian food standards for jaggery](https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A%281%29.pdf#page=51)
 
 Much of the "brown cane sugar" in shops is ordinary refined sugar with molasses added. Genuine unrefined cane sugar is dense, dark brown, lumpy and fragrant. Even so, it is still sugar.
 

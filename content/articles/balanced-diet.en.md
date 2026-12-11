@@ -36,6 +36,8 @@ Many people worry about B12 deficiency; [Vitamin B12](../vitamin-b12/) covers it
 
 If your digestion is good and you eat a variety of foods and grains, not only rice and wheat, you are likely to get most of what you need. The body and its gut flora can produce some vitamins themselves.
 
+For ideas on what to buy and cook, see the [guide to millets and other whole grains](../whole-grains/).
+
 ## Minerals
 
 Minerals are a little trickier, because the body cannot make them; it can only take them from food. And minerals need to be in the right, organic form for the body to absorb them.

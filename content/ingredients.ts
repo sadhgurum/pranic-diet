@@ -394,6 +394,24 @@ export const INGREDIENTS = {
     measure: "solid",
     gramsPerCup: 200,
   },
+  "ragi-flour": {
+    name: {
+      en: "finger millet flour (ragi)",
+      ru: "мука из пальчатого проса (раги)",
+    },
+    regions: INDIA,
+    pranic: "pranic",
+    measure: "solid",
+  },
+  "urad-flour": {
+    name: {
+      en: "coarse urad dal flour",
+      ru: "мука из урад-дала грубого помола",
+    },
+    regions: INDIA,
+    pranic: "pranic",
+    measure: "solid",
+  },
   semolina: {
     name: { en: "fine wheat semolina (rava)", ru: "манная крупа" },
     regions: ALL,
@@ -947,6 +965,15 @@ export const INGREDIENTS = {
   basil: {
     name: { en: "fresh basil", ru: "свежий базилик" },
     regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
+  },
+  tulsi: {
+    name: {
+      en: "fresh tulsi (holy basil)",
+      ru: "свежий тулси (базилик священный)",
+    },
+    regions: INDIA,
     pranic: "pranic",
     measure: "solid",
   },

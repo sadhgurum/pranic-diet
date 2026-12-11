@@ -1,23 +1,25 @@
 ---
 title: How to wash vegetables
-summary: A simple traditional way to clean vegetables with turmeric, salt or neem instead of rinsing them under the tap.
+summary: Sadhguru’s traditional ways to wash vegetables with turmeric, salt or neem, with a note on FDA guidance.
 order: 9
 photo: washing-vegetables.avif
 tags: cooking
 ---
 
-Rinsing vegetables under chlorinated tap water is not the best way to clean them. Soaking them is better.
+Sadhguru suggests soaking vegetables with turmeric or neem as an alternative to rinsing them under the tap. [Sadhguru’s video on washing vegetables](https://www.instagram.com/reel/C81p7aAvGVT/)
 
 ## Soak in turmeric water
 
-Add a little vibhuti (sacred ash) and turmeric to a bowl of water and soak the vegetables for 15–20 minutes.
+In this method, a little vibhuti (sacred ash) and turmeric are added to a bowl of water, and the vegetables are soaked for 15–20 minutes.
 
-If you don't have sacred ash, a little salt and turmeric will do.
+A little salt can be used in place of the sacred ash.
 
 ## Or use neem
 
-You can also use neem leaves. The beauty of neem is that you can keep the same water for every day. Cover the bottom of a bucket with neem leaves and fill it with water. Each day, put your vegetables in, take them out, and keep the water covered for next time.
+In the traditional neem method, the bottom of a bucket was lined with neem leaves and the bucket was filled with water. Vegetables were dipped into the water and taken out. The water was kept covered and reused over several days.
 
 ## Which container
 
-A metal container is best. Copper or brass is ideal, but steel will do, and glass is fine too.
+Metal was traditionally preferred. Copper or brass were common choices, and steel or glass could also be used.
+
+**FDA guidance.** The U.S. Food and Drug Administration recommends washing fresh produce under plain running water and advises against soaking most fresh produce in standing water. Discard used soaking water after each batch. [FDA advice for home kitchens](https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables) · [FDA guidance on soaking](https://www.fda.gov/food/retail-food-industryregulatory-assistance-training/program-information-manual-retail-food-protection-storage-and-handling-tomatoes)
