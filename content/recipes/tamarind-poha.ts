@@ -4,44 +4,31 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   category: "side",
   tags: [],
-  minutes: 25,
+  minutes: 15,
   ingredients: [
     {
       ingredient: "poha",
-      amount: 26,
+      amount: 40,
     },
     {
-      ingredient: "tamarind-pulp",
-      amount: 8,
+      ingredient: "tamarind-paste",
+      amount: 5,
     },
     {
       ingredient: "water",
-      amount: 60,
+      amount: 20,
     },
     {
       ingredient: "fresh-coconut",
-      amount: 10,
+      amount: 20,
+      substitutes: {
+        europe: "desiccated-coconut",
+        russia: "desiccated-coconut",
+      },
     },
     {
       ingredient: "coriander",
       amount: 5,
-    },
-    {
-      ingredient: "peanuts",
-      amount: 15,
-    },
-    {
-      ingredient: "sunflower-oil",
-      amount: 6,
-    },
-    {
-      ingredient: "mustard-seeds",
-      amount: 1,
-    },
-    {
-      ingredient: "urad-dal",
-      amount: 5,
-      optional: true,
     },
     {
       ingredient: "curry-leaves",
@@ -58,27 +45,29 @@ export default {
   en: {
     title: "Tamarind Poha",
     summary:
-      "Soft flattened rice with tangy tamarind, grated coconut and toasted peanuts.",
+      "Soft flattened rice tossed with tangy tamarind, grated coconut and fresh coriander.",
     steps: [
-      "Rinse the poha in a sieve and let it drain. Leave it to soften for about 10 minutes, or follow the packet instructions.",
-      "Soften the tamarind pulp in hot water. Mash it with a spoon, then strain, pressing the pulp through a sieve and discarding any fibres.",
-      "Toast the peanuts in a dry pan and set aside. Prepare the seasoning in the same pan.",
-      "Heat the oil over medium heat. Add the mustard seeds and let them pop. Lower the heat, stir in the urad dal, if using, and cook until golden. Add the curry leaves, if using, and take the pan off the heat once they sizzle.",
-      "Return the pan to low heat. Pour in the tamarind liquid and simmer until reduced by about half. Fold in the softened poha and grated coconut. Warm through, adding a splash of water if the mixture looks dry.",
-      "Season with salt and black pepper. Top with chopped coriander and toasted peanuts.",
+      "Prepare the poha according to the packet instructions and drain well.",
+      "Stir the tamarind paste into the water. Add the dressing to the poha a little at a time and taste as you go.",
+      "Fold in the coconut, chopped coriander and finely sliced curry leaves, if using. Season with salt and black pepper.",
+    ],
+    variations: [
+      "If you have tamarind pulp, soak a small piece in hot water, mash and strain it. Use the strained liquid to dress the poha.",
+      "For a warm version, pop mustard seeds in a little hot oil and briefly fry the curry leaves. Stir in the tamarind dressing, poha and coconut and warm through. Finish with toasted peanuts.",
     ],
   },
   ru: {
     title: "Поха с тамариндом",
     summary:
-      "Мягкие рисовые хлопья с кислинкой тамаринда, тертым кокосом и поджаренным арахисом.",
+      "Мягкие рисовые хлопья с кислинкой тамаринда, тертым кокосом и свежей кинзой.",
     steps: [
-      "Промойте поху в сите и дайте воде стечь. Оставьте примерно на 10 минут, чтобы хлопья размягчились, или следуйте инструкции на упаковке.",
-      "Залейте мякоть тамаринда горячей водой и дайте ей размягчиться. Разомните ложкой и протрите через сито, удаляя волокна.",
-      "Поджарьте арахис на сухой сковороде и отложите. На той же сковороде приготовьте заправку.",
-      "Разогрейте масло на среднем огне. Добавьте зерна горчицы и дождитесь, когда они начнут потрескивать. Убавьте огонь и обжарьте урад-дал до золотистого цвета, если используете. Добавьте листья карри, если используете, и снимите с огня, как только они зашипят.",
-      "Верните сковороду на слабый огонь. Влейте тамаринд и уварите жидкость примерно наполовину. Добавьте размягченную поху и тертый кокос. Прогрейте, а если смесь суховата, влейте немного воды.",
-      "Посолите, поперчите и посыпьте рубленой кинзой и поджаренным арахисом.",
+      "Приготовьте поху по инструкции на упаковке и дайте воде стечь.",
+      "Разведите тамариндовую пасту водой. Добавляйте заправку к похе понемногу, пробуя на вкус.",
+      "Добавьте кокос, рубленую кинзу и, если используете, тонко нарезанные листья карри. Перемешайте, посолите и поперчите.",
+    ],
+    variations: [
+      "Если у вас мякоть тамаринда, залейте небольшой кусочек горячей водой, разомните и протрите через сито. Заправьте поху получившимся соком.",
+      "Для теплой подачи прогрейте зерна горчицы в небольшом количестве масла, пока они не начнут потрескивать. Слегка обжарьте листья карри, добавьте тамариндовую заправку, поху и кокос. Прогрейте и посыпьте поджаренным арахисом.",
     ],
   },
 } satisfies Recipe<IngredientId>;

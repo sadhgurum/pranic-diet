@@ -35,8 +35,10 @@ export default {
     ],
     tips: [
       "Make a bigger batch if you like, but keep the proportions.",
-      "For a caffeine-free version, use carob powder instead of cocoa.",
       "Kept in the fridge, the chocolates firm up nicely.",
+    ],
+    variations: [
+      "For a caffeine-free version, use carob powder instead of cocoa.",
     ],
   },
   ru: {
@@ -52,8 +54,8 @@ export default {
     ],
     tips: [
       "Можно сделать больше, но соблюдайте пропорции.",
-      "Для варианта без кофеина замените какао порошком кэроба.",
       "В холодильнике конфеты хорошо застывают.",
     ],
+    variations: ["Для варианта без кофеина замените какао порошком кэроба."],
   },
 } satisfies Recipe<IngredientId>;

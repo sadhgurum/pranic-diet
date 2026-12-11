@@ -37,7 +37,7 @@ export default {
       "Add the tomatoes and salt, bring back to the boil and turn off the heat.",
       "Stir in the garlic, if using, and the coriander just before serving.",
     ],
-    tips: [
+    variations: [
       "For a Thai-Indian version, add 2 tablespoons of desiccated coconut and a little more sugar, or use coconut milk instead of the sugar.",
     ],
   },
@@ -51,7 +51,7 @@ export default {
       "Добавьте помидоры и соль, доведите до кипения и выключите.",
       "Перед подачей добавьте чеснок, если используете, и кинзу.",
     ],
-    tips: [
+    variations: [
       "Для тайско-индийского варианта добавьте 2 ст. л. кокосовой стружки и чуть больше сахара или замените сахар кокосовым молоком.",
     ],
   },

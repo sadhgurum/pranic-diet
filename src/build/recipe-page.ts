@@ -106,6 +106,7 @@ const body = (context: PageContext, entry: RecipeEntry): SafeHtml => {
         <h2 id="method-title">${strings.method}</h2>
         <ol class="steps">${text.steps.map((step) => html`<li>${step}</li>`)}</ol>
         ${text.tips === undefined || text.tips.length === 0 ? "" : html`<h2>${strings.tips}</h2><ul class="tips">${text.tips.map((tip) => html`<li>${tip}</li>`)}</ul>`}
+        ${text.variations === undefined || text.variations.length === 0 ? "" : html`<h2>${strings.variations}</h2><ul class="tips">${text.variations.map((variation) => html`<li>${variation}</li>`)}</ul>`}
       </section>
     </div>
     <script type="application/json" data-recipe-data>${inlineJson(pageData(context, entry))}</script>

@@ -39,7 +39,7 @@ export default {
       "Peel the bananas and break them into pieces. Blend with most of the rice milk and the cardamom until smooth.",
       "Pour in the remaining rice milk to adjust the thickness. Taste and blend in a little jaggery if you like. Serve straight away.",
     ],
-    tips: ["Oat milk works here too."],
+    variations: ["Oat milk works here too."],
   },
   ru: {
     title: "Банановый смузи на рисовом молоке",
@@ -49,6 +49,6 @@ export default {
       "Очистите бананы и разломите их на кусочки. Взбейте с большей частью рисового молока и кардамоном до однородности.",
       "Добавьте оставшееся молоко до нужной густоты. Попробуйте и, по желанию, взбейте с небольшим количеством джаггери. Сразу подавайте.",
     ],
-    tips: ["Подойдет и овсяное молоко."],
+    variations: ["Подойдет и овсяное молоко."],
   },
 } satisfies Recipe<IngredientId>;

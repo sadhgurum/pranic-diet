@@ -3,49 +3,44 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "salad",
-  tags: [],
-  minutes: 20,
+  tags: ["no-cook"],
+  minutes: 15,
   ingredients: [
     {
       ingredient: "beetroot",
-      amount: 60,
-    },
-    {
-      ingredient: "carrot",
-      amount: 40,
+      amount: 120,
     },
     {
       ingredient: "bell-pepper",
-      amount: 30,
+      amount: 60,
     },
     {
       ingredient: "peanuts",
-      amount: 16,
+      amount: 25,
+      note: {
+        en: "roasted and unsalted",
+        ru: "жареный, без соли",
+      },
+    },
+    {
+      ingredient: "fresh-coconut",
+      amount: 20,
+      substitutes: {
+        europe: "desiccated-coconut",
+        russia: "desiccated-coconut",
+      },
     },
     {
       ingredient: "ginger",
       amount: 3,
     },
     {
-      ingredient: "lemon-juice",
-      amount: 12,
+      ingredient: "lime-juice",
+      amount: 15,
     },
     {
       ingredient: "coriander",
       amount: 5,
-    },
-    {
-      ingredient: "sunflower-oil",
-      amount: 6,
-    },
-    {
-      ingredient: "mustard-seeds",
-      amount: 1,
-    },
-    {
-      ingredient: "urad-dal",
-      amount: 5,
-      optional: true,
     },
     {
       ingredient: "curry-leaves",
@@ -60,25 +55,27 @@ export default {
     },
   ],
   en: {
-    title: "Beetroot and Carrot Salad with Peanuts",
+    title: "Beetroot and Peanut Salad",
     summary:
-      "Grated beetroot and carrot with sweet pepper, crunchy peanuts and a warm mustard seed dressing.",
+      "Grated beetroot with sweet pepper, crunchy peanuts and a coconut and lime dressing.",
     steps: [
-      "Peel and grate the beetroot, carrot and ginger. Finely dice the sweet pepper.",
-      "Toast the peanuts in a dry frying pan until golden, then set them aside.",
-      "Heat the oil over medium heat. Add the mustard seeds and let them pop. Lower the heat, stir in the urad dal, if using, and cook until golden. Add the curry leaves, if using, and take the pan off the heat once they sizzle.",
-      "Toss the vegetables and peanuts with the warm seasoning, lemon juice, salt and pepper. Finish with chopped coriander.",
+      "Peel and grate the beetroot. Dice the sweet pepper, grate the ginger and chop the coriander. Finely slice the curry leaves, if using.",
+      "Toss everything with the peanuts, coconut and lime juice. Season with salt and black pepper.",
+    ],
+    variations: [
+      "For the carrot and mustard version, replace some of the beetroot with grated carrot and use lemon juice in place of lime. Skip the coconut and add mustard seeds popped in a little hot oil.",
     ],
   },
   ru: {
-    title: "Салат из свеклы и моркови с арахисом",
+    title: "Салат из свеклы с арахисом",
     summary:
-      "Тертая свекла и морковь со сладким перцем, хрустящим арахисом и теплой горчичной заправкой.",
+      "Тертая свекла со сладким перцем, хрустящим арахисом, кокосом и соком лайма.",
     steps: [
-      "Очистите и натрите свеклу, морковь и имбирь. Сладкий перец нарежьте мелкими кубиками.",
-      "Поджарьте арахис на сухой сковороде до золотистого цвета и отложите.",
-      "Разогрейте масло на среднем огне. Добавьте зерна горчицы и дождитесь, когда они начнут потрескивать. Убавьте огонь и обжарьте урад-дал до золотистого цвета, если используете. Добавьте листья карри, если используете, и снимите с огня, как только они зашипят.",
-      "Смешайте овощи и арахис с теплой заправкой, лимонным соком, солью и перцем. Посыпьте рубленой кинзой.",
+      "Очистите и натрите свеклу. Нарежьте сладкий перец кубиками, натрите имбирь и порубите кинзу. По желанию тонко нарежьте листья карри.",
+      "Добавьте арахис, кокос и сок лайма. Перемешайте, посолите и поперчите.",
+    ],
+    variations: [
+      "Для варианта с морковью замените часть свеклы тертой морковью, а сок лайма лимонным. Вместо кокоса добавьте зерна горчицы, прогретые в небольшом количестве масла до потрескивания.",
     ],
   },
 } satisfies Recipe<IngredientId>;

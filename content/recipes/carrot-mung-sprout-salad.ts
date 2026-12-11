@@ -8,40 +8,35 @@ export default {
   ingredients: [
     {
       ingredient: "carrot",
-      amount: 80,
+      amount: 100,
     },
     {
       ingredient: "bell-pepper",
-      amount: 30,
+      amount: 60,
     },
     {
       ingredient: "mung-sprouts",
-      amount: 60,
+      amount: 80,
+    },
+    {
+      ingredient: "fresh-coconut",
+      amount: 20,
+      substitutes: {
+        europe: "desiccated-coconut",
+        russia: "desiccated-coconut",
+      },
     },
     {
       ingredient: "ginger",
       amount: 3,
     },
     {
-      ingredient: "lemon-juice",
-      amount: 12,
+      ingredient: "lime-juice",
+      amount: 15,
     },
     {
       ingredient: "coriander",
       amount: 5,
-    },
-    {
-      ingredient: "sunflower-oil",
-      amount: 6,
-    },
-    {
-      ingredient: "mustard-seeds",
-      amount: 1,
-    },
-    {
-      ingredient: "urad-dal",
-      amount: 5,
-      optional: true,
     },
     {
       ingredient: "curry-leaves",
@@ -58,23 +53,27 @@ export default {
   en: {
     title: "Carrot and Mung Sprout Salad",
     summary:
-      "Grated carrot and sweet pepper with tender mung sprouts, lemon and ginger.",
+      "Grated carrot and sweet pepper with tender mung sprouts, coconut and lime.",
     steps: [
       "Boil the mung sprouts until tender and steaming hot throughout. Drain well and leave to cool.",
-      "Peel and grate the carrot and ginger. Dice the sweet pepper and chop the coriander.",
-      "Heat the oil over medium heat. Add the mustard seeds and let them pop. Lower the heat, stir in the urad dal, if using, and cook until golden. Add the curry leaves, if using, and take the pan off the heat once they sizzle.",
-      "Toss the carrot, sprouts and pepper with the ginger, lemon juice and mustard seed seasoning. Add salt and black pepper to taste, then finish with the coriander.",
+      "Peel and grate the carrot and ginger. Dice the sweet pepper and chop the coriander. Finely slice the curry leaves, if using.",
+      "Toss the vegetables and sprouts with the coconut, ginger, herbs and lime juice. Season with salt and black pepper.",
+    ],
+    variations: [
+      "For a warm mustard dressing, pop mustard seeds in a little hot oil. Add the curry leaves, if using, and let them sizzle briefly. Toss the salad with the dressing and use lemon juice in place of lime.",
     ],
   },
   ru: {
     title: "Салат из моркови и пророщенного маша",
     summary:
-      "Тертая морковь, сладкий перец и нежные проростки маша с лимоном и имбирем.",
+      "Тертая морковь и сладкий перец с нежными проростками маша, кокосом и лаймом.",
     steps: [
       "Отварите проростки маша до мягкости, чтобы они полностью прогрелись. Откиньте на сито и дайте остыть.",
-      "Очистите и натрите морковь и имбирь. Нарежьте сладкий перец кубиками и порубите кинзу.",
-      "Разогрейте масло на среднем огне. Добавьте зерна горчицы и дождитесь, когда они начнут потрескивать. Убавьте огонь и обжарьте урад-дал до золотистого цвета, если используете. Добавьте листья карри, если используете, и снимите с огня, как только они зашипят.",
-      "Смешайте морковь, проростки и сладкий перец с имбирем, лимонным соком и горчичной заправкой. Посолите, поперчите и посыпьте кинзой.",
+      "Очистите и натрите морковь и имбирь. Нарежьте сладкий перец кубиками и порубите кинзу. По желанию тонко нарежьте листья карри.",
+      "Смешайте овощи и проростки с кокосом, имбирем, зеленью и соком лайма. Посолите и поперчите.",
+    ],
+    variations: [
+      "Для теплой заправки прогрейте зерна горчицы в небольшом количестве масла до потрескивания. По желанию добавьте листья карри и слегка обжарьте. Заправьте салат и замените сок лайма лимонным.",
     ],
   },
 } satisfies Recipe<IngredientId>;

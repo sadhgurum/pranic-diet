@@ -108,6 +108,7 @@ export interface RecipeText {
   readonly summary: string;
   readonly steps: readonly string[];
   readonly tips?: readonly string[];
+  readonly variations?: readonly string[];
 }
 
 /** An easy, fast, vegetarian dish, as written in a content file. */

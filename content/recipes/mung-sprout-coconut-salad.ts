@@ -40,6 +40,9 @@ export default {
       "Roughly chop the cashews. Warm the oil in a small frying pan and toast the nuts until lightly golden. Stir in the raisins and take the pan off the heat.",
       "Toss the sprouts with the grated coconut, cashews and raisins.",
     ],
+    variations: [
+      "Use ready-roasted unsalted cashews and toss them straight into the salad with the raisins and coconut. You can skip the oil and frying pan.",
+    ],
   },
   ru: {
     title: "Салат из пророщенного маша с кокосом и кешью",
@@ -48,6 +51,9 @@ export default {
       "Отварите проростки маша до мягкости, чтобы они полностью прогрелись. Откиньте на сито и дайте остыть.",
       "Крупно порубите кешью. Разогрейте масло на небольшой сковороде и обжарьте орехи до легкого золотистого цвета. Добавьте изюм и снимите с огня.",
       "Смешайте проростки с тертым кокосом, кешью и изюмом.",
+    ],
+    variations: [
+      "Возьмите готовый жареный кешью без соли и сразу смешайте с проростками, изюмом и кокосом. Масло и сковорода не понадобятся.",
     ],
   },
 } satisfies Recipe<IngredientId>;

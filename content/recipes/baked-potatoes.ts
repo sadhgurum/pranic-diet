@@ -31,8 +31,10 @@ export default {
     ],
     tips: [
       "Covered with foil, the potatoes can bake at 220 °C; take the foil off for the last 5 minutes to brown them.",
-      "Instead of the herbs, try a tablespoon of sambar masala or curry powder, or a mix of oregano, black pepper, paprika and basil.",
       "Serve with yoghurt and mint sauce.",
+    ],
+    variations: [
+      "Instead of the herbs, try a tablespoon of sambar masala or curry powder, or a mix of oregano, black pepper, paprika and basil.",
     ],
   },
   ru: {
@@ -47,8 +49,10 @@ export default {
     ],
     tips: [
       "Под фольгой картофель можно печь при 220 °C. Снимите фольгу за 5 минут до конца, чтобы он подрумянился.",
-      "Вместо трав попробуйте 1 ст. л. самбар-масалы или карри либо смесь орегано, черного перца, паприки и базилика.",
       "Подавайте с йогуртовым соусом с мятой.",
+    ],
+    variations: [
+      "Вместо трав попробуйте 1 ст. л. самбар-масалы или карри либо смесь орегано, черного перца, паприки и базилика.",
     ],
   },
 } satisfies Recipe<IngredientId>;

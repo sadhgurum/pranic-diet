@@ -40,7 +40,7 @@ export default {
       "Stir the cinnamon into the honey, then whisk in the orange juice until the dressing is smooth.",
       "Toss the fruit in the dressing and serve straight away.",
     ],
-    tips: ["Use pear or another ripe seasonal fruit in place of melon."],
+    variations: ["Use pear or another ripe seasonal fruit in place of melon."],
   },
   ru: {
     title: "Фруктовый салат с апельсином и корицей",
@@ -51,6 +51,8 @@ export default {
       "Размешайте корицу в меде, затем влейте апельсиновый сок и перемешайте до однородности.",
       "Заправьте фрукты и сразу подавайте.",
     ],
-    tips: ["Вместо дыни подойдет груша или другой спелый сезонный фрукт."],
+    variations: [
+      "Вместо дыни подойдет груша или другой спелый сезонный фрукт.",
+    ],
   },
 } satisfies Recipe<IngredientId>;

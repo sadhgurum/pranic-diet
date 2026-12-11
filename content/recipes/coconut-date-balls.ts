@@ -34,6 +34,9 @@ export default {
       "Keep in the fridge.",
       "Soft dates and dark raisins give the best result.",
     ],
+    variations: [
+      "For a crunchy variation, use 120 g of soft dates in place of the dates and raisins for two servings. Fold in 10 g each of chopped cashews, chopped almonds and pumpkin seeds before rolling the balls in coconut. This variation contains nuts.",
+    ],
   },
   ru: {
     title: "Финиково-кокосовые шарики",
@@ -48,6 +51,9 @@ export default {
       "Можно ничего не катать и есть ложкой.",
       "Храните в холодильнике.",
       "Лучше всего получается с мягкими финиками и темным изюмом.",
+    ],
+    variations: [
+      "Для хрустящего варианта на две порции возьмите 120 г мягких фиников вместо фиников с изюмом. Добавьте по 10 г рубленого кешью, миндаля и тыквенных семечек. Скатайте шарики и обваляйте их в кокосовой стружке. В этом варианте есть орехи.",
     ],
   },
 } satisfies Recipe<IngredientId>;

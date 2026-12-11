@@ -25,9 +25,10 @@ export default {
       "Strain and leave to cool to about 60 °C, warm but not hot.",
       "Stir in the lemon juice and honey.",
     ],
-    tips: [
+    variations: [
       "Add a little dried hibiscus while it simmers for a tangier, ruby-red drink.",
       "A pinch of black pepper is a good addition.",
+      "For a sharper, unheated version, squeeze freshly grated ginger through a fine sieve. Stir a little of the juice into room-temperature water with lemon and honey, then add more ginger juice to taste.",
     ],
   },
   ru: {
@@ -39,9 +40,10 @@ export default {
       "Процедите и остудите примерно до 60 °C, чтобы напиток был теплым, но не горячим.",
       "Добавьте лимонный сок и мед.",
     ],
-    tips: [
+    variations: [
       "Добавьте при варке немного каркаде, получится еще интереснее.",
       "Щепотка черного перца в напитке тоже хороша.",
+      "Для более острого напитка без нагревания отожмите тертый имбирь через мелкое сито. Размешайте немного имбирного сока в воде комнатной температуры с лимонным соком и медом, затем добавьте еще имбирного сока по вкусу.",
     ],
   },
 } satisfies Recipe<IngredientId>;

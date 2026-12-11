@@ -4,45 +4,27 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   category: "side",
   tags: [],
-  minutes: 20,
+  minutes: 15,
   ingredients: [
     {
       ingredient: "poha",
-      amount: 26,
+      amount: 40,
     },
     {
       ingredient: "lemon-juice",
-      amount: 12,
+      amount: 15,
     },
     {
       ingredient: "peanuts",
-      amount: 15,
+      amount: 20,
+      note: {
+        en: "roasted and salted",
+        ru: "жареный, соленый",
+      },
     },
     {
       ingredient: "coriander",
       amount: 5,
-    },
-    {
-      ingredient: "sunflower-oil",
-      amount: 6,
-    },
-    {
-      ingredient: "mustard-seeds",
-      amount: 1,
-    },
-    {
-      ingredient: "urad-dal",
-      amount: 5,
-      optional: true,
-    },
-    {
-      ingredient: "turmeric",
-      amount: 0.4,
-    },
-    {
-      ingredient: "curry-leaves",
-      amount: 1,
-      optional: true,
     },
     {
       ingredient: "salt",
@@ -54,23 +36,25 @@ export default {
   en: {
     title: "Lemon Poha",
     summary:
-      "Soft flattened rice with lemon, golden turmeric and crunchy peanuts.",
+      "Soft flattened rice with fresh lemon, coriander and crunchy peanuts.",
     steps: [
-      "Rinse the poha in a sieve and let it drain. Leave it to soften for about 10 minutes, or follow the packet instructions.",
-      "Toast the peanuts in a dry pan until golden and set them aside. Heat the oil in the same pan and let the mustard seeds pop. Lower the heat and fry the urad dal until golden, if using.",
-      "Stir in the turmeric and curry leaves, if using, then add the softened poha. Toss gently over low heat until warm throughout.",
-      "Take the pan off the heat. Stir in the lemon juice, salt, black pepper and chopped coriander. Add the toasted peanuts just before serving so they stay crisp.",
+      "Prepare the poha according to the packet instructions and drain well.",
+      "Gently toss the poha with the lemon juice, chopped coriander and black pepper. Fold in the peanuts just before serving, then taste and add salt if needed.",
+    ],
+    variations: [
+      "For a warm version, pop mustard seeds in a little hot oil. Add a pinch of turmeric and a few curry leaves, then fold in the poha and warm it through. Add the lemon, coriander and peanuts off the heat.",
     ],
   },
   ru: {
     title: "Лимонная поха",
     summary:
-      "Мягкие рисовые хлопья с лимонным соком, куркумой и хрустящим арахисом.",
+      "Мягкие рисовые хлопья с лимонным соком, свежей кинзой и хрустящим арахисом.",
     steps: [
-      "Промойте поху в сите и дайте воде стечь. Оставьте примерно на 10 минут, чтобы хлопья размягчились, или следуйте инструкции на упаковке.",
-      "Поджарьте арахис на сухой сковороде до золотистого цвета и отложите. Разогрейте масло на той же сковороде и дождитесь, когда зерна горчицы начнут потрескивать. Убавьте огонь и поджарьте урад-дал до золотистого цвета, если используете.",
-      "Добавьте куркуму, листья карри, если используете, и размягченную поху. Аккуратно перемешайте и прогрейте на слабом огне.",
-      "Снимите с огня. Добавьте лимонный сок, соль, черный перец и рубленую кинзу. Посыпьте поджаренным арахисом перед самой подачей, чтобы он остался хрустящим.",
+      "Приготовьте поху по инструкции на упаковке и дайте воде стечь.",
+      "Аккуратно перемешайте поху с лимонным соком, рубленой кинзой и черным перцем. Перед подачей добавьте арахис, попробуйте и при необходимости посолите.",
+    ],
+    variations: [
+      "Для теплой подачи прогрейте зерна горчицы в небольшом количестве масла до потрескивания. Добавьте щепотку куркумы и несколько листьев карри, затем вмешайте поху и прогрейте. Снимите с огня и добавьте лимонный сок, кинзу и арахис.",
     ],
   },
 } satisfies Recipe<IngredientId>;

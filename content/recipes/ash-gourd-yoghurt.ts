@@ -3,8 +3,8 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "side",
-  tags: [],
-  minutes: 15,
+  tags: ["no-cook"],
+  minutes: 10,
   ingredients: [
     {
       ingredient: "ash-gourd",
@@ -19,21 +19,12 @@ export default {
       amount: 120,
     },
     {
+      ingredient: "ginger",
+      amount: 3,
+    },
+    {
       ingredient: "coriander",
       amount: 5,
-    },
-    {
-      ingredient: "sunflower-oil",
-      amount: 6,
-    },
-    {
-      ingredient: "mustard-seeds",
-      amount: 1,
-    },
-    {
-      ingredient: "urad-dal",
-      amount: 5,
-      optional: true,
     },
     {
       ingredient: "curry-leaves",
@@ -50,21 +41,24 @@ export default {
   en: {
     title: "Ash Gourd and Yoghurt",
     summary:
-      "A cool yoghurt side with grated ash gourd or cucumber and a fragrant mustard seed seasoning.",
+      "A cool yoghurt side with grated ash gourd, ginger and fresh coriander.",
     steps: [
       "Peel and deseed the ash gourd. Finely grate it and squeeze out the excess liquid. If using cucumber, grate and drain it the same way.",
-      "Heat the oil over medium heat. Add the mustard seeds and let them pop. Lower the heat, stir in the urad dal, if using, and cook until golden. Add the curry leaves, if using, and take the pan off the heat once they sizzle.",
-      "Let the seasoning cool slightly. Stir it into the yoghurt with the grated vegetable, chopped coriander, salt and pepper.",
+      "Mix the grated vegetable with the yoghurt, grated ginger and chopped coriander. Add finely sliced curry leaves, if using, and season with salt and black pepper.",
+    ],
+    variations: [
+      "For a toasted mustard dressing, heat a little oil and let mustard seeds pop in it. If using split urad dal, fry it until golden, then sizzle the curry leaves briefly. Let the dressing cool a little before stirring it through the yoghurt.",
     ],
   },
   ru: {
     title: "Восковая тыква с йогуртом",
-    summary:
-      "Освежающая закуска из тертой восковой тыквы или огурца с йогуртом и ароматной горчичной заправкой.",
+    summary: "Тертая восковая тыква с йогуртом, имбирем и свежей кинзой.",
     steps: [
       "Очистите восковую тыкву и удалите семена. Мелко натрите и отожмите лишний сок. Если используете огурец, натрите и отожмите его так же.",
-      "Разогрейте масло на среднем огне. Добавьте зерна горчицы и дождитесь, когда они начнут потрескивать. Убавьте огонь и обжарьте урад-дал до золотистого цвета, если используете. Добавьте листья карри, если используете, и снимите с огня, как только они зашипят.",
-      "Дайте заправке немного остыть. Смешайте ее с йогуртом, тертой тыквой или огурцом и рубленой кинзой. Посолите и поперчите.",
+      "Смешайте тертую тыкву или огурец с йогуртом, тертым имбирем и рубленой кинзой. По желанию добавьте тонко нарезанные листья карри. Посолите и поперчите.",
+    ],
+    variations: [
+      "Для горчичной заправки прогрейте зерна горчицы в небольшом количестве масла, пока они не начнут потрескивать. По желанию поджарьте урад-дал до золотистого цвета и ненадолго добавьте листья карри. Дайте заправке немного остыть, затем вмешайте ее в йогурт.",
     ],
   },
 } satisfies Recipe<IngredientId>;

@@ -3,8 +3,8 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "salad",
-  tags: [],
-  minutes: 15,
+  tags: ["raw", "no-cook"],
+  minutes: 10,
   ingredients: [
     {
       ingredient: "rocket-leaves",
@@ -39,21 +39,25 @@ export default {
   en: {
     title: "Rocket, Mushroom and Walnut Salad",
     summary:
-      "Peppery leaves, tender mushrooms and walnuts with a simple lemon dressing.",
+      "Peppery leaves, thinly sliced button mushrooms and walnuts with a lemon dressing.",
     steps: [
-      "Wash and dry the leaves. Slice the mushrooms and roughly chop the walnuts.",
-      "Heat half the oil in a frying pan and sauté the mushrooms until tender and golden. Let them cool slightly.",
-      "Toss the leaves with the mushrooms and walnuts. Dress with the lemon juice and remaining oil, then season with salt and black pepper.",
+      "Wash and dry the leaves. Wipe the button mushrooms clean, slice them thinly and roughly chop the walnuts.",
+      "Gently toss the leaves, mushrooms and walnuts with the lemon juice and olive oil. Season with salt and black pepper.",
+    ],
+    variations: [
+      "For a warm version, sauté the mushrooms in half the olive oil until golden. Let them cool slightly before tossing with the leaves and the remaining dressing.",
     ],
   },
   ru: {
     title: "Салат с рукколой, шампиньонами и грецкими орехами",
     summary:
-      "Пряная руккола, нежные шампиньоны и грецкие орехи с лимонной заправкой.",
+      "Пряная руккола, тонкие ломтики шампиньонов и грецкие орехи с лимонной заправкой.",
     steps: [
-      "Промойте и обсушите зелень. Нарежьте шампиньоны ломтиками, а орехи крупно порубите.",
-      "Разогрейте на сковороде половину масла и обжарьте грибы до мягкости и золотистого цвета. Дайте им немного остыть.",
-      "Смешайте зелень, грибы и орехи. Заправьте лимонным соком и оставшимся маслом, посолите и поперчите.",
+      "Промойте и обсушите зелень. Протрите шампиньоны, нарежьте их тонкими ломтиками и крупно порубите орехи.",
+      "Аккуратно перемешайте зелень, грибы и орехи с лимонным соком и оливковым маслом. Посолите и поперчите.",
+    ],
+    variations: [
+      "Для теплой подачи обжарьте шампиньоны в половине оливкового масла до золотистого цвета. Дайте им немного остыть и добавьте к зелени. Заправьте оставшимся маслом и лимонным соком.",
     ],
   },
 } satisfies Recipe<IngredientId>;

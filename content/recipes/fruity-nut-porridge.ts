@@ -39,7 +39,7 @@ export default {
       "Peel the mangoes, remove the stones and roughly chop the flesh. Blend with the coconut and peanuts, adding water gradually until thick and smooth.",
       "Taste and stir in honey if needed. Serve straight away.",
     ],
-    tips: [
+    variations: [
       "Use ripe bananas, apples or a mix of fruit in place of the mango. Add water to suit the fruit.",
     ],
   },
@@ -52,7 +52,7 @@ export default {
       "Очистите манго, удалите косточки и крупно нарежьте мякоть. Взбейте с кокосом и арахисом, подливая воду понемногу до густой однородной консистенции.",
       "Попробуйте, добавьте мед по вкусу и сразу подавайте.",
     ],
-    tips: [
+    variations: [
       "Вместо манго подойдут спелые бананы, яблоки или смесь фруктов. Количество воды зависит от сочности фруктов.",
     ],
   },

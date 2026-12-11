@@ -23,9 +23,11 @@ export default {
       "Cook for 2 minutes, still stirring, and serve.",
     ],
     tips: [
-      "Stir in a little cream, or top with nuts or dried fruit.",
-      "For a savoury version, leave out the sugar and serve with nuts and crumbled feta.",
       "Starting with cold water keeps the porridge smooth and free of lumps.",
+    ],
+    variations: [
+      "Stir in a little cream, or top with nuts or dried fruit.",
+      "For savoury oats, leave out both sugars and the cinnamon. Serve with chopped nuts and crumbled feta.",
     ],
   },
   ru: {
@@ -38,9 +40,11 @@ export default {
       "Варите 2 минуты, продолжая помешивать, и подавайте.",
     ],
     tips: [
-      "Можно добавить немного сливок, орехи или сухофрукты.",
-      "Для несладкого варианта не кладите сахар и подавайте с орехами и брынзой.",
       "Если заливать хлопья холодной водой, каша получится гладкой, без комочков.",
+    ],
+    variations: [
+      "Можно добавить немного сливок, орехи или сухофрукты.",
+      "Для несладкой овсянки варите хлопья без обычного и ванильного сахара и корицы. Подавайте с рублеными орехами и раскрошенной брынзой.",
     ],
   },
 } satisfies Recipe<IngredientId>;

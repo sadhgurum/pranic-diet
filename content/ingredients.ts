@@ -48,6 +48,12 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "liquid",
   },
+  "lime-juice": {
+    name: { en: "lime juice", ru: "сок лайма" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "liquid",
+  },
   "rosehip-syrup": {
     name: { en: "rosehip syrup", ru: "сироп шиповника" },
     regions: RUSSIA,
@@ -267,6 +273,15 @@ export const INGREDIENTS = {
     name: {
       en: "unsweetened, seedless tamarind pulp",
       ru: "мякоть тамаринда без косточек и сахара",
+    },
+    regions: INDIA,
+    pranic: "pranic",
+    measure: "solid",
+  },
+  "tamarind-paste": {
+    name: {
+      en: "unsweetened tamarind paste",
+      ru: "тамариндовая паста без сахара",
     },
     regions: INDIA,
     pranic: "pranic",
@@ -699,6 +714,15 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "solid",
   },
+  "snake-gourd": {
+    name: {
+      en: "young snake gourd",
+      ru: "молодой трихозант (змеевидный огурец)",
+    },
+    regions: INDIA,
+    pranic: "pranic",
+    measure: "solid",
+  },
   "button-mushrooms": {
     name: { en: "button mushrooms", ru: "шампиньоны" },
     regions: ALL,
@@ -989,6 +1013,12 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "solid",
     gramsPerCup: 100,
+  },
+  "ground-cumin": {
+    name: { en: "ground cumin", ru: "молотая зира" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
   },
   "coriander-seeds": {
     name: { en: "ground coriander", ru: "молотый кориандр" },

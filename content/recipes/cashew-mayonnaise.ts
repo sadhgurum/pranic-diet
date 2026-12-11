@@ -22,6 +22,8 @@ export default {
     ],
     tips: [
       "Soaking time is not included in the cooking time. Hot water speeds it up.",
+    ],
+    variations: [
       "A pinch of ground mustard gives it a sharper, more classic taste.",
     ],
   },
@@ -36,6 +38,8 @@ export default {
     ],
     tips: [
       "Время замачивания в общее время не входит. В горячей воде орехи размокают быстрее.",
+    ],
+    variations: [
       "Щепотка молотой горчицы сделает вкус острее и ближе к классическому.",
     ],
   },

@@ -26,9 +26,11 @@ export default {
       "Blend them with the bananas until smooth.",
       "Add the cardamom and honey, then pour in water bit by bit until the porridge is as thick as you like. Blend once more and serve.",
     ],
-    tips: [
+    tips: ["Soaking time is not included in the cooking time."],
+    variations: [
+      "For a coarser porridge, pulse the soaked peanuts separately. Blend the bananas with jaggery syrup in place of honey and a squeeze of lemon, then stir in the peanuts and cardamom.",
+      "For a smoothie, blend in about 100 ml more water for two servings. Add it a little at a time until the mixture is easy to pour.",
       "Almonds, cashews or a mix of nuts work just as well as peanuts.",
-      "Soaking time is not included in the cooking time.",
     ],
   },
   ru: {
@@ -41,9 +43,11 @@ export default {
       "Взбейте его в блендере с бананами до гладкости.",
       "Добавьте кардамон и мед, затем понемногу подливайте воду, пока каша не станет нужной густоты. Еще раз взбейте и подавайте.",
     ],
-    tips: [
+    tips: ["Время замачивания в общее время не входит."],
+    variations: [
+      "Для каши с кусочками арахиса измельчите замоченный арахис отдельно. Взбейте бананы с сиропом из джаггери вместо меда и небольшим количеством лимонного сока, затем вмешайте арахис и кардамон.",
+      "Для смузи добавьте еще примерно 100 мл воды на две порции. Подливайте воду понемногу и взбивайте, пока смесь не станет достаточно жидкой.",
       "Вместо арахиса можно взять миндаль, кешью или смесь орехов.",
-      "Время замачивания в общее время не входит.",
     ],
   },
 } satisfies Recipe<IngredientId>;

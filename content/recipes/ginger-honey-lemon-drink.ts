@@ -31,6 +31,9 @@ export default {
       "For a daily morning tonic, let fresh ginger juice settle for 15 minutes, pour off the clear part and keep it in the fridge for up to six days. Take 2 teaspoons of it with 2 teaspoons of honey on an empty stomach.",
       "Use water no warmer than about 40 °C so the honey keeps its goodness.",
     ],
+    variations: [
+      "For a milder warm drink, simmer a little grated ginger in the water for 10 minutes. Strain, then leave it to cool until comfortably warm before adding the lemon juice and honey.",
+    ],
   },
   ru: {
     title: "Напиток с имбирем, медом и лимоном",
@@ -44,6 +47,9 @@ export default {
     tips: [
       "Для ежедневного утреннего приема дайте свежему имбирному соку отстояться 15 минут, слейте прозрачную часть и храните в холодильнике до шести дней. Принимайте натощак по 2 ч. л. сока с 2 ч. л. меда.",
       "Вода должна быть не горячее 40 °C, чтобы мед сохранил свои свойства.",
+    ],
+    variations: [
+      "Для мягкого теплого напитка проварите немного тертого имбиря в воде на слабом огне 10 минут. Процедите, дайте немного остыть и добавьте лимонный сок и мед.",
     ],
   },
 } satisfies Recipe<IngredientId>;

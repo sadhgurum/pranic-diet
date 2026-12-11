@@ -29,6 +29,7 @@ export interface Strings {
   readonly ingredients: string;
   readonly method: string;
   readonly tips: string;
+  readonly variations: string;
   readonly optional: string;
   readonly insteadOf: (name: string) => string;
   readonly substituteIn: (region: string, name: string) => string;
@@ -98,6 +99,7 @@ const EN: Strings = {
   ingredients: "Ingredients",
   method: "Method",
   tips: "Tips",
+  variations: "Variations",
   optional: "optional",
   insteadOf: (name) => `instead of ${name}`,
   substituteIn: (region, name) => `in ${region}: ${name}`,
@@ -174,6 +176,7 @@ const RU: Strings = {
   ingredients: "Ингредиенты",
   method: "Приготовление",
   tips: "Советы",
+  variations: "Варианты приготовления",
   optional: "по желанию",
   insteadOf: (name) => `в оригинале: ${name}`,
   substituteIn: (region, name) => `${region}: ${name}`,

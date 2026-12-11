@@ -4,60 +4,59 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   category: "snack",
   tags: [],
-  minutes: 20,
+  minutes: 15,
   ingredients: [
     {
       ingredient: "poha",
-      amount: 20,
+      amount: 40,
     },
     {
       ingredient: "jaggery",
-      amount: 15,
+      amount: 20,
+      substitutes: {
+        europe: "cane-sugar",
+        russia: "cane-sugar",
+      },
     },
     {
-      ingredient: "water",
+      ingredient: "boiling-water",
       amount: 20,
     },
     {
-      ingredient: "raisins",
-      amount: 10,
-    },
-    {
-      ingredient: "cashews",
-      amount: 10,
-    },
-    {
       ingredient: "fresh-coconut",
-      amount: 6,
+      amount: 20,
+      substitutes: {
+        europe: "desiccated-coconut",
+        russia: "desiccated-coconut",
+      },
     },
     {
       ingredient: "ground-cardamom",
       amount: 0.3,
     },
-    {
-      ingredient: "sunflower-oil",
-      amount: 5,
-    },
   ],
   en: {
-    title: "Sweet Poha with Jaggery and Cashews",
+    title: "Sweet Poha with Coconut",
     summary:
-      "A sweet snack of flattened rice with jaggery, coconut and cardamom.",
+      "Soft rice flakes with grated coconut, jaggery and a hint of cardamom.",
     steps: [
-      "Rinse the poha in a sieve and let it drain. Leave it to soften for about 10 minutes, or follow the packet instructions.",
-      "Warm the jaggery with the water in a small saucepan, stirring until dissolved. Off the heat, stir the softened poha into the syrup.",
-      "Toast the cashews in the oil until lightly golden. Stir in the raisins and take the pan off the heat.",
-      "Fold the cashews, raisins, grated coconut and cardamom into the poha.",
+      "Prepare the poha according to the packet instructions and drain well.",
+      "Stir the jaggery or cane sugar into the hot water until dissolved. Fold the syrup into the poha with the coconut and cardamom.",
+    ],
+    variations: [
+      "For a little crunch, toast chopped cashews in a drop of oil. Add a few raisins, warm them briefly and fold both into the poha.",
     ],
   },
   ru: {
-    title: "Сладкая поха с джаггери и кешью",
-    summary: "Сладкие рисовые хлопья с джаггери, кокосом и кардамоном.",
+    title: "Сладкая поха с кокосом",
+    summary:
+      "Мягкие рисовые хлопья с тертым кокосом, джаггери и щепоткой кардамона.",
     steps: [
-      "Промойте поху в сите и дайте воде стечь. Оставьте примерно на 10 минут, чтобы хлопья размягчились, или следуйте инструкции на упаковке.",
-      "Нагрейте джаггери с водой в небольшом сотейнике и помешивайте, пока сахар не растворится. Снимите с огня и смешайте сироп с размягченной похой.",
-      "Обжарьте кешью в масле до легкого золотистого цвета. Добавьте изюм и снимите сковороду с огня.",
-      "Аккуратно смешайте поху с кешью, изюмом, тертым кокосом и кардамоном.",
+      "Приготовьте поху по инструкции на упаковке и дайте воде стечь.",
+      "Растворите джаггери или тростниковый сахар в горячей воде. Добавьте сироп, кокос и кардамон к хлопьям и аккуратно перемешайте.",
+    ],
+    variations: [
+      "Подрумяньте кусочки кешью в капле масла. Добавьте немного изюма, слегка прогрейте его вместе с кешью и смешайте с хлопьями.",
     ],
   },
 } satisfies Recipe<IngredientId>;

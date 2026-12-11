@@ -30,7 +30,7 @@ export default {
       "Bring the water to the boil and take it off the heat. Lightly crush the mint leaves between your fingers, drop them into the water and leave for a few minutes.",
       "When the infusion is comfortably warm, stir in the lemon juice and honey. Strain if you like and pour into cups.",
     ],
-    tips: [
+    variations: [
       "For a milder cup, start with half the lemon juice and honey, then taste.",
     ],
   },
@@ -41,7 +41,7 @@ export default {
       "Доведите воду до кипения и снимите с огня. Слегка разомните листья мяты пальцами, положите в воду и дайте настояться несколько минут.",
       "Когда настой немного остынет, добавьте лимонный сок и мед. По желанию процедите и разлейте по чашкам.",
     ],
-    tips: [
+    variations: [
       "Для более мягкого вкуса начните с половины указанного количества лимонного сока и меда.",
     ],
   },

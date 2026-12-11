@@ -23,9 +23,10 @@ export default {
       "Put them in a lidded container, add the honey and mix well.",
       "Press it down and keep it in the same container.",
     ],
-    tips: [
+    tips: ["Keep the ratio of two parts seeds to one part honey."],
+    variations: [
       "Try sesame seeds instead of sunflower, with a little vanilla, or add some poppy seeds to the sunflower version.",
-      "Keep the ratio of two parts seeds to one part honey.",
+      "For slices, press the mixture firmly into a shallow dish, smooth the top and chill for about an hour before cutting.",
     ],
   },
   ru: {
@@ -37,9 +38,10 @@ export default {
       "Пересыпьте их в контейнер с крышкой, добавьте мед и хорошо перемешайте.",
       "Утрамбуйте и храните халву в том же контейнере.",
     ],
-    tips: [
+    tips: ["Соблюдайте пропорцию: две части семян на одну часть меда."],
+    variations: [
       "Вместо подсолнечника можно взять кунжут и добавить немного ванили, а в подсолнечную халву — мак.",
-      "Соблюдайте пропорцию: две части семян на одну часть меда.",
+      "Чтобы нарезать халву ломтиками, плотно утрамбуйте массу в неглубокой форме и разровняйте. Уберите в холодильник примерно на час, затем нарежьте.",
     ],
   },
 } satisfies Recipe<IngredientId>;

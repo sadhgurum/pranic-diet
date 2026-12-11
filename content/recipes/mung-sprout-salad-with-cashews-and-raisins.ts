@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   category: "salad",
   tags: ["sprouts"],
-  minutes: 20,
+  minutes: 15,
   ingredients: [
     {
       ingredient: "mung-sprouts",
@@ -17,10 +17,7 @@ export default {
     {
       ingredient: "cashews",
       amount: 25,
-    },
-    {
-      ingredient: "coconut-oil",
-      amount: 5,
+      note: { en: "roasted and unsalted", ru: "жареный, без соли" },
     },
     {
       ingredient: "fresh-coconut",
@@ -37,11 +34,13 @@ export default {
       "Mung sprouts tossed with grated coconut, golden cashews and plump raisins.",
     steps: [
       "Cook the mung sprouts thoroughly in boiling water until tender, then drain well and let them cool.",
-      "Heat the oil over low heat. Stir the cashews until golden, then add the raisins and stir briefly until they plump up. Take the pan off the heat.",
       "Toss the sprouts with finely grated coconut, cashews and raisins. Serve at room temperature.",
     ],
     tips: [
       "Use ready-to-cook mung sprouts, or sprout the beans ahead of time.",
+    ],
+    variations: [
+      "If you have plain cashews, toast them in a little coconut oil. Stir in the raisins just before taking the pan off the heat so they plump up, then toss both through the salad.",
     ],
   },
   ru: {
@@ -50,9 +49,11 @@ export default {
       "Пророщенный маш с тертым кокосом, золотистыми кешью и мягким изюмом.",
     steps: [
       "Отварите проростки маша в кипящей воде до полной готовности и мягкости. Откиньте на сито и дайте остыть.",
-      "Разогрейте масло на слабом огне. Обжарьте кешью до золотистого цвета, затем добавьте изюм и, помешивая, прогрейте, пока он не набухнет. Снимите сковороду с огня.",
       "Смешайте проростки с мелко натертым кокосом, кешью и изюмом. Подавайте при комнатной температуре.",
     ],
     tips: ["Возьмите готовые проростки маша или прорастите маш заранее."],
+    variations: [
+      "Если у вас необжаренный кешью, подрумяньте его в небольшом количестве кокосового масла. Перед тем как снять сковороду с огня, добавьте изюм и дайте ему немного набухнуть. Перемешайте кешью и изюм с салатом.",
+    ],
   },
 } satisfies Recipe<IngredientId>;

@@ -36,10 +36,10 @@ export default {
       "Pour over the dressing, toss and scatter with the pine nuts.",
     ],
     tips: [
-      "Add some mozzarella or suluguni if you like.",
       "No pine nuts? Use cashews.",
       "Rosehip syrup works instead of pomegranate molasses.",
     ],
+    variations: ["Add some mozzarella or suluguni if you like."],
   },
   ru: {
     title: "Салат с рукколой и черри",
@@ -51,9 +51,9 @@ export default {
       "Полейте соусом, перемешайте и посыпьте кедровыми орехами.",
     ],
     tips: [
-      "Можно добавить моцареллу или сулугуни.",
       "Если нет кедровых орехов, возьмите кешью.",
       "Вместо гранатового соуса подойдет соус из шиповника.",
     ],
+    variations: ["Можно добавить моцареллу или сулугуни."],
   },
 } satisfies Recipe<IngredientId>;

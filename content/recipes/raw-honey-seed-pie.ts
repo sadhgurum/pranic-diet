@@ -22,8 +22,10 @@ export default {
     ],
     tips: [
       "The rule is two parts seeds to one part honey by weight, so the recipe is easy to scale.",
-      "Try sesame seeds with a few drops of vanilla extract, or add a spoonful of poppy seeds to the sunflower seeds.",
       "An hour in the fridge makes it firmer and easier to slice.",
+    ],
+    variations: [
+      "Try sesame seeds with a few drops of vanilla extract, or add a spoonful of poppy seeds to the sunflower seeds.",
     ],
   },
   ru: {
@@ -38,8 +40,10 @@ export default {
     ],
     tips: [
       "Пропорция по весу: две части семечек на одну часть меда, так что рецепт легко увеличить.",
-      "Попробуйте кунжут с несколькими каплями ванильного экстракта или добавьте к семечкам ложку мака.",
       "После часа в холодильнике пирог станет тверже и будет лучше резаться.",
+    ],
+    variations: [
+      "Попробуйте кунжут с несколькими каплями ванильного экстракта или добавьте к семечкам ложку мака.",
     ],
   },
 } satisfies Recipe<IngredientId>;

@@ -95,6 +95,20 @@ describe("build", () => {
     );
   });
 
+  it("shows Variations in the Recipe's Language when present", async () => {
+    const english = await read("en/recipes/oat-porridge/index.html");
+    const russian = await read("ru/recipes/oat-porridge/index.html");
+    const withoutVariations = await read("en/recipes/garlic-toast/index.html");
+
+    expect(english).toContain("<h2>Variations</h2>");
+    expect(english).toContain(
+      "Mash the banana &amp; stir it through the oats.",
+    );
+    expect(russian).toContain("<h2>Варианты приготовления</h2>");
+    expect(russian).toContain("Разомните банан и смешайте с хлопьями.");
+    expect(withoutVariations).not.toContain("<h2>Variations</h2>");
+  });
+
   it.each([
     ["en", "ru"],
     ["ru", "en"],

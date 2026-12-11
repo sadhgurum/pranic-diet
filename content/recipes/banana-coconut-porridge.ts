@@ -37,6 +37,9 @@ export default {
       "If you use desiccated coconut, add 2 to 3 tablespoons of water while blending so the porridge stays soft.",
       "The riper the bananas, the less honey you need.",
     ],
+    variations: [
+      "For a date-sweetened bowl, blend in a few soft, pitted dates and reduce the honey to taste. Add a splash of water if the porridge gets too thick.",
+    ],
   },
   ru: {
     title: "Бананово-кокосовая каша",
@@ -51,6 +54,9 @@ export default {
     tips: [
       "Если берете кокосовую стружку, добавьте при взбивании 2–3 ст. л. воды, чтобы каша получилась мягкой.",
       "Чем спелее бананы, тем меньше нужно меда.",
+    ],
+    variations: [
+      "Чтобы подсластить кашу финиками, взбейте ее с несколькими мягкими финиками без косточек и добавьте меньше меда. Если каша получится слишком густой, подлейте немного воды.",
     ],
   },
 } satisfies Recipe<IngredientId>;
