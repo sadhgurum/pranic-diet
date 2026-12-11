@@ -5,6 +5,7 @@ export default {
   category: "drink",
   tags: ["no-cook"],
   minutes: 20,
+  photo: "hot-fennel-lemonade.avif",
   ingredients: [
     { ingredient: "fennel", amount: 4 },
     { ingredient: "ground-ginger", amount: 0.6 },

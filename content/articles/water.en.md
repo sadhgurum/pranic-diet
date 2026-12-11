@@ -2,6 +2,7 @@
 title: Water: how and when to drink
 summary: How to store water, how much to drink and at what temperature, and why to treat it with reverence.
 order: 5
+photo: water.avif
 ---
 
 ## In short

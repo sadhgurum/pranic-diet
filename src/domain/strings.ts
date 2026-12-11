@@ -1,8 +1,9 @@
 import type { Category, Language, Region, Tag } from "./types.ts";
 
+export const SITE_NAME = "Pranic Diet";
+
 /** Interface text, per Language. Shared by the build and the browser. */
 export interface Strings {
-  readonly siteName: string;
   readonly tagline: string;
   readonly nav: {
     readonly recipes: string;
@@ -10,6 +11,7 @@ export interface Strings {
     readonly about: string;
   };
   readonly languageName: string;
+  readonly chooseLanguage: string;
   readonly region: string;
   readonly allRegions: string;
   readonly regions: Readonly<Record<Region, string>>;
@@ -49,10 +51,10 @@ const list = (language: Language, names: readonly string[]): string =>
   new Intl.ListFormat(language, { type: "conjunction" }).format(names);
 
 const EN: Strings = {
-  siteName: "Pranic Diet",
   tagline: "Quick, simple vegetarian food that leaves you light and alert.",
   nav: { recipes: "Recipes", articles: "Articles", about: "About" },
   languageName: "English",
+  chooseLanguage: "Choose Language",
   region: "Region",
   allRegions: "All regions",
   regions: { india: "India", europe: "Europe", russia: "Russia" },
@@ -113,10 +115,10 @@ const EN: Strings = {
 };
 
 const RU: Strings = {
-  siteName: "Праническая диета",
   tagline: "Быстрая и простая вегетарианская еда, после которой легко и бодро.",
   nav: { recipes: "Рецепты", articles: "Статьи", about: "О сайте" },
   languageName: "Русский",
+  chooseLanguage: "Выбрать язык",
   region: "Регион",
   allRegions: "Все регионы",
   regions: { india: "Индия", europe: "Европа", russia: "Россия" },

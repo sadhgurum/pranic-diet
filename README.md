@@ -18,6 +18,8 @@ npm run check     # format, types, lint, tests and build: what CI runs
 
 If port 4321 is busy, use `npm run preview -- --port 4322` and open `http://localhost:4322`.
 
+Refresh the page after editing `src/` or `content/`. The preview rebuilds when it receives the next request after a change.
+
 - `content/` is everything a reader sees:
   - `ingredients.ts` is the one shared Ingredient list.
   - `recipes/` holds one TypeScript file per Recipe; `red-lentil-soup.ts` is a good model.

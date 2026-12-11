@@ -313,6 +313,7 @@ h3 {
   justify-self: start;
   display: inline-flex;
   align-items: center;
+  gap: 0.5rem;
   min-height: var(--touch);
   font: 400 clamp(1.65rem, 3vw, 2rem) / 1 var(--font-hand);
   color: var(--forest);
@@ -329,8 +330,7 @@ h3 {
   font-size: 0.9375rem;
 }
 
-.main-nav a,
-.language-link {
+.main-nav a {
   display: inline-flex;
   align-items: center;
   min-height: var(--touch);
@@ -339,8 +339,7 @@ h3 {
 }
 
 .main-nav a[aria-current],
-.main-nav a:hover,
-.language-link:hover {
+.main-nav a:hover {
   color: var(--primary);
   text-decoration: underline;
 }
@@ -350,7 +349,8 @@ h3 {
   gap: 0.25rem 0.75rem;
 }
 
-.region-picker select {
+.region-picker select,
+.language-picker summary {
   min-height: var(--touch);
   padding: 0.25rem 0.65rem;
   font: inherit;
@@ -358,6 +358,84 @@ h3 {
   background: var(--surface);
   border: 1px solid var(--control-border);
   border-radius: var(--pill);
+  cursor: pointer;
+}
+
+.region-picker,
+.language-picker {
+  position: relative;
+}
+
+.region-picker select {
+  display: block;
+  appearance: none;
+  padding-inline-end: 2rem;
+}
+
+.region-picker select:hover {
+  border-color: var(--forest);
+}
+
+.region-picker > svg {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0.75rem;
+  margin-block: auto;
+  pointer-events: none;
+}
+
+.language-picker summary {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  list-style: none;
+}
+
+.language-picker summary::-webkit-details-marker {
+  display: none;
+}
+
+.language-options {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: calc(100% + 0.375rem);
+  inset-inline-end: 0;
+  min-inline-size: 9rem;
+  max-inline-size: calc(100vw - 2 * var(--gutter));
+  max-block-size: 16rem;
+  overflow: auto;
+  margin: 0;
+  padding: 0.25rem;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+  box-shadow: 0 0.375rem 1rem rgb(48 45 37 / 12%);
+}
+
+.language-options a {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch);
+  padding: 0.25rem 0.65rem;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  border-radius: calc(var(--radius) - 0.25rem);
+}
+
+.language-options a[aria-current] {
+  color: var(--forest);
+  background: var(--sage);
+  font-weight: 600;
+}
+
+.language-options a:hover {
+  text-decoration: underline;
+}
+
+.language-options a:focus-visible {
+  outline-offset: -2px;
 }
 
 /* Home and search */
@@ -848,12 +926,30 @@ h3 {
 }
 
 .article-list a {
-  display: block;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
   height: 100%;
   padding: 1.125rem 0;
   border-block-start: 1px solid var(--rule);
   color: inherit;
   text-decoration: none;
+}
+
+.article-thumbnail {
+  width: clamp(4.5rem, 18vw, 8rem);
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius);
+  flex: none;
+}
+
+.article-photo {
+  width: 100%;
+  max-height: 28rem;
+  object-fit: cover;
+  border-radius: var(--radius-large);
+  margin-block-end: 1.5rem;
 }
 
 .article-list a:hover h3 {

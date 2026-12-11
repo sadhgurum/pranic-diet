@@ -5,6 +5,7 @@ export default {
   category: "sauce",
   tags: ["no-cook"],
   minutes: 5,
+  photo: "yoghurt-mint-sauce.avif",
   ingredients: [
     {
       ingredient: "cucumber",

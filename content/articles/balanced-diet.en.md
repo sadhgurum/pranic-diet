@@ -2,6 +2,7 @@
 title: A balanced diet: proteins, fats, carbohydrates, vitamins and minerals
 summary: Common worries about protein, vitamins and minerals on a vegetarian or vegan diet, and what is worth paying attention to.
 order: 6
+photo: balanced-diet.avif
 ---
 
 When people move to a vegetarian or vegan diet, the same worries come up. Will I get enough protein? Will I lose muscle? Will I get enough vitamins? What about B12? This Article looks at each in turn.
@@ -14,7 +15,7 @@ Yoga looks at food in a different way:
 >
 > – Sadhguru
 
-[Pranic food](../pranic-food/) explains these groups. As for the proportions of fats, carbohydrates and proteins, there is little need to worry about them. Some people eat almost no carbohydrates, others live mostly on fruit and eat a great deal of them.
+[Positive & Negative Pranic Food](../pranic-food/) explains these groups. As for the proportions of fats, carbohydrates and proteins, there is little need to worry about them. Some people eat almost no carbohydrates, others live mostly on fruit and eat a great deal of them.
 
 What deserves more attention is whether you get enough vitamins and minerals. Yet people often count their macronutrients carefully and overlook the micronutrients altogether.
 

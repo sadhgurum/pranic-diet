@@ -2,6 +2,7 @@
 title: Why not to mix many foods in one meal
 summary: Why a meal of two or three well-matched dishes is easier on the body than a little of everything.
 order: 4
+photo: dont-mix-foods.avif
 ---
 
 A table with dozens of dishes, a little of each on your plate, has become a sign of plenty. For the body, though, a meal like this is confusing. Sadhguru explains:

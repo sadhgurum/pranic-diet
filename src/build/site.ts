@@ -41,6 +41,14 @@ export const checkContent = (content: Content): readonly string[] => [
   ),
   ...checkArticleLanguages(content.articles),
   ...checkArticleLanguages(content.pages),
+  ...[...content.articles, ...content.pages].flatMap(
+    ({ slug, language, photo }) =>
+      photo === undefined || content.photos.includes(photo)
+        ? []
+        : [
+            `"${slug}.${language}.md" names photo "${photo}", which is not in content/photos.`,
+          ],
+  ),
   ...content.recipes.flatMap(({ slug, recipe }) =>
     recipe.photo === undefined || content.photos.includes(recipe.photo)
       ? []

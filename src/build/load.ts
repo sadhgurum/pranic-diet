@@ -11,12 +11,13 @@ export interface RecipeFile {
   readonly recipe: Recipe;
 }
 
-/** An Article (or the About page) in one Language, rendered to HTML. */
+/** An Article or standalone page in one Language, rendered to HTML. */
 export interface ArticleFile {
   readonly slug: string;
   readonly language: Language;
   readonly title: string;
   readonly summary: string;
+  readonly photo: string | undefined;
   readonly order: number;
   readonly html: string;
 }
@@ -131,6 +132,7 @@ const loadMarkdown = async (
     language,
     title,
     summary: fields["summary"] ?? "",
+    photo: fields["photo"],
     order: Number(fields["order"] ?? "0"),
     html: await marked.parse(body),
   };

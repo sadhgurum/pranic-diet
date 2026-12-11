@@ -2,6 +2,7 @@
 title: Spices
 summary: The six tastes that make any dish complete, which spices to keep at hand, their many names, how to fry them, and what to use instead of sugar, salt and vinegar.
 order: 11
+photo: article-spices.avif
 ---
 
 ## A universal language of taste
@@ -54,7 +55,7 @@ One more all-purpose sauce:
 
 As you can see, a sauce carries almost all the tastes, and the vegetables and fruit add the rest.
 
-Garlic, which is both pungent and bitter, makes almost any dish more appetising, and many cooks rely on it. Asafoetida is often suggested in its place. In the yogic view, though, both take energy away (see [Pranic food](../pranic-food/)):
+Garlic, which is both pungent and bitter, makes almost any dish more appetising, and many cooks rely on it. Asafoetida is often suggested in its place. In the yogic view, though, both take energy away (see [Positive & Negative Pranic Food](../pranic-food/)):
 
 > The negative pranic foods are garlic, onion, asafetida, chili, brinjal (eggplant), coffee, tea, alcohol, and all other nervous stimulants and intoxicants.
 >

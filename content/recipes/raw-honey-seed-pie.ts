@@ -5,6 +5,7 @@ export default {
   category: "dessert",
   tags: ["raw", "no-cook"],
   minutes: 10,
+  photo: "raw-honey-seed-pie.avif",
   ingredients: [
     { ingredient: "sunflower-seeds", amount: 105 },
     { ingredient: "honey", amount: 53 },

@@ -5,6 +5,7 @@ export default {
   category: "sauce",
   tags: ["no-cook"],
   minutes: 5,
+  photo: "egg-free-mayonnaise.avif",
   ingredients: [
     {
       ingredient: "mustard-seeds",

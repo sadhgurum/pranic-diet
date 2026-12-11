@@ -11,7 +11,7 @@ Pranic Diet is a collection of quick, simple vegetarian recipes for people who h
 - **Change the number of servings** on any recipe and every quantity changes with it. Quantities are in grams and millilitres, with spoons, cups or pieces alongside where that helps.
 - **Search or filter** by category and tags, such as vegan, gluten-free or under 15 minutes.
 
-Some recipes contain garlic or onion. They are marked, and the article on [pranic food](../articles/pranic-food/) explains why.
+Some recipes contain garlic or onion. They are marked, and the article [Positive & Negative Pranic Food](../articles/pranic-food/) explains why.
 
 ## Where the recipes come from
 

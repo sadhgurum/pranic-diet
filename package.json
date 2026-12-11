@@ -10,7 +10,7 @@
   },
   "scripts": {
     "build": "tsx src/build/main.ts",
-    "preview": "tsx src/build/main.ts --base / && tsx src/build/serve.ts",
+    "preview": "node src/build/serve.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "coverage": "vitest run --coverage",

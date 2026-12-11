@@ -82,7 +82,7 @@ describe("build", () => {
     ]);
   });
 
-  it("renders a Recipe page with quantities, hints, Substitutes and the language switch", async () => {
+  it("renders a Recipe page with quantities, hints and Substitutes", async () => {
     const page = await read("en/recipes/oat-porridge/index.html");
 
     expect(page).toContain("<h1>Banana porridge</h1>");
@@ -90,11 +90,32 @@ describe("build", () => {
       '<span class="ingredient-amount">90 g <span class="hint">(1 cup)</span></span>',
     );
     expect(page).toContain("in India: poha");
-    expect(page).toContain('href="/pranic-diet/ru/recipes/oat-porridge/"');
     expect(page).toContain(
       "Made by Isha volunteers. Not an official Isha Foundation site.",
     );
   });
+
+  it.each([
+    ["en", "ru"],
+    ["ru", "en"],
+  ] as const)(
+    "shows the %s code and links to the same Recipe in %s",
+    async (language, other) => {
+      const path = "recipes/oat-porridge/";
+      const page = await read(`${language}/${path}index.html`);
+      const picker = page
+        .split('<details class="language-picker">')[1]
+        ?.split("</details>")[0];
+
+      expect(picker).toContain(`<span>${language.toUpperCase()}</span>`);
+      expect(picker).toContain(
+        `data-language-link="${language}" hreflang="${language}" lang="${language}" href="/pranic-diet/${language}/${path}" aria-current="page"`,
+      );
+      expect(picker).toContain(
+        `data-language-link="${other}" hreflang="${other}" lang="${other}" href="/pranic-diet/${other}/${path}">`,
+      );
+    },
+  );
 
   it("adds the notice to Recipes with Negative-pranic ingredients", async () => {
     const page = await read("ru/recipes/garlic-toast/index.html");

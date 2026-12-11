@@ -1,4 +1,4 @@
-import { STRINGS } from "../domain/strings.ts";
+import { SITE_NAME, STRINGS } from "../domain/strings.ts";
 import type { Category, Language } from "../domain/types.ts";
 import { AUTHORED_TAGS, CATEGORIES, DERIVED_TAGS } from "../domain/types.ts";
 import { inCategory, recipeGrid } from "./cards.ts";
@@ -39,7 +39,10 @@ const articleList = (
 ): SafeHtml =>
   html`<ul class="article-list">${articles.map(
     (article) =>
-      html`<li><a href="${pageUrl(context.site, context.language, `articles/${article.slug}/`)}"><h3>${article.title}</h3>${article.summary === "" ? "" : html`<p>${article.summary}</p>`}</a></li>`,
+      html`<li><a href="${pageUrl(context.site, context.language, `articles/${article.slug}/`)}">
+        ${article.photo === undefined ? "" : html`<img class="article-thumbnail" src="${siteUrl(context.site, `photos/${article.photo}`)}" alt="" loading="lazy" decoding="async">`}
+        <div><h3>${article.title}</h3>${article.summary === "" ? "" : html`<p>${article.summary}</p>`}</div>
+      </a></li>`,
   )}</ul>`;
 
 const articlesIn = (site: Site, language: Language): readonly ArticleFile[] =>
@@ -64,12 +67,12 @@ export const homePage = (context: PageContext): PageContent => {
     )
     .slice(0, QUICK_ON_HOME);
   return {
-    title: strings.siteName,
+    title: SITE_NAME,
     description: strings.tagline,
     body: html`<section class="hero">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <h1>${intro?.title ?? strings.siteName}</h1>
+          <h1>${intro?.title ?? SITE_NAME}</h1>
           <div class="hero-text">${raw(intro?.html ?? html`<p>${strings.tagline}</p>`.value)}</div>
           ${searchForm(context)}
         </div>
@@ -159,13 +162,14 @@ export const articlesPage = (context: PageContext): PageContent => {
 
 /** One Article, or a page such as About. */
 export const articlePage = (
-  _context: PageContext,
+  context: PageContext,
   article: ArticleFile,
 ): PageContent => ({
   title: article.title,
   description: article.summary,
   body: html`<article class="container section narrow">
     <h1>${article.title}</h1>
+    ${article.photo === undefined ? "" : html`<img class="article-photo" src="${siteUrl(context.site, `photos/${article.photo}`)}" alt="" decoding="async">`}
     <div class="prose">${raw(article.html)}</div>
   </article>`,
 });
@@ -177,7 +181,7 @@ export const rootPage = (site: Site): string =>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${STRINGS.en.siteName}</title>
+  <title>${SITE_NAME}</title>
   <link rel="alternate" hreflang="en" href="${siteUrl(site, "en/")}">
   <link rel="alternate" hreflang="ru" href="${siteUrl(site, "ru/")}">
   <script>
@@ -201,7 +205,7 @@ export const notFoundPage = (site: Site): string =>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${STRINGS.en.notFound} · ${STRINGS.en.siteName}</title>
+  <title>${STRINGS.en.notFound} · ${SITE_NAME}</title>
   <link rel="stylesheet" href="${siteUrl(site, "assets/site.css")}">
 </head>
 <body>

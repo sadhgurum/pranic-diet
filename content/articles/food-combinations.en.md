@@ -2,6 +2,7 @@
 title: Food combinations
 summary: Which foods digest well together, which are better eaten apart, and why.
 order: 3
+photo: food-combinations.avif
 ---
 
 Some foods digest easily together. Others need such different conditions that, eaten at the same time, they work against each other, and the whole meal sits heavily. This Article brings together some simple guidelines from Ayurveda and from general nutrition.
@@ -89,13 +90,13 @@ In Ayurveda, all nightshades are considered somewhat hard to digest and able to 
 
 Apart from bell pepper, none of these counts as a [pranic food](../pranic-food/). Nightshades are rich in lectins, proteins that may aggravate inflammation in the body. This matters most for people who already have gut problems such as leaky gut, dysbiosis or bacterial overgrowth. Nightshades are also fairly new to the diet in Asia and Europe: they came from the Americas only a few centuries ago.
 
-[Pranic food](../pranic-food/) has more on tomatoes.
+[Positive & Negative Pranic Food](../pranic-food/) has more on tomatoes.
 
 If you do eat tomatoes or bell peppers, remember that they do not combine well with fruit or cucumber.
 
 ### 7. Avoid negative-pranic, heavy and processed food
 
-Negative-pranic and tamasic food, and food that is genetically modified or full of chemicals, is better avoided; [Pranic food](../pranic-food/) explains more. Starchy and sugary foods in particular encourage fermentation and decay in the stomach, so it is good to cut them down:
+Negative-pranic and tamasic food, and food that is genetically modified or full of chemicals, is better avoided; [Positive & Negative Pranic Food](../pranic-food/) explains more. Starchy and sugary foods in particular encourage fermentation and decay in the stomach, so it is good to cut them down:
 
 - **Sugary:** white sugar, ketchup, doughnuts, cakes and other sweets.
 - **Starchy:** bread, pasta and other flour products, potatoes, rice.

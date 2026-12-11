@@ -2,6 +2,7 @@
 title: Vitamin B12
 summary: What can cause a B12 deficiency, how to notice it, and what to do about it on a vegetarian or vegan diet.
 order: 7
+photo: vitamin-b12.avif
 ---
 
 Vitamin B12 is one of the biggest worries for people moving to a vegan or vegetarian diet. You will often hear that it can only come from animal foods. Many people live well on a plant-based diet for many years. Bodies differ, though, so it is worth knowing your own level rather than guessing.

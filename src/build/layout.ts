@@ -1,4 +1,4 @@
-import { STRINGS } from "../domain/strings.ts";
+import { SITE_NAME, STRINGS } from "../domain/strings.ts";
 import type { Language } from "../domain/types.ts";
 import { LANGUAGES, REGIONS } from "../domain/types.ts";
 import type { SafeHtml } from "./html.ts";
@@ -27,6 +27,10 @@ export const siteUrl = (site: Site, path: string): string =>
 export const pageUrl = (site: Site, language: Language, path: string): string =>
   siteUrl(site, `${language}/${path}`);
 
+const chevronDown = html`<svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+  <path d="m2.5 4.5 3.5 3.5 3.5-3.5"/>
+</svg>`;
+
 const regionPicker = (language: Language): SafeHtml => {
   const strings = STRINGS[language];
   return html`<label class="region-picker">
@@ -38,14 +42,31 @@ const regionPicker = (language: Language): SafeHtml => {
           html`<option value="${region}">${strings.regions[region]}</option>`,
       )}
     </select>
+    ${chevronDown}
   </label>`;
 };
 
-const languageLinks = (context: PageContext): SafeHtml[] =>
-  LANGUAGES.filter((other) => other !== context.language).map(
-    (other) =>
-      html`<a class="language-link" data-language-link="${other}" hreflang="${other}" lang="${other}" href="${pageUrl(context.site, other, context.path)}">${STRINGS[other].languageName}</a>`,
-  );
+const languagePicker = (context: PageContext): SafeHtml => {
+  const { language, path, site } = context;
+  const strings = STRINGS[language];
+  return html`<details class="language-picker">
+    <summary aria-label="${strings.chooseLanguage} (${strings.languageName})">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <ellipse cx="12" cy="12" rx="4" ry="9"/>
+        <path d="M3 12h18"/>
+      </svg>
+      <span>${language.toUpperCase()}</span>
+      ${chevronDown}
+    </summary>
+    <ul class="language-options" role="list">
+      ${LANGUAGES.map(
+        (option) =>
+          html`<li><a data-language-link="${option}" hreflang="${option}" lang="${option}" href="${pageUrl(site, option, path)}"${option === language ? html` aria-current="page"` : ""}>${STRINGS[option].languageName}</a></li>`,
+      )}
+    </ul>
+  </details>`;
+};
 
 const header = (context: PageContext): SafeHtml => {
   const { site, language } = context;
@@ -61,13 +82,16 @@ const header = (context: PageContext): SafeHtml => {
   };
   return html`<header class="site-header">
     <div class="container header-row">
-      <a class="brand" href="${pageUrl(site, language, "")}">${strings.siteName}</a>
-      <nav class="main-nav" aria-label="${strings.siteName}">
+      <a class="brand" lang="en" href="${pageUrl(site, language, "")}">
+        <img src="${siteUrl(site, "assets/favicon.svg")}" alt="" width="32" height="32">
+        ${SITE_NAME}
+      </a>
+      <nav class="main-nav" aria-label="${SITE_NAME}">
         ${link("recipes/", strings.nav.recipes)}
         ${link("articles/", strings.nav.articles)}
         ${link("about/", strings.nav.about)}
       </nav>
-      <div class="header-tools">${regionPicker(language)}${languageLinks(context)}</div>
+      <div class="header-tools">${regionPicker(language)}${languagePicker(context)}</div>
     </div>
   </header>`;
 };
@@ -76,7 +100,7 @@ const footer = (context: PageContext): SafeHtml => {
   const strings = STRINGS[context.language];
   return html`<footer class="site-footer">
     <div class="container">
-      <p class="footer-name">${strings.siteName}</p>
+      <p class="footer-name" lang="en">${SITE_NAME}</p>
       <p>${strings.footerMadeBy}</p>
       <p>${strings.footerLicence} <a href="https://github.com/sadhgurum/pranic-diet">GitHub</a></p>
     </div>
@@ -92,11 +116,10 @@ const alternates = (context: PageContext): SafeHtml[] =>
 /** A complete HTML document for a page. */
 export const layout = (context: PageContext, content: PageContent): string => {
   const { site, language } = context;
-  const strings = STRINGS[language];
   const title =
-    content.title === strings.siteName
+    content.title === SITE_NAME
       ? content.title
-      : `${content.title} · ${strings.siteName}`;
+      : `${content.title} · ${SITE_NAME}`;
   return `<!DOCTYPE html>\n${
     html`<html lang="${language}" data-base="${site.base}" data-language="${language}">
 <head>
