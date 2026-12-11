@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "banana-peanut-porridge.jpg",
   category: "breakfast",
   tags: ["raw", "no-cook", "make-ahead"],
   minutes: 10,

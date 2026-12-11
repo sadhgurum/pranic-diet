@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "rosehip-drink.jpg",
   category: "drink",
   tags: ["make-ahead"],
   minutes: 20,

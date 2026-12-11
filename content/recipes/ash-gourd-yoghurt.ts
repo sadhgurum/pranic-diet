@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "ash-gourd-yoghurt.jpg",
   category: "side",
   tags: ["no-cook"],
   minutes: 10,

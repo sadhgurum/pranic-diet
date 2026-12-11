@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "russian-pancakes.jpg",
   category: "breakfast",
   tags: [],
   minutes: 40,

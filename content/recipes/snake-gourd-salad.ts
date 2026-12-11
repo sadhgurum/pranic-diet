@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "snake-gourd-salad.jpg",
   category: "salad",
   tags: [],
   minutes: 20,

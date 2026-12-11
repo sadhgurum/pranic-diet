@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "pumpkin-and-courgette-stew.jpg",
   category: "main",
   tags: ["one-pot"],
   minutes: 25,

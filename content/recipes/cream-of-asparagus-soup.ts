@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "cream-of-asparagus-soup.jpg",
   category: "soup",
   tags: ["one-pot"],
   minutes: 30,

@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "dried-apricot-mint-drink.jpg",
   category: "drink",
   tags: ["one-pot"],
   minutes: 15,

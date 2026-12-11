@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "oat-porridge.jpg",
   category: "breakfast",
   tags: ["one-pot"],
   minutes: 10,

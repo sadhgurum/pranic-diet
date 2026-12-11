@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "sprouted-mung-beans.jpg",
   category: "snack",
   tags: ["sprouts", "make-ahead", "raw", "no-cook"],
   minutes: 5,

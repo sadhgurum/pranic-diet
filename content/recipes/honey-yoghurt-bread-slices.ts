@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "honey-yoghurt-bread-slices.jpg",
   category: "dessert",
   tags: ["no-cook"],
   minutes: 5,

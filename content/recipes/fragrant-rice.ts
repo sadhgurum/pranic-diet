@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "fragrant-rice.jpg",
   category: "side",
   tags: ["one-pot"],
   minutes: 20,

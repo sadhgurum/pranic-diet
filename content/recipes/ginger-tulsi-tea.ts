@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "ginger-tulsi-tea.jpg",
   category: "drink",
   tags: ["one-pot"],
   minutes: 10,

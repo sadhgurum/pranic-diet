@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "carrot-mung-sprout-salad.jpg",
   category: "salad",
   tags: ["sprouts"],
   minutes: 20,

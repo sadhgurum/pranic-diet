@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "cashew-mayonnaise.jpg",
   category: "sauce",
   tags: ["no-cook", "make-ahead"],
   minutes: 5,

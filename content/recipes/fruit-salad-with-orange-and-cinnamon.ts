@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "fruit-salad-with-orange-and-cinnamon.jpg",
   category: "salad",
   tags: ["no-cook"],
   minutes: 15,

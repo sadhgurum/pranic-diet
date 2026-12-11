@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "mung-sprout-salad-with-cashews-and-raisins.jpg",
   category: "salad",
   tags: ["sprouts"],
   minutes: 15,

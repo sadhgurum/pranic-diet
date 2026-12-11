@@ -2,6 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
+  photo: "neem-and-turmeric-balls.jpg",
   category: "snack",
   tags: ["raw", "no-cook"],
   minutes: 10,
