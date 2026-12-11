@@ -33,17 +33,20 @@ const chevronDown = html`<svg width="12" height="12" viewBox="0 0 12 12" fill="n
 
 const regionPicker = (language: Language): SafeHtml => {
   const strings = STRINGS[language];
-  return html`<label class="region-picker">
-    <span class="visually-hidden">${strings.region}</span>
-    <select data-region-select aria-label="${strings.region}">
-      <option value="all">${strings.allRegions}</option>
-      ${REGIONS.map(
+  const choices = ["all", ...REGIONS] as const;
+  return html`<details class="region-picker">
+    <summary>
+      <span class="visually-hidden">${strings.region}</span>
+      <span data-region-label>${strings.allRegions}</span>
+      ${chevronDown}
+    </summary>
+    <ul class="picker-options" role="list">
+      ${choices.map(
         (region) =>
-          html`<option value="${region}">${strings.regions[region]}</option>`,
+          html`<li><button class="picker-option" type="button" value="${region}" aria-pressed="${String(region === "all")}">${region === "all" ? strings.allRegions : strings.regions[region]}</button></li>`,
       )}
-    </select>
-    ${chevronDown}
-  </label>`;
+    </ul>
+  </details>`;
 };
 
 const languagePicker = (context: PageContext): SafeHtml => {
@@ -59,10 +62,10 @@ const languagePicker = (context: PageContext): SafeHtml => {
       <span>${language.toUpperCase()}</span>
       ${chevronDown}
     </summary>
-    <ul class="language-options" role="list">
+    <ul class="picker-options" role="list">
       ${LANGUAGES.map(
         (option) =>
-          html`<li><a data-language-link="${option}" hreflang="${option}" lang="${option}" href="${pageUrl(site, option, path)}"${option === language ? html` aria-current="page"` : ""}>${STRINGS[option].languageName}</a></li>`,
+          html`<li><a class="picker-option" data-language-link="${option}" hreflang="${option}" lang="${option}" href="${pageUrl(site, option, path)}"${option === language ? html` aria-current="page"` : ""}>${STRINGS[option].languageName}</a></li>`,
       )}
     </ul>
   </details>`;

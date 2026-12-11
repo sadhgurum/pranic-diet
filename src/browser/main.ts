@@ -1,10 +1,57 @@
 import type { RegionChoice } from "../domain/regions.ts";
+import { REGIONS } from "../domain/types.ts";
 import { setUpCalculator } from "./calculator.ts";
 import { setUpFilters } from "./filters.ts";
 import { isLanguage, loadRegion, saveLanguage, saveRegion } from "./storage.ts";
 
 const isRegionChoice = (value: string): value is RegionChoice =>
-  ["all", "india", "europe", "russia"].includes(value);
+  value === "all" || REGIONS.some((region) => region === value);
+
+const setUpPickerDismissal = (
+  picker: HTMLDetailsElement,
+  summary: HTMLElement,
+): void => {
+  document.addEventListener("click", (event) => {
+    if (event.target instanceof Node && !picker.contains(event.target)) {
+      picker.open = false;
+    }
+  });
+  picker.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !picker.open) return;
+    picker.open = false;
+    summary.focus();
+  });
+};
+
+const setUpRegionPicker = (
+  initialRegion: RegionChoice,
+  onChange: (region: RegionChoice) => void,
+): void => {
+  const picker = document.querySelector<HTMLDetailsElement>(".region-picker");
+  if (picker === null) return;
+  const summary = picker.querySelector("summary");
+  const label = picker.querySelector("[data-region-label]");
+  if (summary === null || label === null) return;
+
+  const options = picker.querySelectorAll("button");
+  for (const option of options) {
+    const selected = option.value === initialRegion;
+    option.setAttribute("aria-pressed", String(selected));
+    if (selected) label.textContent = option.textContent;
+    option.addEventListener("click", () => {
+      const region = option.value;
+      if (!isRegionChoice(region)) return;
+      for (const button of options) {
+        button.setAttribute("aria-pressed", String(button === option));
+      }
+      label.textContent = option.textContent;
+      picker.open = false;
+      summary.focus();
+      onChange(region);
+    });
+  }
+  setUpPickerDismissal(picker, summary);
+};
 
 const setUpLanguagePicker = (): void => {
   const picker = document.querySelector<HTMLDetailsElement>(".language-picker");
@@ -19,16 +66,7 @@ const setUpLanguagePicker = (): void => {
       saveLanguage(link.dataset["languageLink"] ?? "");
     });
   }
-  document.addEventListener("click", (event) => {
-    if (event.target instanceof Node && !picker.contains(event.target)) {
-      picker.open = false;
-    }
-  });
-  picker.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape" || !picker.open) return;
-    picker.open = false;
-    summary.focus();
-  });
+  setUpPickerDismissal(picker, summary);
 };
 
 const start = (): void => {
@@ -42,18 +80,12 @@ const start = (): void => {
   const refilter = setUpFilters(base, language, state.region);
   const rerender = setUpCalculator(language, () => state.region);
 
-  for (const select of document.querySelectorAll<HTMLSelectElement>(
-    "[data-region-select]",
-  )) {
-    select.value = state.region;
-    select.addEventListener("change", () => {
-      if (!isRegionChoice(select.value)) return;
-      state.region = select.value;
-      saveRegion(state.region);
-      refilter(state.region);
-      rerender?.(state.region);
-    });
-  }
+  setUpRegionPicker(state.region, (region) => {
+    state.region = region;
+    saveRegion(region);
+    refilter(region);
+    rerender?.(region);
+  });
   setUpLanguagePicker();
 };
 

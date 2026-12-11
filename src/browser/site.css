@@ -349,9 +349,12 @@ h3 {
   gap: 0.25rem 0.75rem;
 }
 
-.region-picker select,
-.language-picker summary {
+:is(.region-picker, .language-picker) > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
   min-height: var(--touch);
+  list-style: none;
   padding: 0.25rem 0.65rem;
   font: inherit;
   color: var(--ink);
@@ -366,36 +369,15 @@ h3 {
   position: relative;
 }
 
-.region-picker select {
-  display: block;
-  appearance: none;
-  padding-inline-end: 2rem;
-}
-
-.region-picker select:hover {
+:is(.region-picker, .language-picker) > summary:hover {
   border-color: var(--forest);
 }
 
-.region-picker > svg {
-  position: absolute;
-  inset-block: 0;
-  inset-inline-end: 0.75rem;
-  margin-block: auto;
-  pointer-events: none;
-}
-
-.language-picker summary {
-  display: flex;
-  align-items: center;
-  gap: 0.375rem;
-  list-style: none;
-}
-
-.language-picker summary::-webkit-details-marker {
+:is(.region-picker, .language-picker) > summary::-webkit-details-marker {
   display: none;
 }
 
-.language-options {
+.picker-options {
   position: absolute;
   z-index: 1;
   inset-block-start: calc(100% + 0.375rem);
@@ -413,28 +395,34 @@ h3 {
   box-shadow: 0 0.375rem 1rem rgb(48 45 37 / 12%);
 }
 
-.language-options a {
+.picker-option {
   display: flex;
   align-items: center;
+  inline-size: 100%;
   min-height: var(--touch);
   padding: 0.25rem 0.65rem;
+  font: inherit;
   color: var(--ink);
+  text-align: start;
   text-decoration: none;
   overflow-wrap: anywhere;
+  background: transparent;
+  border: 0;
   border-radius: calc(var(--radius) - 0.25rem);
+  cursor: pointer;
 }
 
-.language-options a[aria-current] {
+.picker-option:is([aria-current], [aria-pressed="true"]) {
   color: var(--forest);
   background: var(--sage);
   font-weight: 600;
 }
 
-.language-options a:hover {
+.picker-option:hover {
   text-decoration: underline;
 }
 
-.language-options a:focus-visible {
+.picker-option:focus-visible {
   outline-offset: -2px;
 }
 
@@ -1098,6 +1086,10 @@ main:has(> .band:last-child) + .site-footer {
 
   .header-tools {
     justify-content: space-between;
+  }
+
+  .region-picker .picker-options {
+    inset-inline: 0 auto;
   }
 
   .hero h1 {
