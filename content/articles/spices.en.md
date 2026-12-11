@@ -171,6 +171,12 @@ If a dish has no oil, for example a spiced drink, toast the spices in a dry pan.
 
 A small tip: do not mix different brands of the same spice. Choose one and stay with it.
 
+## Seasoning Drinks and Dressings
+
+For [sukku coffee](../../recipes/sukku-coffee/), toast the coriander seeds first and use about a third as much cumin by volume. Start with a little black pepper. The fresh ginger already gives the drink plenty of warmth.
+
+To spread cinnamon evenly through an [orange dressing for fruit salad](../../recipes/fruit-salad-with-orange-and-cinnamon/), work it into the honey first, then stir in the orange juice.
+
 ## Better swaps for common seasonings
 
 Some everyday seasonings are worth replacing: refined white sugar, table salt, vinegar and soy sauce.

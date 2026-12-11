@@ -59,7 +59,7 @@ export default {
       "Rinse the poha in a sieve and let it drain. Leave it to soften for about 10 minutes, or follow the packet instructions.",
       "Toast the peanuts in a dry pan until golden and set them aside. Heat the oil in the same pan and let the mustard seeds pop. Lower the heat and fry the urad dal until golden, if using.",
       "Stir in the turmeric and curry leaves, if using, then add the softened poha. Toss gently over low heat until warm throughout.",
-      "Take the pan off the heat. Stir in the lemon juice, salt and black pepper. Finish with chopped coriander and toasted peanuts.",
+      "Take the pan off the heat. Stir in the lemon juice, salt, black pepper and chopped coriander. Add the toasted peanuts just before serving so they stay crisp.",
     ],
   },
   ru: {
@@ -70,7 +70,7 @@ export default {
       "Промойте поху в сите и дайте воде стечь. Оставьте примерно на 10 минут, чтобы хлопья размягчились, или следуйте инструкции на упаковке.",
       "Поджарьте арахис на сухой сковороде до золотистого цвета и отложите. Разогрейте масло на той же сковороде и дождитесь, когда зерна горчицы начнут потрескивать. Убавьте огонь и поджарьте урад-дал до золотистого цвета, если используете.",
       "Добавьте куркуму, листья карри, если используете, и размягченную поху. Аккуратно перемешайте и прогрейте на слабом огне.",
-      "Снимите с огня. Добавьте лимонный сок, соль и черный перец. Посыпьте рубленой кинзой и поджаренным арахисом.",
+      "Снимите с огня. Добавьте лимонный сок, соль, черный перец и рубленую кинзу. Посыпьте поджаренным арахисом перед самой подачей, чтобы он остался хрустящим.",
     ],
   },
 } satisfies Recipe<IngredientId>;

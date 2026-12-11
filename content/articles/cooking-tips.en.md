@@ -35,6 +35,12 @@ A few tips for beginners that make cooking easier and more of a joy, and answer 
 
 For many people cooking is a creative act, and that is fine. But there are many other things worth giving your creativity to. In the end it is just food, and its main job is to nourish the body.
 
+## Getting a Few Dishes Ready Together
+
+If you’re making several dishes, look for ingredients they share. Grate the ginger for a salad and a warm drink in one go, or chop the coriander for both [beetroot and carrot salad](../../recipes/beetroot-carrot-peanut-salad/) and [lemon poha](../../recipes/lemon-poha/). Set out what each dish needs before you start mixing.
+
+Dry salad leaves well after washing so the dressing clings. Toss the leaves gently just before serving, and add toasted peanuts to the poha at the last minute to keep them crisp.
+
 ## Vegetable oils
 
 Choose unrefined, cold-pressed oils. Used simply, they all do much the same job and differ mainly in their aroma.

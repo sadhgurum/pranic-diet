@@ -36,6 +36,12 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "liquid",
   },
+  "vegetable-stock": {
+    name: { en: "vegetable stock", ru: "овощной бульон" },
+    regions: ALL,
+    pranic: "neutral",
+    measure: "liquid",
+  },
   "lemon-juice": {
     name: { en: "lemon juice", ru: "лимонный сок" },
     regions: ALL,
@@ -213,6 +219,20 @@ export const INGREDIENTS = {
     measure: "liquid",
   },
 
+  "rice-milk": {
+    name: { en: "unsweetened rice milk", ru: "рисовое молоко без сахара" },
+    regions: EUROPE_RUSSIA,
+    pranic: "neutral",
+    measure: "liquid",
+  },
+  "oat-milk": {
+    name: { en: "unsweetened oat milk", ru: "овсяное молоко без сахара" },
+    regions: ALL,
+    pranic: "neutral",
+    measure: "liquid",
+    contains: ["gluten"],
+  },
+
   // Sweeteners
   honey: {
     name: { en: "honey", ru: "мед" },
@@ -359,6 +379,14 @@ export const INGREDIENTS = {
     measure: "solid",
     gramsPerCup: 200,
   },
+  semolina: {
+    name: { en: "fine wheat semolina (rava)", ru: "манная крупа" },
+    regions: ALL,
+    pranic: "neutral",
+    measure: "solid",
+    gramsPerCup: 170,
+    contains: ["gluten"],
+  },
   "wholewheat-flour": {
     name: { en: "wholewheat flour", ru: "цельнозерновая мука" },
     regions: ALL,
@@ -425,6 +453,12 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "solid",
     gramsPerCup: 200,
+  },
+  "chana-dal": {
+    name: { en: "split chickpeas (chana dal)", ru: "колотый нут (чана-дал)" },
+    regions: INDIA,
+    pranic: "pranic",
+    measure: "solid",
   },
   "urad-dal": {
     name: { en: "split, skinned urad dal", ru: "колотый очищенный урад-дал" },
@@ -612,6 +646,12 @@ export const INGREDIENTS = {
   cauliflower: {
     name: { en: "cauliflower", ru: "цветная капуста" },
     regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
+  },
+  asparagus: {
+    name: { en: "asparagus", ru: "спаржа" },
+    regions: EUROPE_RUSSIA,
     pranic: "pranic",
     measure: "solid",
   },
@@ -812,6 +852,18 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "solid",
   },
+  melon: {
+    name: { en: "melon", ru: "дыня" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
+  },
+  grapes: {
+    name: { en: "grapes", ru: "виноград" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
+  },
   watermelon: {
     name: { en: "watermelon", ru: "арбуз" },
     regions: ALL,
@@ -910,6 +962,13 @@ export const INGREDIENTS = {
     measure: "solid",
     gramsPerCup: 110,
   },
+  "black-peppercorns": {
+    name: { en: "black peppercorns", ru: "черный перец горошком" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
+    gramsPerCup: 110,
+  },
   "pink-pepper": {
     name: { en: "ground pink pepper", ru: "молотый розовый перец" },
     regions: EUROPE_RUSSIA,
@@ -933,6 +992,13 @@ export const INGREDIENTS = {
   },
   "coriander-seeds": {
     name: { en: "ground coriander", ru: "молотый кориандр" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
+    gramsPerCup: 80,
+  },
+  "whole-coriander-seeds": {
+    name: { en: "coriander seeds", ru: "семена кориандра" },
     regions: ALL,
     pranic: "pranic",
     measure: "solid",
