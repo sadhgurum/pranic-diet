@@ -243,6 +243,15 @@ export const INGREDIENTS = {
     measure: "solid",
     gramsPerCup: 200,
   },
+  "tamarind-pulp": {
+    name: {
+      en: "unsweetened, seedless tamarind pulp",
+      ru: "мякоть тамаринда без косточек и сахара",
+    },
+    regions: INDIA,
+    pranic: "pranic",
+    measure: "solid",
+  },
   "vanilla-sugar": {
     name: { en: "vanilla sugar", ru: "ванильный сахар" },
     regions: EUROPE_RUSSIA,
@@ -416,6 +425,12 @@ export const INGREDIENTS = {
     pranic: "pranic",
     measure: "solid",
     gramsPerCup: 200,
+  },
+  "urad-dal": {
+    name: { en: "split, skinned urad dal", ru: "колотый очищенный урад-дал" },
+    regions: INDIA,
+    pranic: "pranic",
+    measure: "solid",
   },
   "mung-sprouts": {
     name: { en: "sprouted mung beans", ru: "пророщенный маш" },
@@ -637,6 +652,18 @@ export const INGREDIENTS = {
       ["cucumber", "cucumbers"],
       ["огурец", "огурца", "огурцов"],
     ),
+  },
+  "ash-gourd": {
+    name: { en: "ash gourd (winter melon)", ru: "восковая тыква (бенинказа)" },
+    regions: INDIA,
+    pranic: "pranic",
+    measure: "solid",
+  },
+  "button-mushrooms": {
+    name: { en: "button mushrooms", ru: "шампиньоны" },
+    regions: ALL,
+    pranic: "pranic",
+    measure: "solid",
   },
   tomato: {
     name: { en: "tomatoes", ru: "помидоры" },

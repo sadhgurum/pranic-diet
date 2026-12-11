@@ -734,6 +734,9 @@ h3 {
 }
 
 .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   min-height: var(--touch);
   padding: 0.4rem 0.75rem;
   font: 400 0.875rem / 1.25 var(--font-sans);

@@ -40,41 +40,81 @@ const loadIndex = async (
   );
 };
 
-const cardMatches = (
+const matchesSearchAndRegion = (
   card: HTMLElement,
   filters: Filters,
   index: WordIndex,
 ): boolean => {
-  const { regions = "", tags = "", category = "", slug = "" } = card.dataset;
+  const { regions = "", slug = "" } = card.dataset;
   if (
     filters.region !== "all" &&
     !regions.split(" ").includes(filters.region)
   ) {
     return false;
   }
-  if (filters.category !== "" && category !== filters.category) return false;
-  const cardTags = tags.split(" ");
-  if (![...filters.tags].every((tag) => cardTags.includes(tag))) return false;
   if (filters.query.trim() === "") return true;
   return matchesQuery(filters.query, index.get(slug) ?? []);
 };
 
+const updateChipCounts = (
+  cards: readonly HTMLElement[],
+  visibleCards: readonly HTMLElement[],
+): void => {
+  for (const chip of document.querySelectorAll<HTMLElement>(
+    "[data-category-filter]",
+  )) {
+    const count = chip.querySelector(".count");
+    const category = chip.dataset["categoryFilter"];
+    if (count !== null) {
+      count.textContent = String(
+        category === ""
+          ? cards.length
+          : cards.filter((card) => card.dataset["category"] === category)
+              .length,
+      );
+    }
+  }
+  for (const chip of document.querySelectorAll<HTMLElement>(
+    "[data-tag-filter]",
+  )) {
+    const count = chip.querySelector(".count");
+    const tag = chip.dataset["tagFilter"] ?? "";
+    if (count !== null) {
+      count.textContent = String(
+        visibleCards.filter((card) =>
+          (card.dataset["tags"] ?? "").split(" ").includes(tag),
+        ).length,
+      );
+    }
+  }
+};
+
 const applyFilters = (filters: Filters, index: WordIndex): void => {
   for (const list of document.querySelectorAll("[data-recipe-list]")) {
-    let shown = 0;
+    const matchingTags: HTMLElement[] = [];
+    const visibleCards: HTMLElement[] = [];
+    const selectedTags = [...filters.tags];
     for (const card of list.querySelectorAll<HTMLElement>(
       "[data-recipe-card]",
     )) {
-      const visible = cardMatches(card, filters, index);
+      const { category, tags = "" } = card.dataset;
+      const cardTags = tags.split(" ");
+      const matches =
+        matchesSearchAndRegion(card, filters, index) &&
+        selectedTags.every((tag) => cardTags.includes(tag));
+      if (matches) matchingTags.push(card);
+      const visible =
+        matches && (filters.category === "" || category === filters.category);
       card.hidden = !visible;
-      if (visible) shown += 1;
+      if (visible) visibleCards.push(card);
     }
+    updateChipCounts(matchingTags, visibleCards);
     const message = list.nextElementSibling;
     if (
       message instanceof HTMLElement &&
       message.dataset["noResults"] !== undefined
     ) {
-      message.hidden = shown > 0;
+      message.hidden = visibleCards.length > 0;
     }
   }
 };

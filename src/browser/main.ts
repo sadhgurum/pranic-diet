@@ -69,12 +69,37 @@ const setUpLanguagePicker = (): void => {
   setUpPickerDismissal(picker, summary);
 };
 
+const showDailyHomeFeature = (): void => {
+  const template = document.querySelector<HTMLTemplateElement>(
+    "[data-home-features]",
+  );
+  const current = document.querySelector<HTMLAnchorElement>(".hero-feature");
+  if (template === null || current === null) return;
+
+  const features =
+    template.content.querySelectorAll<HTMLAnchorElement>(".hero-feature");
+  if (features.length === 0) return;
+  const today = new Date();
+  // Number local calendar days without counting the hours lost or gained at daylight saving changes.
+  const day =
+    Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) /
+    86_400_000;
+  const feature = features.item(day % features.length);
+  if (
+    feature !== null &&
+    feature.getAttribute("href") !== current.getAttribute("href")
+  ) {
+    current.replaceWith(feature);
+  }
+};
+
 const start = (): void => {
   const root = document.documentElement;
   const { language } = root.dataset;
   const base = root.dataset["base"] ?? "/";
   if (!isLanguage(language)) return;
   saveLanguage(language);
+  showDailyHomeFeature();
 
   const state = { region: loadRegion() };
   const refilter = setUpFilters(base, language, state.region);

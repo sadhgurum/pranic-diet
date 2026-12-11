@@ -58,7 +58,7 @@ So the negative-pranic list is short:
 - garlic
 - onion
 - asafoetida (hing)
-- chilli, green or red
+- chilli
 - aubergine (brinjal, eggplant)
 - coffee
 - tea
@@ -70,11 +70,16 @@ Sadhguru leaves the choice to you. Speaking about coffee, he says:
 >
 > – Sadhguru
 
-## Garlic and onion in our Recipes
+## How to Cook Without Garlic and Onion
 
-The long-term aim of this site is to have no negative-pranic Ingredients at all. For now, a few Recipes still use garlic, onion or a little chilli, because that is how they were first written and they are much loved.
+You can adapt your favourite family recipes with a few everyday ingredients. Choose a substitute based on what the garlic or onion adds to the dish.
 
-Whenever a Recipe contains a negative-pranic Ingredient, it is always marked with a short note at the top of the Recipe. In most cases you can simply leave it out: the dish will still work. Ginger, black pepper, lemon juice, fresh herbs or a little more of the other spices will usually fill the gap.
+- **For garlic**, try a little grated ginger or freshly ground black pepper for a touch of warmth. In dals and curries, you can also fry a pinch of cumin seeds in oil at the start of cooking.
+- **For onion**, gently sauté finely chopped celery and carrot as a base for soups, stews or sauces. For the mild sweetness of cooked onion, try finely sliced fennel, cooked until soft.
+
+In the Isha Ashram kitchen, tomatoes are often used like a seasoning to bring out the flavour of dishes cooked without garlic or onion. Try adding finely chopped tomatoes to a salad or cooking them down into a sauce for a little tang.
+
+Dried red chilli is also a common seasoning in the Isha Ashram kitchen. It adds warmth to dishes such as coconut poha.
 
 ## Eat sensibly, not religiously
 

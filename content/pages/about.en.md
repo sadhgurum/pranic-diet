@@ -1,6 +1,6 @@
 ---
 title: About
-summary: Who makes this site and where the recipes come from.
+summary: How to use the site and what inspires our recipes and articles.
 ---
 
 Pranic Diet is a collection of quick, simple vegetarian recipes for people who have little time but want to eat well. The recipes contain no eggs, meat or fish. Some use dairy, and each recipe shows what it contains.
@@ -11,14 +11,10 @@ Pranic Diet is a collection of quick, simple vegetarian recipes for people who h
 - **Change the number of servings** on any recipe and every quantity changes with it. Quantities are in grams and millilitres, with spoons, cups or pieces alongside where that helps.
 - **Search or filter** by category and tags, such as vegan, gluten-free or under 15 minutes.
 
-Some recipes contain garlic or onion. They are marked, and the article [Positive & Negative Pranic Food](../articles/pranic-food/) explains why.
+For simple ways to cook your favourite family recipes without garlic or onion, see [Positive & Negative Pranic Food](../articles/pranic-food/).
 
-## Where the recipes come from
+## What Inspires Our Recipes and Articles
 
-Some recipes come from Alexander Aivazyan and from _A Taste of Isha_. We have rewritten them in our own words and adapted them to ingredients that are easy to find.
+Some of our recipes are inspired by Alexander Aivazyan’s cooking. He followed a raw food diet for a few years, then ate a vegan diet for many years.
 
-## Who we are
-
-Made by Isha volunteers. This is not an official Isha Foundation site.
-
-The site's code is open source under the MIT licence: [github.com/sadhgurum/pranic-diet](https://github.com/sadhgurum/pranic-diet).
+We also draw inspiration from Isha books on food and cooking, including _A Taste of Isha_, _Food Body_ and _A Taste of Well-Being_, and from publicly available articles on [Sadhguru’s website](https://isha.sadhguru.org/en/wisdom/article/eating-healthy-tips-how-when-what-to-eat).

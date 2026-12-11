@@ -6,12 +6,12 @@ import type { SafeHtml } from "./html.ts";
 import { html, raw } from "./html.ts";
 import type { PageContent, PageContext } from "./layout.ts";
 import { pageUrl, siteUrl } from "./layout.ts";
-import type { Site } from "./model.ts";
+import type { RecipeEntry, Site } from "./model.ts";
 import { findArticle } from "./model.ts";
 import type { ArticleFile } from "./load.ts";
 
 const QUICK_ON_HOME = 6;
-const HOME_FEATURE = "namaste-buckwheat";
+const DEFAULT_HOME_FEATURE = "namaste-buckwheat";
 
 const searchForm = (context: PageContext): SafeHtml => {
   const strings = STRINGS[context.language];
@@ -50,13 +50,28 @@ const articlesIn = (site: Site, language: Language): readonly ArticleFile[] =>
     .filter((article) => article.language === language)
     .toSorted((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 
+const homeFeature = (
+  context: PageContext,
+  { slug, recipe }: RecipeEntry,
+): SafeHtml => {
+  const { site, language } = context;
+  if (recipe.photo === undefined) return html``;
+  return html`<a class="hero-feature" href="${pageUrl(site, language, `recipes/${slug}/`)}">
+    <img src="${siteUrl(site, `photos/${recipe.photo}`)}" alt="" fetchpriority="high">
+    <span class="feature-caption"><span>${recipe[language].title}</span><span aria-hidden="true">↗</span></span>
+  </a>`;
+};
+
 /** The home page: introduction, search, Categories, quick Recipes, Articles. */
 export const homePage = (context: PageContext): PageContent => {
   const { site, language } = context;
   const strings = STRINGS[language];
   const intro = findArticle(site.pages, "home", language);
-  const feature = site.recipes.find((entry) => entry.slug === HOME_FEATURE);
-  const photo = feature?.recipe.photo;
+  const features = site.recipes.filter(
+    ({ recipe }) => recipe.photo !== undefined,
+  );
+  const fallback =
+    features.find(({ slug }) => slug === DEFAULT_HOME_FEATURE) ?? features[0];
   const quick = site.recipes
     .filter((entry) => entry.tags.includes("under-15-min"))
     // Dishes with a photo first: the home page should show food, not placeholders.
@@ -76,14 +91,8 @@ export const homePage = (context: PageContext): PageContent => {
           <div class="hero-text">${raw(intro?.html ?? html`<p>${strings.tagline}</p>`.value)}</div>
           ${searchForm(context)}
         </div>
-        ${
-          feature === undefined || photo === undefined
-            ? ""
-            : html`<a class="hero-feature" href="${pageUrl(site, language, `recipes/${feature.slug}/`)}">
-          <img src="${siteUrl(site, `photos/${photo}`)}" alt="" fetchpriority="high">
-          <span class="feature-caption"><span>${feature.recipe[language].title}</span><span aria-hidden="true">↗</span></span>
-        </a>`
-        }
+        ${fallback === undefined ? "" : homeFeature(context, fallback)}
+        ${features.length > 1 ? html`<template data-home-features>${features.map((feature) => homeFeature(context, feature))}</template>` : ""}
       </div>
     </section>
     <section class="container section">
@@ -97,21 +106,25 @@ export const homePage = (context: PageContext): PageContent => {
 
 const filterChips = (context: PageContext): SafeHtml => {
   const strings = STRINGS[context.language];
-  const used = new Set(context.site.recipes.flatMap((entry) => entry.tags));
-  const tags = [...DERIVED_TAGS, ...AUTHORED_TAGS].filter((tag) =>
-    used.has(tag),
-  );
-  const categories = CATEGORIES.filter(
-    (category) => inCategory(context.site, category).length > 0,
-  );
+  const { recipes } = context.site;
+  const tags = [...DERIVED_TAGS, ...AUTHORED_TAGS]
+    .map((tag) => ({
+      tag,
+      count: recipes.filter((entry) => entry.tags.includes(tag)).length,
+    }))
+    .filter(({ count }) => count > 0);
+  const categories = CATEGORIES.map((category) => ({
+    category,
+    count: inCategory(context.site, category).length,
+  })).filter(({ count }) => count > 0);
   return html`<div class="filters" data-filters>
     ${searchForm(context)}
     <div class="chips" role="group" aria-label="${strings.browseByCategory}">
-      <button type="button" class="chip" data-category-filter="" aria-pressed="true">${strings.allCategories}</button>
-      ${categories.map((category) => html`<button type="button" class="chip" data-category-filter="${category}" aria-pressed="false">${strings.categories[category]}</button>`)}
+      <button type="button" class="chip" data-category-filter="" aria-pressed="true">${strings.allCategories} <span class="count">${recipes.length}</span></button>
+      ${categories.map(({ category, count }) => html`<button type="button" class="chip" data-category-filter="${category}" aria-pressed="false">${strings.categories[category]} <span class="count placeholder-${category}">${count}</span></button>`)}
     </div>
     <div class="chips" role="group" aria-label="${strings.filterTags}">
-      ${tags.map((tag) => html`<button type="button" class="chip chip-tag" data-tag-filter="${tag}" aria-pressed="false">${strings.tags[tag]}</button>`)}
+      ${tags.map(({ tag, count }) => html`<button type="button" class="chip chip-tag" data-tag-filter="${tag}" aria-pressed="false">${strings.tags[tag]} <span class="count">${count}</span></button>`)}
     </div>
   </div>`;
 };
