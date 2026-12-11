@@ -42,6 +42,16 @@ export type DerivedTag = (typeof DERIVED_TAGS)[number];
 
 export type Tag = AuthoredTag | DerivedTag;
 
+export const ARTICLE_TAGS = [
+  "pranic-food",
+  "nutrition",
+  "digestion",
+  "cooking",
+  "ingredients",
+  "hydration",
+] as const;
+export type ArticleTag = (typeof ARTICLE_TAGS)[number];
+
 /** Classification from the Pranic food list. */
 export type PranicClass = "pranic" | "neutral" | "negative";
 

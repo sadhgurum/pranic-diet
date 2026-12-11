@@ -3,6 +3,7 @@ title: Spices
 summary: The six tastes that make any dish complete, which spices to keep at hand, their many names, how to fry them, and what to use instead of sugar, salt and vinegar.
 order: 11
 photo: article-spices.avif
+tags: ingredients, cooking
 ---
 
 ## A universal language of taste

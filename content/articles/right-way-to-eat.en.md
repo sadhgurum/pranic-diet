@@ -3,6 +3,7 @@ title: How much to eat and how to chew
 summary: The yogic guideline of 24 mouthfuls, each chewed at least 24 times, in Sadhguru's words.
 order: 2
 photo: right-way-to-eat.avif
+tags: digestion, pranic-food
 ---
 
 Sadhguru on how much to eat, and why it matters for your alertness:

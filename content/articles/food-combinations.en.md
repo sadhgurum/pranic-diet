@@ -3,6 +3,7 @@ title: Food combinations
 summary: Which foods digest well together, which are better eaten apart, and why.
 order: 3
 photo: food-combinations.avif
+tags: digestion, pranic-food
 ---
 
 Some foods digest easily together. Others need such different conditions that, eaten at the same time, they work against each other, and the whole meal sits heavily. This Article brings together some simple guidelines from Ayurveda and from general nutrition.

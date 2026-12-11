@@ -3,6 +3,7 @@ title: Simple cooking: tips and habits
 summary: Why simple food is enough, a few kitchen habits that save hours, how to choose vegetable oils, and a careful word on fasting.
 order: 10
 photo: cooking-tips.avif
+tags: cooking, ingredients
 ---
 
 ## Why everything here is so simple

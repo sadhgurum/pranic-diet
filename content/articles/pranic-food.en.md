@@ -3,6 +3,7 @@ title: Positive & Negative Pranic Food
 summary: How the yogic tradition sorts food by what it does to your vitality, with a simple list of what is pranic, neutral and negative-pranic.
 order: 1
 photo: pranic-food.avif
+tags: pranic-food, nutrition
 ---
 
 Most of us were taught to look at food as calories, proteins and vitamins. The yogic tradition, as Sadhguru presents it, asks a different question: does this food add to your life energy, or take away from it? That energy is called _prana_, and food is sorted by its effect on it.

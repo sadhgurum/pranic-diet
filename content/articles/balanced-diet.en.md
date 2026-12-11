@@ -3,6 +3,7 @@ title: A balanced diet: proteins, fats, carbohydrates, vitamins and minerals
 summary: Common worries about protein, vitamins and minerals on a vegetarian or vegan diet, and what is worth paying attention to.
 order: 6
 photo: balanced-diet.avif
+tags: nutrition
 ---
 
 When people move to a vegetarian or vegan diet, the same worries come up. Will I get enough protein? Will I lose muscle? Will I get enough vitamins? What about B12? This Article looks at each in turn.

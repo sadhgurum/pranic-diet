@@ -349,7 +349,7 @@ h3 {
   gap: 0.25rem 0.75rem;
 }
 
-:is(.region-picker, .language-picker) > summary {
+:is(.region-picker, .language-picker, .article-sort) > summary {
   display: flex;
   align-items: center;
   gap: 0.375rem;
@@ -365,15 +365,17 @@ h3 {
 }
 
 .region-picker,
-.language-picker {
+.language-picker,
+.article-sort {
   position: relative;
 }
 
-:is(.region-picker, .language-picker) > summary:hover {
+:is(.region-picker, .language-picker, .article-sort) > summary:hover {
   border-color: var(--forest);
 }
 
-:is(.region-picker, .language-picker) > summary::-webkit-details-marker {
+:is(.region-picker, .language-picker, .article-sort)
+  > summary::-webkit-details-marker {
   display: none;
 }
 
@@ -593,27 +595,33 @@ h3 {
   font-variant-numeric: tabular-nums;
 }
 
-.placeholder-breakfast {
+.placeholder-breakfast,
+.topic-count-nutrition {
   --category-fill: #f3e4c7;
 }
 .placeholder-main,
-.placeholder-side {
+.placeholder-side,
+.topic-count-ingredients {
   --category-fill: #eee4d3;
 }
-.placeholder-soup {
+.placeholder-soup,
+.topic-count-cooking {
   --category-fill: #f4dec2;
 }
-.placeholder-salad {
+.placeholder-salad,
+.topic-count-pranic-food {
   --category-fill: #dde6cd;
 }
 .placeholder-sauce,
-.placeholder-dessert {
+.placeholder-dessert,
+.topic-count-digestion {
   --category-fill: #efdfd8;
 }
 .placeholder-snack {
   --category-fill: #eee6c7;
 }
-.placeholder-drink {
+.placeholder-drink,
+.topic-count-hydration {
   --category-fill: #dae7df;
 }
 
@@ -958,6 +966,68 @@ h3 {
 .article-list p {
   margin: 0;
   color: var(--muted);
+}
+
+.dated-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.article-preview {
+  flex: 1;
+  min-width: 0;
+}
+
+.article-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  margin-block: 0.45rem;
+}
+
+.article-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.article-topic {
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--pill);
+  color: var(--forest-deep);
+  background: var(--sage);
+  font: 400 0.75rem / 1.35 var(--font-sans);
+}
+
+.article-filter {
+  margin-block: 0.25rem 1rem;
+}
+
+.article-filter[hidden] {
+  display: none;
+}
+
+.content-date {
+  color: var(--muted);
+  font: 400 0.75rem / 1.25 var(--font-sans);
+  white-space: nowrap;
+}
+
+.article-index-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 1rem;
+}
+
+.article-sort {
+  margin-inline-start: auto;
+  font-size: 0.9375rem;
 }
 
 .prose {

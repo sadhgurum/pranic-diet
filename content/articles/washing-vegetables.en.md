@@ -3,6 +3,7 @@ title: How to wash vegetables
 summary: A simple traditional way to clean vegetables with turmeric, salt or neem instead of rinsing them under the tap.
 order: 9
 photo: washing-vegetables.avif
+tags: cooking
 ---
 
 Rinsing vegetables under chlorinated tap water is not the best way to clean them. Soaking them is better.

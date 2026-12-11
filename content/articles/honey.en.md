@@ -3,6 +3,7 @@ title: Honey: how to take it
 summary: How honey acts on the body in Sadhguru's words, how to take it, and the few things to avoid.
 order: 8
 photo: honey.avif
+tags: ingredients, pranic-food
 ---
 
 Honey is one of the [pranic foods](../pranic-food/). How you take it matters:

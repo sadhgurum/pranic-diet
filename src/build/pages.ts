@@ -1,11 +1,16 @@
 import { SITE_NAME, STRINGS } from "../domain/strings.ts";
 import type { Category, Language } from "../domain/types.ts";
-import { AUTHORED_TAGS, CATEGORIES, DERIVED_TAGS } from "../domain/types.ts";
+import {
+  ARTICLE_TAGS,
+  AUTHORED_TAGS,
+  CATEGORIES,
+  DERIVED_TAGS,
+} from "../domain/types.ts";
 import { inCategory, recipeGrid } from "./cards.ts";
 import type { SafeHtml } from "./html.ts";
 import { html, raw } from "./html.ts";
 import type { PageContent, PageContext } from "./layout.ts";
-import { pageUrl, siteUrl } from "./layout.ts";
+import { addedDate, choicePicker, pageUrl, siteUrl } from "./layout.ts";
 import type { RecipeEntry, Site } from "./model.ts";
 import { findArticle } from "./model.ts";
 import type { ArticleFile } from "./load.ts";
@@ -33,15 +38,36 @@ const categoryTiles = (context: PageContext): SafeHtml => {
   )}</ul>`;
 };
 
+const articleSource = (article: ArticleFile): string =>
+  `articles/${article.slug}.${article.language}.md`;
+
+const articleTopics = (
+  context: PageContext,
+  article: ArticleFile,
+  linked: boolean,
+): SafeHtml => {
+  const { site, language } = context;
+  const labels = STRINGS[language].articleTags;
+  return html`<span class="article-topics">${article.tags.map((tag) =>
+    linked
+      ? html`<a class="article-topic" href="${pageUrl(site, language, `articles/?tag=${tag}`)}">${labels[tag]}</a>`
+      : html`<span class="article-topic">${labels[tag]}</span>`,
+  )}</span>`;
+};
+
 const articleList = (
   context: PageContext,
   articles: readonly ArticleFile[],
 ): SafeHtml =>
   html`<ul class="article-list">${articles.map(
     (article) =>
-      html`<li><a href="${pageUrl(context.site, context.language, `articles/${article.slug}/`)}">
+      html`<li data-article-topics="${article.tags.join(" ")}"><a href="${pageUrl(context.site, context.language, `articles/${article.slug}/`)}">
         ${article.photo === undefined ? "" : html`<img class="article-thumbnail" src="${siteUrl(context.site, `photos/${article.photo}`)}" alt="" loading="lazy" decoding="async">`}
-        <div><h3>${article.title}</h3>${article.summary === "" ? "" : html`<p>${article.summary}</p>`}</div>
+        <div class="article-preview">
+          <h3>${article.title}</h3>
+          ${article.summary === "" ? "" : html`<p>${article.summary}</p>`}
+          <div class="article-metadata">${articleTopics(context, article, false)}${addedDate(context, articleSource(article))}</div>
+        </div>
       </a></li>`,
   )}</ul>`;
 
@@ -162,13 +188,42 @@ export const categoryPage = (
 
 /** The list of Articles. */
 export const articlesPage = (context: PageContext): PageContent => {
-  const strings = STRINGS[context.language];
+  const { site, language } = context;
+  const strings = STRINGS[language];
+  const addedAt = (article: ArticleFile): number =>
+    Date.parse(site.addedDates.get(articleSource(article)) ?? "") || 0;
+  const articles = articlesIn(site, language).toSorted(
+    (a, b) => addedAt(b) - addedAt(a),
+  );
+  const topics = ARTICLE_TAGS.map((tag) => ({
+    tag,
+    count: articles.filter((article) => article.tags.includes(tag)).length,
+  })).filter(({ count }) => count > 0);
   return {
     title: strings.nav.articles,
     description: strings.tagline,
-    body: html`<div class="container section narrow">
-      <h1>${strings.nav.articles}</h1>
-      ${articleList(context, articlesIn(context.site, context.language))}
+    body: html`<div class="container section narrow" data-article-index>
+      <div class="article-index-heading">
+        <h1>${strings.nav.articles}</h1>
+        ${choicePicker({
+          className: "article-sort",
+          label: strings.articleSort,
+          choices: [
+            { value: "newest", label: strings.newestFirst },
+            { value: "oldest", label: strings.oldestFirst },
+          ],
+          hidden: true,
+        })}
+      </div>
+      ${
+        topics.length === 0
+          ? ""
+          : html`<div class="chips article-filter" role="group" aria-label="${strings.articleTopics}" data-article-filter hidden>
+        <button class="chip" type="button" data-article-tag="" aria-pressed="true">${strings.allCategories} <span class="count">${articles.length}</span></button>
+        ${topics.map(({ tag, count }) => html`<button class="chip chip-tag" type="button" data-article-tag="${tag}" aria-pressed="false">${strings.articleTags[tag]} <span class="count topic-count-${tag}">${count}</span></button>`)}
+      </div>`
+      }
+      ${articleList(context, articles)}
     </div>`,
   };
 };
@@ -181,6 +236,7 @@ export const articlePage = (
   title: article.title,
   description: article.summary,
   body: html`<article class="container section narrow">
+    ${context.path.startsWith("articles/") ? html`<div class="article-metadata">${articleTopics(context, article, true)}${addedDate(context, articleSource(article))}</div>` : ""}
     <h1>${article.title}</h1>
     ${article.photo === undefined ? "" : html`<img class="article-photo" src="${siteUrl(context.site, `photos/${article.photo}`)}" alt="" decoding="async">`}
     <div class="prose">${raw(article.html)}</div>

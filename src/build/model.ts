@@ -31,6 +31,7 @@ export interface Site {
   readonly recipes: readonly RecipeEntry[];
   readonly articles: readonly ArticleFile[];
   readonly pages: readonly ArticleFile[];
+  readonly addedDates: Content["addedDates"];
 }
 
 const toEntry = (
@@ -59,6 +60,7 @@ export const buildModel = (content: Content, base: string): Site => ({
     ),
   articles: content.articles,
   pages: content.pages,
+  addedDates: content.addedDates,
 });
 
 /** Words a Recipe can be found by in a Language. */

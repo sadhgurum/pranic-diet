@@ -7,7 +7,7 @@ import { recipePhoto } from "./cards.ts";
 import type { SafeHtml } from "./html.ts";
 import { html, inlineJson } from "./html.ts";
 import type { PageContent, PageContext } from "./layout.ts";
-import { pageUrl } from "./layout.ts";
+import { addedDate, pageUrl } from "./layout.ts";
 import type { RecipeEntry } from "./model.ts";
 import { findArticle } from "./model.ts";
 
@@ -85,7 +85,10 @@ const body = (context: PageContext, entry: RecipeEntry): SafeHtml => {
   return html`<article class="recipe" data-recipe>
     <div class="container recipe-head">
       <div class="recipe-intro">
-        <p class="eyebrow"><a href="${pageUrl(site, language, `categories/${entry.recipe.category}/`)}">${strings.categories[entry.recipe.category]}</a></p>
+        <div class="dated-heading">
+          <p class="eyebrow"><a href="${pageUrl(site, language, `categories/${entry.recipe.category}/`)}">${strings.categories[entry.recipe.category]}</a></p>
+          ${addedDate(context, `recipes/${entry.slug}.ts`)}
+        </div>
         <h1>${text.title}</h1>
         <p class="lede">${text.summary}</p>
         ${tagList(context, entry)}

@@ -1,4 +1,4 @@
-import type { Category, Language, Region, Tag } from "./types.ts";
+import type { ArticleTag, Category, Language, Region, Tag } from "./types.ts";
 
 export const SITE_NAME = "Pranic Diet";
 
@@ -38,6 +38,11 @@ export interface Strings {
   readonly browseByCategory: string;
   readonly allRecipes: string;
   readonly allArticles: string;
+  readonly articleSort: string;
+  readonly articleTags: Readonly<Record<ArticleTag, string>>;
+  readonly articleTopics: string;
+  readonly newestFirst: string;
+  readonly oldestFirst: string;
   readonly readMore: string;
   readonly footerMadeBy: string;
   readonly footerLicence: string;
@@ -105,6 +110,18 @@ const EN: Strings = {
   browseByCategory: "Browse by Category",
   allRecipes: "All recipes",
   allArticles: "All articles",
+  articleSort: "Sort Articles by Date",
+  articleTags: {
+    "pranic-food": "Pranic Food",
+    nutrition: "Nutrition",
+    digestion: "Digestion",
+    cooking: "Cooking",
+    ingredients: "Ingredients",
+    hydration: "Hydration",
+  },
+  articleTopics: "Article Topics",
+  newestFirst: "Newest First",
+  oldestFirst: "Oldest First",
   readMore: "Read",
   footerMadeBy:
     "Made by Isha volunteers. Not an official Isha Foundation site.",
@@ -169,6 +186,18 @@ const RU: Strings = {
   browseByCategory: "Категории рецептов",
   allRecipes: "Все рецепты",
   allArticles: "Все статьи",
+  articleSort: "Сортировать статьи по дате",
+  articleTags: {
+    "pranic-food": "Праническая пища",
+    nutrition: "Питание",
+    digestion: "Пищеварение",
+    cooking: "Приготовление",
+    ingredients: "Ингредиенты",
+    hydration: "Вода",
+  },
+  articleTopics: "Темы статей",
+  newestFirst: "Сначала новые",
+  oldestFirst: "Сначала старые",
   readMore: "Читать",
   footerMadeBy: "Сделано волонтерами Иши. Это не официальный сайт Фонда Иша.",
   footerLicence: "Код и тексты под лицензией MIT.",

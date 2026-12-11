@@ -2,8 +2,14 @@ import { glob, readFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { marked } from "marked";
-import type { IngredientList, Language, Recipe } from "../domain/types.ts";
-import { LANGUAGES } from "../domain/types.ts";
+import type {
+  ArticleTag,
+  IngredientList,
+  Language,
+  Recipe,
+} from "../domain/types.ts";
+import { ARTICLE_TAGS, LANGUAGES } from "../domain/types.ts";
+import { contentAddedDates } from "./history.ts";
 
 /** A Recipe content file, loaded. */
 export interface RecipeFile {
@@ -19,6 +25,7 @@ export interface ArticleFile {
   readonly summary: string;
   readonly photo: string | undefined;
   readonly order: number;
+  readonly tags: readonly ArticleTag[];
   readonly html: string;
 }
 
@@ -27,6 +34,7 @@ export interface Content {
   readonly recipes: readonly RecipeFile[];
   readonly articles: readonly ArticleFile[];
   readonly pages: readonly ArticleFile[];
+  readonly addedDates: ReadonlyMap<string, string>;
   /** File names in content/photos. */
   readonly photos: readonly string[];
 }
@@ -115,6 +123,9 @@ export const parseFrontMatter = (
 const isLanguage = (value: string): value is Language =>
   LANGUAGES.some((language) => language === value);
 
+const isArticleTag = (value: string): value is ArticleTag =>
+  ARTICLE_TAGS.some((tag) => tag === value);
+
 const loadMarkdown = async (
   dir: string,
   relative: string,
@@ -127,6 +138,16 @@ const loadMarkdown = async (
   const { fields, body } = parseFrontMatter(await readFile(file, "utf8"));
   const title = fields["title"] ?? "";
   if (title === "") throw new ContentError(`${file} has no title.`);
+  const tags = [
+    ...new Set(
+      (fields["tags"] ?? "")
+        .split(",")
+        .map((tag) => tag.trim())
+        .filter(Boolean),
+    ),
+  ];
+  if (!tags.every((tag) => isArticleTag(tag)))
+    throw new ContentError(`${file} has an unknown article tag.`);
   return {
     slug,
     language,
@@ -134,6 +155,7 @@ const loadMarkdown = async (
     summary: fields["summary"] ?? "",
     photo: fields["photo"],
     order: Number(fields["order"] ?? "0"),
+    tags,
     html: await marked.parse(body),
   };
 };
@@ -150,15 +172,15 @@ const loadMarkdownDir = async (
 
 /** Reads every content file under `dir`. */
 export const loadContent = async (dir: string): Promise<Content> => {
-  const [ingredients, recipes, articles, pages, photoPaths] = await Promise.all(
-    [
+  const [ingredients, recipes, articles, pages, photoPaths, addedDates] =
+    await Promise.all([
       loadIngredients(dir),
       loadRecipes(dir),
       loadMarkdownDir(dir, "articles"),
       loadMarkdownDir(dir, "pages"),
       sorted("photos/*", dir),
-    ],
-  );
+      contentAddedDates(dir),
+    ]);
   const photos = photoPaths.map((path) => path.slice("photos/".length));
-  return { ingredients, recipes, articles, pages, photos };
+  return { ingredients, recipes, articles, pages, photos, addedDates };
 };

@@ -23,34 +23,42 @@ const setUpPickerDismissal = (
   });
 };
 
-const setUpRegionPicker = (
-  initialRegion: RegionChoice,
-  onChange: (region: RegionChoice) => void,
+const setUpChoicePicker = (
+  picker: HTMLDetailsElement,
+  initialValue: string,
+  onChange: (value: string) => void,
 ): void => {
-  const picker = document.querySelector<HTMLDetailsElement>(".region-picker");
-  if (picker === null) return;
   const summary = picker.querySelector("summary");
-  const label = picker.querySelector("[data-region-label]");
+  const label = picker.querySelector("[data-choice-label]");
   if (summary === null || label === null) return;
 
   const options = picker.querySelectorAll("button");
   for (const option of options) {
-    const selected = option.value === initialRegion;
+    const selected = option.value === initialValue;
     option.setAttribute("aria-pressed", String(selected));
     if (selected) label.textContent = option.textContent;
     option.addEventListener("click", () => {
-      const region = option.value;
-      if (!isRegionChoice(region)) return;
       for (const button of options) {
         button.setAttribute("aria-pressed", String(button === option));
       }
       label.textContent = option.textContent;
       picker.open = false;
       summary.focus();
-      onChange(region);
+      onChange(option.value);
     });
   }
   setUpPickerDismissal(picker, summary);
+};
+
+const setUpRegionPicker = (
+  initialRegion: RegionChoice,
+  onChange: (region: RegionChoice) => void,
+): void => {
+  const picker = document.querySelector<HTMLDetailsElement>(".region-picker");
+  if (picker === null) return;
+  setUpChoicePicker(picker, initialRegion, (value) => {
+    if (isRegionChoice(value)) onChange(value);
+  });
 };
 
 const setUpLanguagePicker = (): void => {
@@ -93,6 +101,60 @@ const showDailyHomeFeature = (): void => {
   }
 };
 
+const setUpArticleSort = (): void => {
+  const picker = document.querySelector<HTMLDetailsElement>(".article-sort");
+  const list = document.querySelector(".article-list");
+  if (picker === null || list === null) return;
+  const newest = [...list.children];
+  const dated = newest.filter((item) => item.querySelector("time") !== null);
+  if (dated.length < 2) return;
+  const undated = newest.filter((item) => item.querySelector("time") === null);
+  const oldest = [...dated.toReversed(), ...undated];
+  setUpChoicePicker(picker, "newest", (value) => {
+    list.append(...(value === "oldest" ? oldest : newest));
+  });
+  picker.hidden = false;
+};
+
+const setUpArticleTopics = (): void => {
+  const index = document.querySelector("[data-article-index]");
+  const filter = index?.querySelector<HTMLElement>("[data-article-filter]");
+  if (filter === null || filter === undefined) return;
+  const buttons = [
+    ...filter.querySelectorAll<HTMLButtonElement>("[data-article-tag]"),
+  ];
+  const entries = index?.querySelectorAll<HTMLElement>("[data-article-topics]");
+  const url = new URL(location.href);
+  const apply = (topic: string): void => {
+    for (const button of buttons)
+      button.setAttribute(
+        "aria-pressed",
+        String(button.dataset["articleTag"] === topic),
+      );
+    for (const entry of entries ?? []) {
+      entry.hidden =
+        topic !== "" &&
+        !(entry.dataset["articleTopics"] ?? "").split(" ").includes(topic);
+    }
+  };
+  const initial = url.searchParams.get("tag") ?? "";
+  apply(
+    buttons.some((button) => button.dataset["articleTag"] === initial)
+      ? initial
+      : "",
+  );
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      const topic = button.dataset["articleTag"] ?? "";
+      apply(topic);
+      if (topic === "") url.searchParams.delete("tag");
+      else url.searchParams.set("tag", topic);
+      history.replaceState(null, "", url);
+    });
+  }
+  filter.hidden = false;
+};
+
 const start = (): void => {
   const root = document.documentElement;
   const { language } = root.dataset;
@@ -100,6 +162,8 @@ const start = (): void => {
   if (!isLanguage(language)) return;
   saveLanguage(language);
   showDailyHomeFeature();
+  setUpArticleSort();
+  setUpArticleTopics();
 
   const state = { region: loadRegion() };
   const refilter = setUpFilters(base, language, state.region);

@@ -27,26 +27,68 @@ export const siteUrl = (site: Site, path: string): string =>
 export const pageUrl = (site: Site, language: Language, path: string): string =>
   siteUrl(site, `${language}/${path}`);
 
+export const addedDate = (context: PageContext, file: string): SafeHtml => {
+  const { site, language } = context;
+  const timestamp = site.addedDates.get(file);
+  if (timestamp === undefined) return html``;
+  const date = new Date(timestamp);
+  const visible = new Intl.DateTimeFormat(
+    language === "ru" ? "ru-RU" : "en-GB",
+    {
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+      timeZone: "UTC",
+    },
+  ).format(date);
+  return html`<time class="content-date" datetime="${date.toISOString().slice(0, 10)}">${visible}</time>`;
+};
+
 const chevronDown = html`<svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
   <path d="m2.5 4.5 3.5 3.5 3.5-3.5"/>
 </svg>`;
 
-const regionPicker = (language: Language): SafeHtml => {
-  const strings = STRINGS[language];
-  const choices = ["all", ...REGIONS] as const;
-  return html`<details class="region-picker">
+export const choicePicker = ({
+  className,
+  label,
+  choices,
+  hidden = false,
+}: {
+  readonly className: string;
+  readonly label: string;
+  readonly choices: readonly {
+    readonly value: string;
+    readonly label: string;
+  }[];
+  readonly hidden?: boolean;
+}): SafeHtml =>
+  html`<details class="${className}"${hidden ? html` hidden` : ""}>
     <summary>
-      <span class="visually-hidden">${strings.region}</span>
-      <span data-region-label>${strings.allRegions}</span>
+      <span class="visually-hidden">${label}</span>
+      <span data-choice-label>${choices[0]?.label ?? ""}</span>
       ${chevronDown}
     </summary>
     <ul class="picker-options" role="list">
       ${choices.map(
-        (region) =>
-          html`<li><button class="picker-option" type="button" value="${region}" aria-pressed="${String(region === "all")}">${region === "all" ? strings.allRegions : strings.regions[region]}</button></li>`,
+        (choice, index) =>
+          html`<li><button class="picker-option" type="button" value="${choice.value}" aria-pressed="${String(index === 0)}">${choice.label}</button></li>`,
       )}
     </ul>
   </details>`;
+
+const regionPicker = (language: Language): SafeHtml => {
+  const strings = STRINGS[language];
+  return choicePicker({
+    className: "region-picker",
+    label: strings.region,
+    choices: [
+      { value: "all", label: strings.allRegions },
+      ...REGIONS.map((region) => ({
+        value: region,
+        label: strings.regions[region],
+      })),
+    ],
+  });
 };
 
 const languagePicker = (context: PageContext): SafeHtml => {
