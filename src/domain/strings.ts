@@ -19,6 +19,8 @@ export interface Strings {
   readonly tags: Readonly<Record<Tag, string>>;
   readonly searchPlaceholder: string;
   readonly searchLabel: string;
+  readonly articleSearchLabel: string;
+  readonly articleNoResults: string;
   readonly allCategories: string;
   readonly filterTags: string;
   readonly noResults: string;
@@ -27,6 +29,12 @@ export interface Strings {
   readonly fewerServings: string;
   readonly moreServings: string;
   readonly ingredients: string;
+  readonly nutrition: string;
+  readonly nutritionEstimate: string;
+  readonly calories: string;
+  readonly protein: string;
+  readonly fat: string;
+  readonly carbs: string;
   readonly method: string;
   readonly tips: string;
   readonly variations: string;
@@ -89,6 +97,8 @@ const EN: Strings = {
   },
   searchPlaceholder: "Search recipes or ingredients",
   searchLabel: "Search",
+  articleSearchLabel: "Search articles",
+  articleNoResults: "No articles match. Try fewer words or another topic.",
   allCategories: "All",
   filterTags: "Recipe tags",
   noResults: "No recipes match. Try fewer words or another Region.",
@@ -97,6 +107,12 @@ const EN: Strings = {
   fewerServings: "Fewer servings",
   moreServings: "More servings",
   ingredients: "Ingredients",
+  nutrition: "Nutrition per Serving",
+  nutritionEstimate: "Estimated",
+  calories: "Calories",
+  protein: "Protein",
+  fat: "Fat",
+  carbs: "Carbohydrates",
   method: "Method",
   tips: "Tips",
   variations: "Variations",
@@ -166,6 +182,9 @@ const RU: Strings = {
   },
   searchPlaceholder: "Найти рецепт или продукт",
   searchLabel: "Поиск",
+  articleSearchLabel: "Поиск статей",
+  articleNoResults:
+    "Ничего не нашлось. Попробуйте меньше слов или другую тему.",
   allCategories: "Все",
   filterTags: "Теги рецептов",
   noResults: "Ничего не нашлось. Попробуйте меньше слов или другой регион.",
@@ -174,6 +193,12 @@ const RU: Strings = {
   fewerServings: "Меньше порций",
   moreServings: "Больше порций",
   ingredients: "Ингредиенты",
+  nutrition: "Пищевая ценность на порцию",
+  nutritionEstimate: "примерно",
+  calories: "Калории",
+  protein: "Белки",
+  fat: "Жиры",
+  carbs: "Углеводы",
   method: "Приготовление",
   tips: "Советы",
   variations: "Варианты приготовления",

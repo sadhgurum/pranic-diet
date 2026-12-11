@@ -19,6 +19,7 @@ export default {
     },
     {
       ingredient: "dill",
+      suggestedAmount: 3,
       note: { en: "finely chopped", ru: "мелко нарезанный" },
       substitutes: { india: "coriander" },
     },

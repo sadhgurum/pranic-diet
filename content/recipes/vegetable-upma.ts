@@ -37,6 +37,7 @@ export default {
     },
     {
       ingredient: "salt",
+      suggestedAmount: 2,
     },
     {
       ingredient: "curry-leaves",

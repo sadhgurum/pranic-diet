@@ -21,6 +21,7 @@ export default {
     },
     {
       ingredient: "sugar",
+      suggestedAmount: 15,
       optional: true,
     },
   ],

@@ -29,6 +29,7 @@ export default {
     },
     {
       ingredient: "honey",
+      suggestedAmount: 15,
     },
   ],
   en: {

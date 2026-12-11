@@ -18,7 +18,7 @@ export default {
       amount: 38,
       substitutes: { india: "cashews" },
     },
-    { ingredient: "salt" },
+    { ingredient: "salt", suggestedAmount: 2 },
   ],
   en: {
     title: "Green beans with pine nuts",

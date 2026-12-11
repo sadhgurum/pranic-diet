@@ -9,7 +9,7 @@ export default {
   ingredients: [
     { ingredient: "boiling-water", amount: 500 },
     { ingredient: "fenugreek", amount: 11 },
-    { ingredient: "honey" },
+    { ingredient: "honey", suggestedAmount: 10 },
   ],
   en: {
     title: "Fenugreek drink",

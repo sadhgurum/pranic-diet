@@ -10,7 +10,7 @@ export default {
     { ingredient: "basil", amount: 10 },
     { ingredient: "boiling-water", amount: 500 },
     { ingredient: "lemon", amount: 15, note: { en: "sliced", ru: "дольками" } },
-    { ingredient: "honey" },
+    { ingredient: "honey", suggestedAmount: 15 },
   ],
   en: {
     title: "Basil and lemon drink",

@@ -75,12 +75,22 @@ const checkText = (
   return problems;
 };
 
+const invalidSuggestion = (line: RecipeIngredient): boolean =>
+  line.suggestedAmount !== undefined &&
+  (!(line.suggestedAmount > 0) ||
+    !Number.isFinite(line.suggestedAmount) ||
+    line.amount !== undefined);
+
 const checkLine = (
   slug: string,
   list: IngredientList,
   line: RecipeIngredient,
 ): string[] => {
   const problems: string[] = [];
+  if (invalidSuggestion(line))
+    problems.push(
+      `Recipe "${slug}" has an invalid suggested quantity of "${line.ingredient}".`,
+    );
   const ids = [line.ingredient, ...Object.values(line.substitutes ?? {})];
   for (const id of ids) {
     if (list[id] === undefined)

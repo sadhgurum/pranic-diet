@@ -15,7 +15,7 @@ export default {
     { ingredient: "banana", amount: 240 },
     { ingredient: "water", amount: 150 },
     { ingredient: "ground-cardamom", amount: 0.5 },
-    { ingredient: "honey" },
+    { ingredient: "honey", suggestedAmount: 10 },
   ],
   en: {
     title: "Banana and peanut porridge",

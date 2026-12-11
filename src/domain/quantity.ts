@@ -131,10 +131,26 @@ export const viewQuantity = (
   {
     servings,
     language,
-  }: { readonly servings: number; readonly language: Language },
+    suggestedAmount,
+  }: {
+    readonly servings: number;
+    readonly language: Language;
+    readonly suggestedAmount?: number;
+  },
 ): QuantityView => {
   const units = UNITS[language];
-  if (amount === undefined) return { main: units.toTaste };
+  if (amount === undefined) {
+    if (suggestedAmount === undefined) return { main: units.toTaste };
+    const suggested = viewQuantity(ingredient, suggestedAmount, {
+      servings,
+      language,
+    });
+    const about = language === "en" ? "about" : "примерно";
+    return {
+      main: units.toTaste,
+      hint: `${about} ${suggested.main}${suggested.hint === undefined ? "" : `, ${suggested.hint}`}`,
+    };
+  }
   const scaled = roundCanonical(scaleAmount(amount, servings));
   const unit = ingredient.measure === "liquid" ? units.ml : units.g;
   const main = `${formatNumber(scaled, language)} ${unit}`;

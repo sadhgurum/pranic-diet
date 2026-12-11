@@ -1,3 +1,4 @@
+import { matchesQuery, searchWords } from "../domain/search.ts";
 import type { RegionChoice } from "../domain/regions.ts";
 import { REGIONS } from "../domain/types.ts";
 import { setUpCalculator } from "./calculator.ts";
@@ -116,43 +117,78 @@ const setUpArticleSort = (): void => {
   picker.hidden = false;
 };
 
-const setUpArticleTopics = (): void => {
-  const index = document.querySelector("[data-article-index]");
-  const filter = index?.querySelector<HTMLElement>("[data-article-filter]");
-  if (filter === null || filter === undefined) return;
-  const buttons = [
-    ...filter.querySelectorAll<HTMLButtonElement>("[data-article-tag]"),
-  ];
-  const entries = index?.querySelectorAll<HTMLElement>("[data-article-topics]");
+const syncArticleUrl = (topic: string, query: string): void => {
   const url = new URL(location.href);
-  const apply = (topic: string): void => {
+  for (const [key, value] of [
+    ["tag", topic],
+    ["q", query],
+  ] as const) {
+    if (value === "") url.searchParams.delete(key);
+    else url.searchParams.set(key, value);
+  }
+  history.replaceState(null, "", url);
+};
+
+const bindArticleTopics = (
+  buttons: readonly HTMLButtonElement[],
+  select: (topic: string) => void,
+): void => {
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      select(button.dataset["articleTag"] ?? "");
+    });
+  }
+};
+
+const setUpArticleTopics = (): void => {
+  const index = document.querySelector<HTMLElement>("[data-article-index]");
+  if (index === null) return;
+  const filter = index.querySelector<HTMLElement>("[data-article-filter]");
+  const search = index.querySelector<HTMLElement>("[data-article-search]");
+  const input = search?.querySelector<HTMLInputElement>("input");
+  const message = index.querySelector<HTMLElement>("[data-article-no-results]");
+  const buttons = [
+    ...index.querySelectorAll<HTMLButtonElement>("[data-article-tag]"),
+  ];
+  const entries = [
+    ...index.querySelectorAll<HTMLElement>("[data-article-topics]"),
+  ];
+  const words = new Map(
+    entries.map((entry) => [entry, searchWords(entry.textContent)]),
+  );
+  const params = new URL(location.href).searchParams;
+  const initial = params.get("tag") ?? "";
+  let topic = buttons.some((button) => button.dataset["articleTag"] === initial)
+    ? initial
+    : "";
+  if (input !== null && input !== undefined)
+    input.value = params.get("q") ?? "";
+  const apply = (): void => {
+    const query = input?.value ?? "";
     for (const button of buttons)
       button.setAttribute(
         "aria-pressed",
         String(button.dataset["articleTag"] === topic),
       );
-    for (const entry of entries ?? []) {
+    let visible = 0;
+    for (const entry of entries) {
       entry.hidden =
-        topic !== "" &&
-        !(entry.dataset["articleTopics"] ?? "").split(" ").includes(topic);
+        (topic !== "" &&
+          !(entry.dataset["articleTopics"] ?? "").split(" ").includes(topic)) ||
+        !matchesQuery(query, words.get(entry) ?? []);
+      if (!entry.hidden) visible += 1;
     }
+    if (message !== null) message.hidden = visible > 0;
+    syncArticleUrl(topic, query);
   };
-  const initial = url.searchParams.get("tag") ?? "";
-  apply(
-    buttons.some((button) => button.dataset["articleTag"] === initial)
-      ? initial
-      : "",
-  );
-  for (const button of buttons) {
-    button.addEventListener("click", () => {
-      const topic = button.dataset["articleTag"] ?? "";
-      apply(topic);
-      if (topic === "") url.searchParams.delete("tag");
-      else url.searchParams.set("tag", topic);
-      history.replaceState(null, "", url);
-    });
-  }
-  filter.hidden = false;
+  bindArticleTopics(buttons, (selected) => {
+    topic = selected;
+    apply();
+  });
+  input?.addEventListener("input", apply);
+  apply();
+  if (filter !== null) filter.hidden = false;
+  if (search !== null && search !== undefined) search.hidden = false;
 };
 
 const start = (): void => {

@@ -50,9 +50,11 @@ export default {
     },
     {
       ingredient: "salt",
+      suggestedAmount: 2,
     },
     {
       ingredient: "black-pepper",
+      suggestedAmount: 0.3,
     },
   ],
   en: {

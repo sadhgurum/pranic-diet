@@ -94,6 +94,8 @@ export interface RecipeIngredient<Id extends string = string> {
   readonly ingredient: Id;
   /** Canonical quantity for 2 Servings, in grams or millilitres. Omitted means "to taste". */
   readonly amount?: number;
+  /** Suggested quantity for an Ingredient used to taste, for 2 Servings. */
+  readonly suggestedAmount?: number;
   /** Ingredient to use instead in a Region where this one is hard to get. */
   readonly substitutes?: Readonly<Partial<Record<Region, Id>>>;
   readonly optional?: boolean;

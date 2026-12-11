@@ -47,6 +47,7 @@ export default {
     },
     {
       ingredient: "salt",
+      suggestedAmount: 0.5,
     },
   ],
   en: {

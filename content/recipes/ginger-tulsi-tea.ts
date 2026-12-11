@@ -14,6 +14,7 @@ export default {
     { ingredient: "lime-juice", amount: 5 },
     {
       ingredient: "jaggery",
+      suggestedAmount: 10,
       optional: true,
       substitutes: { europe: "cane-sugar", russia: "cane-sugar" },
     },

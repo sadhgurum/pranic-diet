@@ -18,12 +18,12 @@ import type { ArticleFile } from "./load.ts";
 const QUICK_ON_HOME = 6;
 const DEFAULT_HOME_FEATURE = "namaste-buckwheat";
 
-const searchForm = (context: PageContext): SafeHtml => {
+const searchForm = (context: PageContext, live = false): SafeHtml => {
   const strings = STRINGS[context.language];
   return html`<form class="search" role="search" action="${pageUrl(context.site, context.language, "recipes/")}" method="get">
     <label class="visually-hidden" for="search-input">${strings.searchLabel}</label>
     <input id="search-input" type="search" name="q" placeholder="${strings.searchPlaceholder}" autocomplete="off" data-search-input>
-    <button type="submit" class="button">${strings.searchLabel}</button>
+    ${live ? "" : html`<button type="submit" class="button">${strings.searchLabel}</button>`}
   </form>`;
 };
 
@@ -144,7 +144,7 @@ const filterChips = (context: PageContext): SafeHtml => {
     count: inCategory(context.site, category).length,
   })).filter(({ count }) => count > 0);
   return html`<div class="filters" data-filters>
-    ${searchForm(context)}
+    ${searchForm(context, true)}
     <div class="chips" role="group" aria-label="${strings.browseByCategory}">
       <button type="button" class="chip" data-category-filter="" aria-pressed="true">${strings.allCategories} <span class="count">${recipes.length}</span></button>
       ${categories.map(({ category, count }) => html`<button type="button" class="chip" data-category-filter="${category}" aria-pressed="false">${strings.categories[category]} <span class="count placeholder-${category}">${count}</span></button>`)}
@@ -215,6 +215,11 @@ export const articlesPage = (context: PageContext): PageContent => {
           hidden: true,
         })}
       </div>
+      <div class="filters article-controls">
+      <div class="search article-search" role="search" data-article-search hidden>
+        <label class="visually-hidden" for="article-search">${strings.articleSearchLabel}</label>
+        <input id="article-search" type="search" placeholder="${strings.articleSearchLabel}" autocomplete="off">
+      </div>
       ${
         topics.length === 0
           ? ""
@@ -223,7 +228,9 @@ export const articlesPage = (context: PageContext): PageContent => {
         ${topics.map(({ tag, count }) => html`<button class="chip chip-tag" type="button" data-article-tag="${tag}" aria-pressed="false">${strings.articleTags[tag]} <span class="count topic-count-${tag}">${count}</span></button>`)}
       </div>`
       }
+      </div>
       ${articleList(context, articles)}
+      <p class="no-results" data-article-no-results hidden>${strings.articleNoResults}</p>
     </div>`,
   };
 };

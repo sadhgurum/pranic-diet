@@ -29,6 +29,7 @@ export default {
     },
     {
       ingredient: "cane-sugar",
+      suggestedAmount: 10,
       optional: true,
       substitutes: {
         india: "jaggery",
@@ -36,6 +37,7 @@ export default {
     },
     {
       ingredient: "lemon-juice",
+      suggestedAmount: 10,
       optional: true,
     },
   ],

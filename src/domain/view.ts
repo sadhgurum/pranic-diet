@@ -85,6 +85,9 @@ export const lineViews = (
           : viewQuantity(ingredient, resolved.line.amount, {
               servings,
               language,
+              ...(resolved.line.suggestedAmount === undefined
+                ? {}
+                : { suggestedAmount: resolved.line.suggestedAmount }),
             });
       const detail = detailOf(list, resolved, language);
       return detail === undefined

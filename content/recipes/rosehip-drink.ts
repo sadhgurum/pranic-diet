@@ -9,7 +9,7 @@ export default {
   ingredients: [
     { ingredient: "dried-rosehips", amount: 50 },
     { ingredient: "water", amount: 500 },
-    { ingredient: "honey", optional: true },
+    { ingredient: "honey", suggestedAmount: 15, optional: true },
   ],
   en: {
     title: "Rosehip drink",

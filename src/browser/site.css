@@ -731,8 +731,16 @@ h3 {
 }
 
 .filters .search {
-  margin: 0;
-  margin-block-end: 0.25rem;
+  width: 100%;
+  margin: 0 auto 0.25rem;
+}
+
+.article-controls:has(.article-search[hidden]) {
+  display: none;
+}
+
+.article-search[hidden] {
+  display: none;
 }
 
 .chips {
@@ -1003,10 +1011,6 @@ h3 {
   font: 400 0.75rem / 1.35 var(--font-sans);
 }
 
-.article-filter {
-  margin-block: 0.25rem 1rem;
-}
-
 .article-filter[hidden] {
   display: none;
 }
@@ -1178,4 +1182,38 @@ main:has(> .band:last-child) + .site-footer {
   .search button {
     transition: none;
   }
+}
+
+.nutrition {
+  margin-block-start: 2rem;
+  border-block-start: 1px solid var(--rule);
+  padding-block-start: 1.25rem;
+}
+
+.nutrition h2 {
+  font-size: clamp(1.15rem, 1.8vw, 1.35rem);
+  letter-spacing: -0.02em;
+}
+
+.nutrition-estimate {
+  color: var(--muted);
+  font: 400 1rem / 1.65 var(--font-sans);
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+
+.nutrition dl {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.nutrition dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nutrition dd {
+  margin: 0;
+  font-weight: 500;
 }

@@ -85,6 +85,23 @@ describe("viewQuantity", () => {
     ).toStrictEqual({ main: "по вкусу" });
   });
 
+  it("scales suggested quantities for ingredients used to taste", () => {
+    expect(
+      viewQuantity(ingredient("salt"), undefined, {
+        servings: 4,
+        language: "en",
+        suggestedAmount: 3,
+      }),
+    ).toStrictEqual({ main: "to taste", hint: "about 6 g, 1 tsp" });
+    expect(
+      viewQuantity(ingredient("salt"), undefined, {
+        servings: 2,
+        language: "ru",
+        suggestedAmount: 6,
+      }),
+    ).toStrictEqual({ main: "по вкусу", hint: "примерно 6 г, 1 ч. л." });
+  });
+
   it("omits the hint when none helps", () => {
     expect(
       viewQuantity(ingredient("almonds"), 30, { servings: 2, language: "en" }),

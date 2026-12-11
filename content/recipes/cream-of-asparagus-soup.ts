@@ -33,6 +33,7 @@ export default {
     },
     {
       ingredient: "black-pepper",
+      suggestedAmount: 0.3,
     },
   ],
   en: {

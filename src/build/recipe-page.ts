@@ -1,3 +1,5 @@
+import { NUTRITION } from "../../content/nutrition.ts";
+import { nutritionPerServing } from "../domain/nutrition.ts";
 import { STRINGS } from "../domain/strings.ts";
 import type { IngredientList, Language } from "../domain/types.ts";
 import { BASE_SERVINGS } from "../domain/types.ts";
@@ -73,6 +75,27 @@ const tagList = (context: PageContext, entry: RecipeEntry): SafeHtml => {
   </ul>`;
 };
 
+const nutrition = (context: PageContext, entry: RecipeEntry): SafeHtml => {
+  const values = nutritionPerServing(
+    entry.recipe.ingredients,
+    context.site.ingredients,
+    NUTRITION,
+  );
+  if (values === undefined) return html``;
+  const strings = STRINGS[context.language];
+  const number = (value: number): string =>
+    new Intl.NumberFormat(context.language, {
+      maximumFractionDigits: 1,
+    }).format(value);
+  return html`<section class="nutrition" aria-labelledby="nutrition-title">
+    <h2 id="nutrition-title">${strings.nutrition} <span class="nutrition-estimate">(${strings.nutritionEstimate})</span></h2>
+    <dl><div><dt>${strings.calories}</dt><dd>${String(Math.round(values.calories))} kcal</dd></div>
+      <div><dt>${strings.protein}</dt><dd>${number(values.protein)} ${context.language === "ru" ? "г" : "g"}</dd></div>
+      <div><dt>${strings.fat}</dt><dd>${number(values.fat)} ${context.language === "ru" ? "г" : "g"}</dd></div>
+      <div><dt>${strings.carbs}</dt><dd>${number(values.carbs)} ${context.language === "ru" ? "г" : "g"}</dd></div></dl>
+  </section>`;
+};
+
 const body = (context: PageContext, entry: RecipeEntry): SafeHtml => {
   const { site, language } = context;
   const strings = STRINGS[language];
@@ -101,6 +124,7 @@ const body = (context: PageContext, entry: RecipeEntry): SafeHtml => {
         <h2 id="ingredients-title">${strings.ingredients}</h2>
         ${servingsControl(language)}
         <ul class="ingredient-list" data-ingredient-list>${views.map((view) => lineHtml(view))}</ul>
+        ${nutrition(context, entry)}
       </section>
       <section class="method" aria-labelledby="method-title">
         <h2 id="method-title">${strings.method}</h2>
