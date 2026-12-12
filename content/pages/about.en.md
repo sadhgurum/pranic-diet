@@ -17,8 +17,6 @@ For simple ways to cook your favourite family recipes without garlic or onion, s
 
 Our recipes are inspired by Isha books on food and cooking, including _A Taste of Isha_, _Food Body_ and _A Taste of Well-Being_, as well as Isha articles and other materials. Our articles and food tips also draw inspiration from Sadhguru’s talks and articles on [Sadhguru’s website](https://isha.sadhguru.org/en/wisdom/article/eating-healthy-tips-how-when-what-to-eat).
 
-We’ve also adapted some dishes and kitchen tips from a 2022 menu for the Inner Engineering Completion program.
-
 Some of our recipes and cooking tips come from Alexander Aivazyan’s cookbook. Many Isha recipes are suited to India, and some of their ingredients can be difficult to find in Russia. We included his recipes to offer more options using locally available ingredients. He followed a raw food diet for a few years and has been vegetarian for many years.
 
 ## About Us
