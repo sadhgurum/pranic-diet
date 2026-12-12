@@ -1,4 +1,10 @@
+<img src="src/browser/favicon.svg" alt="Pranic Diet logo" width="96" align="right">
+
 # Pranic Diet
+
+[![Site](https://github.com/sadhgurum/pranic-diet/actions/workflows/site.yml/badge.svg)](https://github.com/sadhgurum/pranic-diet/actions/workflows/site.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green.svg)](LICENSE)
+[![Website](https://img.shields.io/badge/website-Pranic%20Diet-blue.svg)](https://sadhgurum.github.io/pranic-diet/)
 
 Simple vegetarian recipes and food articles, inspired by Isha’s guidance on pranic food. Explore the collection in English or Russian, with recipes designed to take an hour or less.
 
