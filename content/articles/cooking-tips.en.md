@@ -41,13 +41,9 @@ If you’re making several dishes, look for ingredients they share. Grate the gi
 
 Dry salad leaves well after washing so the dressing clings. Toss the leaves gently just before serving, and add toasted peanuts to the poha at the last minute to keep them crisp.
 
-![Beetroot and carrot salad with peanuts](../../../photos/beetroot-carrot-peanut-salad.jpg)
-
 ## Cooking with the seasons
 
 Start with what is in season where you live. If watermelon is plentiful, try the [watermelon, ginger and mint cooler](../../recipes/watermelon-ginger-mint-cooler/). The book _Food Body_ describes a South Indian winter tradition of using sesame. Try it in [no-bake sesame cookies](../../recipes/no-bake-sesame-cookies/) or stir a spoonful of [sesame tahini spread](../../recipes/sesame-tahini-spread/) into a warm bowl of vegetables.
-
-![No-bake sesame cookies](../../../photos/no-bake-sesame-cookies.jpg)
 
 ## Vegetable oils
 

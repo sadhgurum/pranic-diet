@@ -16,6 +16,8 @@ On this site we use three plain words for these groups: **pranic**, **neutral** 
 
 ## Pranic food: adds vitality
 
+![Carrots, cucumber, apples, leafy greens, mung sprouts and almonds](../../../photos/positive-pranic-foods.jpg)
+
 This is by far the largest group. Sadhguru describes it simply:
 
 > Everything other than the zero pranic and negative pranic foods – all other vegetables, nuts, sprouts, fruits, and dry fruits – are positive pranic.
@@ -34,8 +36,6 @@ In everyday terms, pranic food includes:
 
 Honey is worth a special mention. It is a favourite in the yogic kitchen, but it should be stirred into warm or lukewarm water, never into boiling water, and it is not given to children under one year old. See [Honey: how to take it](../honey/) for more.
 
-![A bowl of sprouted mung beans](../../../photos/sprouted-mung-beans.jpg)
-
 ## Neutral food: neither adds nor takes away
 
 Neutral food is eaten mostly for its taste. Sadhguru calls it zero pranic and names two everyday examples, **potatoes** and **tomatoes**:
@@ -49,6 +49,8 @@ Neutral food is eaten mostly for its taste. Sadhguru calls it zero pranic and na
 The site's Ingredient list also counts **refined and processed foods** as neutral: white sugar, white flour, refined oils, sauces such as soy sauce, and similar products. You will find some of them in our Recipes, usually with a simpler option alongside.
 
 ## Negative-pranic food: lowers vitality
+
+![Garlic, onions, green chillies, aubergine and coffee beans](../../../photos/negative-pranic-foods.jpg)
 
 These are foods that act strongly on the nervous system and, over time, take energy away rather than give it.
 
