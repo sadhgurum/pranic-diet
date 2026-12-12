@@ -3,9 +3,12 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { BuildError, buildSite } from "../src/build/site.ts";
+import type { Site } from "../src/build/model.ts";
+import { renderSite } from "../src/build/render.ts";
 
 const FIXTURES = join(import.meta.dirname, "fixtures");
 let out = "";
+let site: Site;
 
 const read = async (path: string): Promise<string> =>
   readFile(join(out, path), "utf8");
@@ -17,7 +20,7 @@ const exists = async (path: string): Promise<boolean> =>
 
 beforeAll(async () => {
   out = await mkdtemp(join(tmpdir(), "pranic-diet-"));
-  await buildSite({
+  site = await buildSite({
     contentDir: join(FIXTURES, "content"),
     outDir: out,
     base: "/pranic-diet/",
@@ -29,6 +32,52 @@ afterAll(async () => {
 });
 
 describe("build", () => {
+  it("provides social previews for the root, translated pages, Recipes and Articles", () => {
+    const pages = renderSite({
+      ...site,
+      photos: ["site-preview.jpg", "porridge.jpg", "pranic-food.jpg"],
+      recipes: site.recipes.map((entry) =>
+        Object.assign(structuredClone(entry), {
+          recipe: { ...entry.recipe, photo: "porridge.jpg" },
+        }),
+      ),
+      articles: site.articles.map((article) =>
+        Object.assign(structuredClone(article), {
+          photo: "pranic-food.jpg",
+        }),
+      ),
+    });
+    const root = pages.get("index.html");
+
+    expect(root).toContain(
+      '<meta property="og:url" content="https://sadhgurum.github.io/pranic-diet/">',
+    );
+    expect(root).toContain(
+      '<meta name="twitter:image" content="https://sadhgurum.github.io/pranic-diet/photos/site-preview.jpg">',
+    );
+    expect(root).toContain(
+      '<meta property="og:description" content="Quick, simple vegetarian food',
+    );
+
+    const russian = pages.get("ru/index.html");
+
+    expect(russian).toContain(
+      '<meta property="og:url" content="https://sadhgurum.github.io/pranic-diet/ru/">',
+    );
+    expect(russian).toContain(
+      '<meta property="og:description" content="Быстрая',
+    );
+    expect(pages.get("en/recipes/oat-porridge/index.html")).toContain(
+      '<meta property="og:image" content="https://sadhgurum.github.io/pranic-diet/photos/porridge.jpg">',
+    );
+    expect(pages.get("en/articles/pranic-food/index.html")).toContain(
+      '<meta name="twitter:image" content="https://sadhgurum.github.io/pranic-diet/photos/pranic-food.jpg">',
+    );
+    expect(pages.get("en/about/index.html")).toContain(
+      '<meta property="og:image" content="https://sadhgurum.github.io/pranic-diet/photos/site-preview.jpg">',
+    );
+  });
+
   it("writes every page in both Languages", async () => {
     const paths = [
       "",

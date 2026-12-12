@@ -159,6 +159,35 @@ const alternates = (context: PageContext): SafeHtml[] =>
       html`<link rel="alternate" hreflang="${language}" href="${pageUrl(context.site, language, context.path)}">`,
   );
 
+/** Metadata shared by regular pages and the language-selecting root page. */
+export const socialMetadata = ({
+  site,
+  title,
+  description,
+  path,
+  photo = "site-preview.jpg",
+}: {
+  readonly site: Site;
+  readonly title: string;
+  readonly description: string;
+  readonly path: string;
+  readonly photo?: string | undefined;
+}): SafeHtml => {
+  const url = `https://sadhgurum.github.io${siteUrl(site, path)}`;
+  const image = `https://sadhgurum.github.io${siteUrl(site, `photos/${photo}`)}`;
+  return html`<meta name="description" content="${description}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="${SITE_NAME}">
+  <meta property="og:title" content="${title}">
+  <meta property="og:description" content="${description}">
+  <meta property="og:url" content="${url}">
+  ${site.photos.includes(photo) ? html`<meta property="og:image" content="${image}">` : ""}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${title}">
+  <meta name="twitter:description" content="${description}">
+  ${site.photos.includes(photo) ? html`<meta name="twitter:image" content="${image}">` : ""}`;
+};
+
 /** A complete HTML document for a page. */
 export const layout = (context: PageContext, content: PageContent): string => {
   const { site, language } = context;
@@ -166,26 +195,13 @@ export const layout = (context: PageContext, content: PageContent): string => {
     content.title === SITE_NAME
       ? content.title
       : `${content.title} · ${SITE_NAME}`;
-  const url = `https://sadhgurum.github.io${pageUrl(site, language, context.path)}`;
-  const photo = content.photo ?? "buckwheat.jpg";
-  const image = `https://sadhgurum.github.io${siteUrl(site, `photos/${photo}`)}`;
   return `<!DOCTYPE html>\n${
     html`<html lang="${language}" data-base="${site.base}" data-language="${language}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${title}</title>
-  <meta name="description" content="${content.description}">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="${SITE_NAME}">
-  <meta property="og:title" content="${title}">
-  <meta property="og:description" content="${content.description}">
-  <meta property="og:url" content="${url}">
-  ${site.photos.includes(photo) ? html`<meta property="og:image" content="${image}">` : ""}
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${title}">
-  <meta name="twitter:description" content="${content.description}">
-  ${site.photos.includes(photo) ? html`<meta name="twitter:image" content="${image}">` : ""}
+  ${socialMetadata({ site, title, description: content.description, path: `${language}/${context.path}`, photo: content.photo })}
   ${alternates(context)}
   <link rel="icon" href="${siteUrl(site, "assets/favicon.svg")}" type="image/svg+xml">
   <link rel="stylesheet" href="${siteUrl(site, "assets/site.css")}">

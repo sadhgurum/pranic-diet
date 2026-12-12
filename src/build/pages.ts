@@ -10,14 +10,19 @@ import { inCategory, recipeGrid } from "./cards.ts";
 import type { SafeHtml } from "./html.ts";
 import { html, raw } from "./html.ts";
 import type { PageContent, PageContext } from "./layout.ts";
-import { addedDate, choicePicker, pageUrl, siteUrl } from "./layout.ts";
+import {
+  addedDate,
+  choicePicker,
+  pageUrl,
+  siteUrl,
+  socialMetadata,
+} from "./layout.ts";
 import type { RecipeEntry, Site } from "./model.ts";
 import { findArticle } from "./model.ts";
 import type { ArticleFile } from "./load.ts";
 
 const QUICK_ON_HOME = 6;
 const DEFAULT_HOME_FEATURE = "namaste-buckwheat";
-
 const searchForm = (context: PageContext, live = false): SafeHtml => {
   const strings = STRINGS[context.language];
   return html`<form class="search" role="search" action="${pageUrl(context.site, context.language, "recipes/")}" method="get">
@@ -129,7 +134,6 @@ export const homePage = (context: PageContext): PageContent => {
     <section class="section band"><div class="container"><div class="section-heading"><h2>${strings.nav.articles}</h2><a class="text-link" href="${pageUrl(site, language, "articles/")}">${strings.allArticles} <span aria-hidden="true">↗</span></a></div>${articleList(context, articlesIn(site, language).slice(0, 4))}</div></section>`,
   };
 };
-
 const filterChips = (context: PageContext): SafeHtml => {
   const strings = STRINGS[context.language];
   const { recipes } = context.site;
@@ -250,7 +254,6 @@ export const articlePage = (
     <div class="prose">${raw(article.html)}</div>
   </article>`,
 });
-
 /** The site root: sends visitors to their Language. */
 export const rootPage = (site: Site): string =>
   `<!DOCTYPE html>\n${
@@ -259,6 +262,7 @@ export const rootPage = (site: Site): string =>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${SITE_NAME}</title>
+  ${socialMetadata({ site, title: SITE_NAME, description: STRINGS.en.tagline, path: "" })}
   <link rel="alternate" hreflang="en" href="${siteUrl(site, "en/")}">
   <link rel="alternate" hreflang="ru" href="${siteUrl(site, "ru/")}">
   <script>
@@ -274,7 +278,6 @@ export const rootPage = (site: Site): string =>
 </body>
 </html>`.value
   }\n`;
-
 /** The page GitHub Pages serves for a missing path, in both Languages. */
 export const notFoundPage = (site: Site): string =>
   `<!DOCTYPE html>\n${
