@@ -273,6 +273,13 @@ h3 {
   margin: 0;
 }
 
+.section-heading h2,
+.recipe-body > section > h2 {
+  font-family: var(--font-hand);
+  letter-spacing: normal;
+  line-height: 1.15;
+}
+
 .text-link,
 .eyebrow {
   font-weight: 500;
@@ -1313,13 +1320,6 @@ main:has(> .band:last-child) + .site-footer {
 .nutrition h2 {
   font-size: clamp(1.15rem, 1.8vw, 1.35rem);
   letter-spacing: -0.02em;
-}
-
-.nutrition-estimate {
-  color: var(--muted);
-  font: 400 1rem / 1.65 var(--font-sans);
-  letter-spacing: normal;
-  white-space: nowrap;
 }
 
 .nutrition dl {

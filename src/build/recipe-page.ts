@@ -88,7 +88,7 @@ const nutrition = (context: PageContext, entry: RecipeEntry): SafeHtml => {
       maximumFractionDigits: 1,
     }).format(value);
   return html`<section class="nutrition" aria-labelledby="nutrition-title">
-    <h2 id="nutrition-title">${strings.nutrition} <span class="nutrition-estimate">(${strings.nutritionEstimate})</span></h2>
+    <h2 id="nutrition-title">${strings.nutrition}</h2>
     <dl><div><dt>${strings.calories}</dt><dd>${String(Math.round(values.calories))} kcal</dd></div>
       <div><dt>${strings.protein}</dt><dd>${number(values.protein)} ${context.language === "ru" ? "г" : "g"}</dd></div>
       <div><dt>${strings.fat}</dt><dd>${number(values.fat)} ${context.language === "ru" ? "г" : "g"}</dd></div>

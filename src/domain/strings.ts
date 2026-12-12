@@ -30,7 +30,6 @@ export interface Strings {
   readonly moreServings: string;
   readonly ingredients: string;
   readonly nutrition: string;
-  readonly nutritionEstimate: string;
   readonly calories: string;
   readonly protein: string;
   readonly fat: string;
@@ -103,7 +102,6 @@ const EN: Strings = {
   moreServings: "More servings",
   ingredients: "Ingredients",
   nutrition: "Nutrition per Serving",
-  nutritionEstimate: "Estimated",
   calories: "Calories",
   protein: "Protein",
   fat: "Fat",
@@ -184,7 +182,6 @@ const RU: Strings = {
   moreServings: "Больше порций",
   ingredients: "Ингредиенты",
   nutrition: "Пищевая ценность на порцию",
-  nutritionEstimate: "примерно",
   calories: "Калории",
   protein: "Белки",
   fat: "Жиры",
