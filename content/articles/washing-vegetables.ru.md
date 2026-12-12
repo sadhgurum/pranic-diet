@@ -22,4 +22,8 @@ tags: cooking
 
 Традиционно предпочитали металлическую посуду, например медную или латунную. Подходила также стальная или стеклянная посуда.
 
+![Традиционный способ мытья овощей с куркумой, нимом и водой](../../../photos/washing-vegetables-method.jpg)
+
+[Посмотреть короткое видео об этом способе](https://www.youtube.com/watch?v=8xx2bAShSAI)
+
 **Рекомендации FDA.** Управление по санитарному надзору за качеством пищевых продуктов и медикаментов США рекомендует мыть свежие овощи и фрукты под проточной водой и советует избегать замачивания большинства из них в стоячей воде. Воду после замачивания выливайте. [Рекомендации FDA для дома](https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables) · [Рекомендации FDA по замачиванию](https://www.fda.gov/food/retail-food-industryregulatory-assistance-training/program-information-manual-retail-food-protection-storage-and-handling-tomatoes)

@@ -34,6 +34,8 @@ In everyday terms, pranic food includes:
 
 Honey is worth a special mention. It is a favourite in the yogic kitchen, but it should be stirred into warm or lukewarm water, never into boiling water, and it is not given to children under one year old. See [Honey: how to take it](../honey/) for more.
 
+![A bowl of sprouted mung beans](../../../photos/sprouted-mung-beans.jpg)
+
 ## Neutral food: neither adds nor takes away
 
 Neutral food is eaten mostly for its taste. Sadhguru calls it zero pranic and names two everyday examples, **potatoes** and **tomatoes**:

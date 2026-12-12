@@ -243,7 +243,7 @@ export const articlePage = (
   title: article.title,
   description: article.summary,
   photo: article.photo,
-  body: html`<article class="container section narrow">
+  body: html`<article class="container section narrow"${context.path.startsWith("articles/") ? raw(" data-article-images") : ""}>
     ${context.path.startsWith("articles/") ? html`<div class="article-metadata">${articleTopics(context, article, true)}${addedDate(context, articleSource(article))}</div>` : ""}
     <h1>${article.title}</h1>
     ${article.photo === undefined ? "" : html`<img class="article-photo" src="${siteUrl(context.site, `photos/${article.photo}`)}" alt="" decoding="async">`}

@@ -22,4 +22,8 @@ In the traditional neem method, the bottom of a bucket was lined with neem leave
 
 Metal was traditionally preferred. Copper or brass were common choices, and steel or glass could also be used.
 
+![The traditional vegetable-washing method with turmeric, neem and water](../../../photos/washing-vegetables-method.jpg)
+
+[Watch the short video demonstrating this method](https://www.youtube.com/watch?v=8xx2bAShSAI)
+
 **FDA guidance.** The U.S. Food and Drug Administration recommends washing fresh produce under plain running water and advises against soaking most fresh produce in standing water. Discard used soaking water after each batch. [FDA advice for home kitchens](https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables) · [FDA guidance on soaking](https://www.fda.gov/food/retail-food-industryregulatory-assistance-training/program-information-manual-retail-food-protection-storage-and-handling-tomatoes)

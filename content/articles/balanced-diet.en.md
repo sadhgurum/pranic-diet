@@ -40,6 +40,8 @@ If your digestion is good and you eat a variety of foods and grains, not only ri
 
 For ideas on what to buy and cook, see the [guide to millets and other whole grains](../whole-grains/).
 
+![A bowl of buckwheat with vegetables and herbs](../../../photos/buckwheat.jpg)
+
 ## Minerals
 
 Minerals are a little trickier, because the body cannot make them; it can only take them from food. And minerals need to be in the right, organic form for the body to absorb them.

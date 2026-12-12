@@ -6,6 +6,8 @@ photo: water.jpg
 tags: hydration, pranic-food
 ---
 
+[Посмотреть видео о воде](https://www.youtube.com/watch?v=TbuWctSa4Aw)
+
 ## Коротко
 
 - Перед тем как пить, на мгновение почувствуйте благодарность.
@@ -25,6 +27,13 @@ tags: hydration, pranic-food
 >
 > – Садхгуру
 
+<div class="article-image-gallery">
+  <img src="../../../photos/water-vessel-prayer.jpg" alt="Женщина сидит рядом с медным сосудом для воды" loading="lazy" decoding="async">
+  <img src="../../../photos/water-vessel-filling.jpg" alt="Медный сосуд наполняют водой" loading="lazy" decoding="async">
+</div>
+
+![Медная бутылка для воды и пакетик куркумы](../../../photos/water-copper-vessel.jpg)
+
 Подойдет любой медный сосуд.
 
 ## Относитесь к воде с почтением
@@ -40,6 +49,8 @@ tags: hydration, pranic-food
 > «Лучший способ пить воду — своими руками. Если это невозможно, то, если кто-то дает вам воду в металлическом стакане, всегда держите его обеими руками и пейте. Вы видели такое? Сельские жители Индии до сих пор так делают. Важно, чтобы перед тем, как пить воду, вы сначала прикоснулись к ней, подождали некоторое время, а затем выпили. Тогда она поведет себя совсем иначе».
 >
 > – Садхгуру
+
+![Иллюстрация: человек пьет воду из сложенных ладоней](../../../photos/water-drinking-hands.jpg)
 
 ## Пейте воду правильной температуры
 
@@ -89,9 +100,12 @@ tags: hydration, pranic-food
 
 ## Дживарасам
 
+![Дживарасам рядом с сосудом для воды](../../../photos/water-jeevarasam.jpg)
+
 Дживарасам — небольшой овальный сосуд из полированного металла, обвитый медной змеей. Он наполнен вибхути (священным пеплом), освященным в Дхьяналинге в Центре йоги «Иша». Если опустить его в питьевую воду, он наполняет воду энергией. Дживарасам можно купить в магазине [Isha Life](https://www.ishalife.com/in/jeevarasam-consecrate-water-at-home).
 
 ## Что почитать
 
 - [Как правильно хранить и пить воду](https://isha.sadhguru.org/ru/wisdom/article/kak-pravilno-hranit-i-pit-vodu)
 - [Detox with Copper](https://innerengineering.sadhguru.org/online/blog/detox-with-copper) (блог Inner Engineering, на английском)
+- [Лекция Юрия Фролова о воде](https://youtu.be/qx22ZvslKMI)

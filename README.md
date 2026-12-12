@@ -1,45 +1,46 @@
 # Pranic Diet
 
-Quick, simple vegetarian recipes in English and Russian, in the spirit of Isha's guidance on pranic food. Every recipe takes an hour or less and uses ingredients you can find in India, Europe or Russia.
+Simple vegetarian recipes and food articles, inspired by Isha’s guidance on pranic food. Explore the collection in English or Russian, with recipes designed to take an hour or less.
 
-**Site:** https://sadhgurum.github.io/pranic-diet/
+**[Explore Pranic Diet](https://sadhgurum.github.io/pranic-diet/)**
 
-Made by Isha volunteers. Not an official Isha Foundation site.
+Created by Isha volunteers. This is not an official Isha Foundation website.
 
-## Working on it
+## Explore the Collection
 
-You need Node 26.
+- Find recipes by category, search term or tags such as vegan and gluten-free.
+- Choose India, Europe or Russia to find recipes suited to locally available ingredients and see suggested substitutes.
+- Adjust servings to recalculate ingredient quantities.
+- Read articles on food, ingredients and eating practices in English and Russian.
+
+## Run Locally
+
+You need Node.js 26 and npm.
 
 ```sh
 npm install
-npm run preview   # builds and serves the site on http://localhost:4321
-npm run check     # format, types, lint, tests and build: what CI runs
+npm run preview
 ```
 
-If port 4321 is busy, use `npm run preview -- --port 4322` and open `http://localhost:4322`.
+Open [localhost:4321](http://localhost:4321). The preview rebuilds on the next request after a change; refresh the page to see it. If the port is busy, run `npm run preview -- --port 4322` instead.
 
-Refresh the page after editing `src/` or `content/`. The preview rebuilds when it receives the next request after a change.
-
-- `content/` is everything a reader sees:
-  - `ingredients.ts` is the one shared Ingredient list.
-  - `recipes/` holds one TypeScript file per Recipe; `red-lentil-soup.ts` is a good model.
-  - `articles/` and `pages/` are Markdown, with one file per language.
-  - `photos/` holds the Recipe photos.
-- `src/domain/` holds the rules: quantities, scaling, tags and checks. `src/build/` turns content into HTML. `src/browser/` holds the small scripts and styles for the browser.
-- [GLOSSARY.md](GLOSSARY.md) defines the terms, and [docs/adr/](docs/adr/) records the decisions. [docs/agents/coding-standards.md](docs/agents/coding-standards.md) sets the rules for the code.
-
-The build refuses content that breaks a rule, such as a Recipe over 60 minutes, an unknown Ingredient or a missing photo, and lists every problem it finds.
-
-### Adding a photo
-
-Save photos as AVIF, at most 1200 px wide:
+Run the same checks used by CI with:
 
 ```sh
-ffmpeg -i photo.jpg -vf "scale='trunc(min(1200,iw)/2)*2':-2" -c:v libsvtav1 -crf 36 -preset 4 \
-  -pix_fmt yuv420p -still-picture 1 content/photos/<name>.avif
+npm run check
 ```
 
-Then set `photo: "<name>.avif"` in the Recipe.
+This checks formatting, types, lint rules and test coverage, then builds the site. The site is built as static HTML with TypeScript and no UI framework.
+
+## Contributing
+
+Recipes and ingredients live in `content/recipes/` and `content/ingredients.ts`. Articles and pages live in `content/articles/` and `content/pages/`, with one Markdown file per language. Images live in `content/photos/`.
+
+Use one JPEG cover per recipe or article, sized **1200 × 630 pixels**. Aim for under 150 KB and keep it under 200 KB where practical, while preserving image quality. Use the same cover for the page and its social preview.
+
+The build checks content rules, including translations, recipe time, ingredient references and photos. Before making changes, see the [coding standards](docs/agents/coding-standards.md), [glossary](GLOSSARY.md) and [architecture decisions](docs/adr/).
+
+The application is organised into `src/domain/` for shared rules, `src/build/` for generating the site and `src/browser/` for browser interactions and styles.
 
 ## Licence
 

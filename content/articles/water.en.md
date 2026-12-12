@@ -6,6 +6,8 @@ photo: water.jpg
 tags: hydration, pranic-food
 ---
 
+[Watch the video about water](https://www.youtube.com/watch?v=TbuWctSa4Aw)
+
 ## In short
 
 - Before you drink, pause for a moment of gratitude.
@@ -25,6 +27,13 @@ Most of what follows is in Sadhguru's own words.
 >
 > – Sadhguru
 
+<div class="article-image-gallery">
+  <img src="../../../photos/water-vessel-prayer.jpg" alt="A woman sits beside a copper water vessel" loading="lazy" decoding="async">
+  <img src="../../../photos/water-vessel-filling.jpg" alt="A copper vessel being filled with water" loading="lazy" decoding="async">
+</div>
+
+![A copper water bottle and a packet of turmeric](../../../photos/water-copper-vessel.jpg)
+
 Any copper vessel will do.
 
 ## Treat water with reverence
@@ -40,6 +49,8 @@ Any copper vessel will do.
 > The best way to drink water is with your own hands. If that is not possible, if someone gives water to you in a metal tumbler, you always hold it with both your hands and drink it. Have you seen this? Indian villagers still do it like that. It is important that before you drink water, you touch it first, allow that much time and then drink it. Then it behaves differently.
 >
 > – Sadhguru
+
+![Illustration of a person drinking from cupped hands](../../../photos/water-drinking-hands.jpg)
 
 ## Drink it at the right temperature
 
@@ -89,9 +100,12 @@ So store your water as described above, or at least let it stand for an hour.
 
 ## Jeevarasam
 
+![Jeevarasam beside a vessel of water](../../../photos/water-jeevarasam.jpg)
+
 Jeevarasam is a small oval container of burnished metal with a copper serpent coiled around it. It is filled with vibhuti (sacred ash) consecrated at the Dhyanalinga at the Isha Yoga Center. Placed in drinking water, it energises the water. Jeevarasam is available from [Isha Life](https://www.ishalife.com/in/jeevarasam-consecrate-water-at-home).
 
 ## Further reading
 
 - [How to Store and Drink Water the Right Way](https://isha.sadhguru.org/us/en/wisdom/article/how-to-store-drink-water-at-home)
 - [Detox with Copper](https://innerengineering.sadhguru.org/online/blog/detox-with-copper) (Inner Engineering blog)
+- [Yuri Frolov’s lecture about water](https://youtu.be/qx22ZvslKMI)

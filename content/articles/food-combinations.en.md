@@ -54,6 +54,8 @@ Melons and grapes are best eaten alone, unless you eat only fruit. They are very
 
 Ayurveda says this about melons; some nutritionists add grapes to the list.
 
+![A bowl of fruit salad with orange and cinnamon](../../../photos/fruit-salad-with-orange-and-cinnamon.jpg)
+
 ### 3. Eat fruit and berries on their own
 
 This applies especially to sweet fruit such as dates, bananas, persimmons and raisins. It is also good to eat sweet fruit in moderation.

@@ -66,7 +66,7 @@ Ginger, black pepper, lemon and fresh herbs will give a dish plenty of life with
 
 Spices are the easiest way to make a dish richer. Just do not use food to fill an emotional gap: work you love matters far more than what is on your plate.
 
-![The six tastes](../../../photos/six-tastes.jpg)
+![Diagram mapping six tastes on the tongue](../../../photos/six-tastes-en.jpg)
 
 ## Spices to keep at hand
 
@@ -116,7 +116,7 @@ The simplest way to store them is in small airtight jars, one for each spice. Th
 
 ## Spice names
 
-![Spices](../../../photos/spices.jpg)
+![A chart of spices and their names](../../../photos/spices-chart-en.jpg)
 
 People often get confused in the shop because one spice can go by several names. Here are the most common ones:
 

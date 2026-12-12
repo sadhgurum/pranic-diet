@@ -3,6 +3,7 @@ import type { RegionChoice } from "../domain/regions.ts";
 import { REGIONS } from "../domain/types.ts";
 import { setUpCalculator } from "./calculator.ts";
 import { setUpFilters } from "./filters.ts";
+import { setUpImageViewer } from "./image-viewer.ts";
 import { isLanguage, loadRegion, saveLanguage, saveRegion } from "./storage.ts";
 
 const isRegionChoice = (value: string): value is RegionChoice =>
@@ -198,6 +199,7 @@ const start = (): void => {
   if (!isLanguage(language)) return;
   saveLanguage(language);
   showDailyHomeFeature();
+  setUpImageViewer(language);
   setUpArticleSort();
   setUpArticleTopics();
 
