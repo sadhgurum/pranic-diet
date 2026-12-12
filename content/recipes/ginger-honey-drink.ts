@@ -17,33 +17,33 @@ export default {
     { ingredient: "honey", amount: 25 },
   ],
   en: {
-    title: "Ginger honey drink",
+    title: "Ginger, honey and lemon drink",
     summary:
       "A warming fresh ginger brew with lemon and honey. Just right on a cold day.",
     steps: [
       "Put the grated ginger in a pan with the boiling water and simmer for 10 minutes.",
-      "Strain and leave to cool to about 60 °C, warm but not hot.",
+      "Strain and leave to cool until comfortably warm.",
       "Stir in the lemon juice and honey.",
     ],
     variations: [
       "Add a little dried hibiscus while it simmers for a tangier, ruby-red drink.",
       "A pinch of black pepper is a good addition.",
-      "For a sharper, unheated version, squeeze freshly grated ginger through a fine sieve. Stir a little of the juice into room-temperature water with lemon and honey, then add more ginger juice to taste.",
+      "For a sharper, unheated drink for two, squeeze 80 g freshly grated ginger through a fine sieve. Stir the juice into 380 ml room-temperature water with 20 ml lemon juice and 54 g honey.",
     ],
   },
   ru: {
-    title: "Имбирник",
+    title: "Напиток с имбирем, медом и лимоном",
     summary:
       "Согревающий напиток из свежего имбиря с лимоном и медом. То, что нужно в холодный день.",
     steps: [
       "Залейте тертый имбирь кипятком и варите 10 минут.",
-      "Процедите и остудите примерно до 60 °C, чтобы напиток был теплым, но не горячим.",
+      "Процедите и дайте остыть до приятной теплоты.",
       "Добавьте лимонный сок и мед.",
     ],
     variations: [
       "Добавьте при варке немного каркаде, получится еще интереснее.",
       "Щепотка черного перца в напитке тоже хороша.",
-      "Для более острого напитка без нагревания отожмите тертый имбирь через мелкое сито. Размешайте немного имбирного сока в воде комнатной температуры с лимонным соком и медом, затем добавьте еще имбирного сока по вкусу.",
+      "Для более острого напитка без нагревания на две порции отожмите 80 г свежего тертого имбиря через мелкое сито. Размешайте сок в 380 мл воды комнатной температуры с 20 мл лимонного сока и 54 г меда.",
     ],
   },
 } satisfies Recipe<IngredientId>;
