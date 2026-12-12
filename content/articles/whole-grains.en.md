@@ -2,6 +2,7 @@
 title: How to Cook with Millets and Other Whole Grains
 summary: Which grains to buy, what ragi, bajra and jowar mean, and how to use them in everyday meals.
 order: 12
+photo: whole-grains.jpg
 tags: cooking, ingredients, nutrition
 ---
 

@@ -18,7 +18,7 @@ Lint straitjacket, folder boundaries, tests and content rules. See `docs/agents/
 
 ### Images
 
-Use a single JPEG cover for each recipe or article, sized 1200 × 630 pixels for the page and social previews. Use the same cover in Open Graph metadata. Optimise the file size while preserving image quality.
+Use a single JPEG cover for each recipe or article, sized 1200 × 630 pixels for the page and social previews. Use the same cover in Open Graph metadata. Aim for under 150 KB per image, and keep it under 200 KB where practical, while preserving image quality.
 
 ### Design consistency
 

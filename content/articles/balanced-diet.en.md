@@ -24,7 +24,9 @@ What deserves more attention is whether you get enough vitamins and minerals. Ye
 
 Many people overestimate how much protein they need. Some nutritionists go as far as saying that real protein deficiency is very rare.
 
-Sadhguru says that once you are fully grown, protein should make up only 3–5% of your diet, or 10–12% if you are very active.
+Once you are fully grown, protein should make up only 3–5% of your diet, or 10–12% if you are very active.
+
+The [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) offers different guidance: protein at 10–15% of daily energy intake is generally sufficient for adults.
 
 Eating much more protein than you need is not good for you either, and may lead to health problems.
 
