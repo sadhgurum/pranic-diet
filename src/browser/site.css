@@ -948,6 +948,10 @@ h3 {
   flex: none;
 }
 
+[data-article-index] .article-thumbnail {
+  width: clamp(6rem, 30%, 12rem);
+}
+
 .article-photo {
   width: 100%;
   aspect-ratio: 40 / 21;
@@ -1228,7 +1232,8 @@ main:has(> .band:last-child) + .site-footer {
     inset-block-start: 1rem;
   }
 
-  .band .article-list {
+  .band .article-list,
+  [data-article-index] .article-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

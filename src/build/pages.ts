@@ -202,7 +202,7 @@ export const articlesPage = (context: PageContext): PageContent => {
   return {
     title: strings.nav.articles,
     description: strings.tagline,
-    body: html`<div class="container section narrow" data-article-index>
+    body: html`<div class="container section" data-article-index>
       <div class="article-index-heading">
         <h1>${strings.nav.articles}</h1>
         ${choicePicker({
