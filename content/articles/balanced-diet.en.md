@@ -28,7 +28,7 @@ Once you are fully grown, protein should make up only 3–5% of your diet, or 10
 
 The [World Health Organization](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) offers different guidance: protein at 10–15% of daily energy intake is generally sufficient for adults.
 
-Eating much more protein than you need is not good for you either, and may lead to health problems.
+Sadhguru has said that consuming too much protein can cause cancer.
 
 Building muscle on a vegetarian diet is quite possible, and there are many real examples of it. Even many athletes now agree that the popular idea of how much protein we need is exaggerated.
 
