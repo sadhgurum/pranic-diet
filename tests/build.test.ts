@@ -56,7 +56,7 @@ describe("build", () => {
       '<meta name="twitter:image" content="https://sadhgurum.github.io/pranic-diet/photos/site-preview.jpg">',
     );
     expect(root).toContain(
-      '<meta property="og:description" content="Quick, simple vegetarian food',
+      '<meta property="og:description" content="Quick, simple vegetarian recipes and food articles, inspired by Isha recipes and Sadhguru’s talks.">',
     );
 
     const russian = pages.get("ru/index.html");
@@ -65,7 +65,7 @@ describe("build", () => {
       '<meta property="og:url" content="https://sadhgurum.github.io/pranic-diet/ru/">',
     );
     expect(russian).toContain(
-      '<meta property="og:description" content="Быстрая',
+      '<meta property="og:description" content="Быстрые и простые вегетарианские рецепты и статьи о питании, вдохновленные рецептами Иши и беседами Садхгуру.">',
     );
     expect(pages.get("en/recipes/oat-porridge/index.html")).toContain(
       '<meta property="og:image" content="https://sadhgurum.github.io/pranic-diet/photos/porridge.jpg">',

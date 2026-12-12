@@ -114,7 +114,7 @@ export const homePage = (context: PageContext): PageContent => {
     .slice(0, QUICK_ON_HOME);
   return {
     title: SITE_NAME,
-    description: strings.tagline,
+    description: strings.siteDescription,
     body: html`<section class="hero">
       <div class="container hero-inner">
         <div class="hero-copy">
@@ -164,7 +164,7 @@ export const recipesPage = (context: PageContext): PageContent => {
   const strings = STRINGS[context.language];
   return {
     title: strings.allRecipes,
-    description: strings.tagline,
+    description: strings.siteDescription,
     body: html`<div class="container section">
       <h1>${strings.allRecipes}</h1>
       ${filterChips(context)}
@@ -181,7 +181,7 @@ export const categoryPage = (
   const strings = STRINGS[context.language];
   return {
     title: strings.categories[category],
-    description: strings.tagline,
+    description: strings.siteDescription,
     body: html`<div class="container section">
       <p class="eyebrow"><a href="${pageUrl(context.site, context.language, "recipes/")}">${strings.nav.recipes}</a></p>
       <h1>${strings.categories[category]}</h1>
@@ -205,7 +205,7 @@ export const articlesPage = (context: PageContext): PageContent => {
   })).filter(({ count }) => count > 0);
   return {
     title: strings.nav.articles,
-    description: strings.tagline,
+    description: strings.siteDescription,
     body: html`<div class="container section" data-article-index>
       <div class="article-index-heading">
         <h1>${strings.nav.articles}</h1>
@@ -262,7 +262,7 @@ export const rootPage = (site: Site): string =>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${SITE_NAME}</title>
-  ${socialMetadata({ site, title: SITE_NAME, description: STRINGS.en.tagline, path: "" })}
+  ${socialMetadata({ site, title: SITE_NAME, description: STRINGS.en.siteDescription, path: "" })}
   <link rel="alternate" hreflang="en" href="${siteUrl(site, "en/")}">
   <link rel="alternate" hreflang="ru" href="${siteUrl(site, "ru/")}">
   <script>

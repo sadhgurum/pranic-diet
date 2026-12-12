@@ -5,6 +5,7 @@ export const SITE_NAME = "Pranic Diet";
 /** Interface text, per Language. Shared by the build and the browser. */
 export interface Strings {
   readonly tagline: string;
+  readonly siteDescription: string;
   readonly nav: {
     readonly recipes: string;
     readonly articles: string;
@@ -65,6 +66,8 @@ const list = (language: Language, names: readonly string[]): string =>
 
 const EN: Strings = {
   tagline: "Quick, simple vegetarian food that leaves you light and alert.",
+  siteDescription:
+    "Quick, simple vegetarian recipes and food articles, inspired by Isha recipes and Sadhguru’s talks.",
   nav: { recipes: "Recipes", articles: "Articles", about: "About" },
   languageName: "English",
   chooseLanguage: "Choose Language",
@@ -144,6 +147,8 @@ const EN: Strings = {
 
 const RU: Strings = {
   tagline: "Быстрая и простая вегетарианская еда, после которой легко и бодро.",
+  siteDescription:
+    "Быстрые и простые вегетарианские рецепты и статьи о питании, вдохновленные рецептами Иши и беседами Садхгуру.",
   nav: { recipes: "Рецепты", articles: "Статьи", about: "О сайте" },
   languageName: "Русский",
   chooseLanguage: "Выбрать язык",
