@@ -2,8 +2,8 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "dessert",
-  tags: ["no-cook"],
+  category: "snack",
+  tags: [],
   minutes: 20,
   photo: "choco.jpg",
   ingredients: [

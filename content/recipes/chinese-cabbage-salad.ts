@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "chinese-cabbage-salad.jpg",
   category: "salad",
-  tags: ["no-cook"],
+  tags: [],
   minutes: 10,
   ingredients: [
     {

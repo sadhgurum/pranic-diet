@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "ash-gourd-ginger-juice.jpg",
   category: "drink",
-  tags: ["raw", "no-cook"],
+  tags: ["raw"],
   minutes: 15,
   ingredients: [
     {

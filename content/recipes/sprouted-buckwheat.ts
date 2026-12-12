@@ -2,8 +2,8 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "side",
-  tags: ["raw", "no-cook", "sprouts", "make-ahead"],
+  category: "main",
+  tags: ["raw", "sprouts", "make-ahead"],
   minutes: 10,
   photo: "grech.jpg",
   ingredients: [

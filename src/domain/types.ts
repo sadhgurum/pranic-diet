@@ -12,10 +12,7 @@ export const CATEGORIES = [
   "main",
   "soup",
   "salad",
-  "side",
-  "sauce",
   "snack",
-  "dessert",
   "drink",
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
@@ -23,7 +20,6 @@ export type Category = (typeof CATEGORIES)[number];
 /** Tags an author sets by hand on a Recipe. */
 export const AUTHORED_TAGS = [
   "raw",
-  "no-cook",
   "sprouts",
   "one-pot",
   "make-ahead",
@@ -36,7 +32,6 @@ export const DERIVED_TAGS = [
   "gluten-free",
   "nut-free",
   "under-15-min",
-  "under-30-min",
 ] as const;
 export type DerivedTag = (typeof DERIVED_TAGS)[number];
 

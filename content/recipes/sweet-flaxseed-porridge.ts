@@ -3,7 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "breakfast",
-  tags: ["raw", "no-cook"],
+  tags: ["raw"],
   minutes: 5,
   photo: "len.jpg",
   ingredients: [

@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "tomato-and-cucumber-salad.jpg",
   category: "salad",
-  tags: ["raw", "no-cook"],
+  tags: ["raw"],
   minutes: 10,
   ingredients: [
     {

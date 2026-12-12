@@ -3,7 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   photo: "tamarind-poha.jpg",
-  category: "side",
+  category: "main",
   tags: [],
   minutes: 15,
   ingredients: [

@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "beetroot-carrot-peanut-salad.jpg",
   category: "salad",
-  tags: ["no-cook"],
+  tags: [],
   minutes: 15,
   ingredients: [
     {

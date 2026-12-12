@@ -3,8 +3,8 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   photo: "banana-rice-milk-smoothie.jpg",
-  category: "breakfast",
-  tags: ["no-cook"],
+  category: "drink",
+  tags: [],
   minutes: 5,
   ingredients: [
     {

@@ -2,7 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "dessert",
+  category: "snack",
   tags: [],
   minutes: 35,
   photo: "oatmeal-pie.jpg",

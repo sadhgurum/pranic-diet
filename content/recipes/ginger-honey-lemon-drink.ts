@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "ginger-honey-lemon-drink.jpg",
   category: "drink",
-  tags: ["raw", "no-cook"],
+  tags: ["raw"],
   minutes: 10,
   ingredients: [
     {

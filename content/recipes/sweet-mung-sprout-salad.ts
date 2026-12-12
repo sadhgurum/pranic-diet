@@ -3,7 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "salad",
-  tags: ["sprouts", "make-ahead", "raw", "no-cook"],
+  tags: ["sprouts", "make-ahead", "raw"],
   minutes: 5,
   photo: "sweet-mung-sprout-salad.jpg",
   ingredients: [

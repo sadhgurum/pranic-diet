@@ -3,7 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "drink",
-  tags: ["no-cook"],
+  tags: [],
   minutes: 15,
   photo: "royal.jpg",
   ingredients: [

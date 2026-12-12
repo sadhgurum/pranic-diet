@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "watermelon-ginger-mint-cooler.jpg",
   category: "drink",
-  tags: ["raw", "no-cook"],
+  tags: ["raw"],
   minutes: 10,
   ingredients: [
     {

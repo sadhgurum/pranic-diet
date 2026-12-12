@@ -2,8 +2,8 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "sauce",
-  tags: ["raw", "no-cook", "make-ahead"],
+  category: "snack",
+  tags: ["raw", "make-ahead"],
   minutes: 15,
   photo: "khren.jpg",
   ingredients: [

@@ -992,7 +992,7 @@ export const INGREDIENTS = {
     pieceNames: pieces(["leaf", "leaves"], ["лист", "листа", "листов"]),
   },
   neem: {
-    name: { en: "neem leaves", ru: "листья нима" },
+    name: { en: "neem powder", ru: "порошок нима" },
     regions: INDIA,
     pranic: "pranic",
     measure: "solid",

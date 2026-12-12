@@ -2,7 +2,7 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "side",
+  category: "main",
   tags: ["one-pot"],
   minutes: 25,
   photo: "buckwheat.jpg",

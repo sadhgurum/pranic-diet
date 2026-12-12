@@ -2,8 +2,8 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "dessert",
-  tags: ["raw", "no-cook"],
+  category: "snack",
+  tags: ["raw"],
   minutes: 20,
   photo: "orange-balls.jpg",
   ingredients: [

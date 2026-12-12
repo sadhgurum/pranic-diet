@@ -600,7 +600,6 @@ h3 {
   --category-fill: #f3e4c7;
 }
 .placeholder-main,
-.placeholder-side,
 .topic-count-ingredients {
   --category-fill: #eee4d3;
 }
@@ -612,8 +611,6 @@ h3 {
 .topic-count-pranic-food {
   --category-fill: #dde6cd;
 }
-.placeholder-sauce,
-.placeholder-dessert,
 .topic-count-digestion {
   --category-fill: #efdfd8;
 }

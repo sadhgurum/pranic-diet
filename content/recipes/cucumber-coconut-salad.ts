@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "cucumber-coconut-salad.jpg",
   category: "salad",
-  tags: ["raw", "no-cook"],
+  tags: ["raw"],
   minutes: 10,
   ingredients: [
     {

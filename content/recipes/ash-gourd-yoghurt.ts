@@ -3,8 +3,8 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   photo: "ash-gourd-yoghurt.jpg",
-  category: "side",
-  tags: ["no-cook"],
+  category: "main",
+  tags: [],
   minutes: 10,
   ingredients: [
     {

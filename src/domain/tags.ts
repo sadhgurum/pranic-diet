@@ -1,7 +1,6 @@
 import type { Contains, DerivedTag, IngredientList, Recipe } from "./types.ts";
 
 const QUICK_MINUTES = 15;
-const MEDIUM_MINUTES = 30;
 
 /** Every Ingredient id a Recipe may use, in any Region, optional lines included. */
 const allIngredientIds = (recipe: Recipe): readonly string[] =>
@@ -20,11 +19,8 @@ const anyContains = (
   );
 
 /** The time Tags a Recipe earns from its total time. */
-export const timeTags = (minutes: number): readonly DerivedTag[] => {
-  if (minutes <= QUICK_MINUTES) return ["under-15-min", "under-30-min"];
-  if (minutes <= MEDIUM_MINUTES) return ["under-30-min"];
-  return [];
-};
+export const timeTags = (minutes: number): readonly DerivedTag[] =>
+  minutes <= QUICK_MINUTES ? ["under-15-min"] : [];
 
 /** Tags worked out from a Recipe's Ingredients and time. */
 export const derivedTags = (

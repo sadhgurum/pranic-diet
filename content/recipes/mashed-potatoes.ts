@@ -3,7 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   photo: "mashed-potatoes.jpg",
-  category: "side",
+  category: "main",
   tags: ["one-pot"],
   minutes: 25,
   ingredients: [

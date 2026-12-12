@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "tropical-smoothie.jpg",
   category: "drink",
-  tags: ["no-cook"],
+  tags: [],
   minutes: 5,
   ingredients: [
     { ingredient: "banana", amount: 240 },

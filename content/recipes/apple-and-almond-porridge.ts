@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "apple-and-almond-porridge.jpg",
   category: "breakfast",
-  tags: ["no-cook", "make-ahead"],
+  tags: ["make-ahead"],
   minutes: 10,
   ingredients: [
     {

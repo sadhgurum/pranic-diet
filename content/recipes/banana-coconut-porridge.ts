@@ -3,7 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "breakfast",
-  tags: ["no-cook"],
+  tags: [],
   minutes: 10,
   photo: "banana-coconut-porridge.jpg",
   ingredients: [

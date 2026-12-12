@@ -2,8 +2,8 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "sauce",
-  tags: ["no-cook"],
+  category: "snack",
+  tags: [],
   minutes: 5,
   photo: "yoghurt-mint-sauce.jpg",
   ingredients: [

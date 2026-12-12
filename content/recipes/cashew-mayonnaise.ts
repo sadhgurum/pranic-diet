@@ -3,8 +3,8 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   photo: "cashew-mayonnaise.jpg",
-  category: "sauce",
-  tags: ["no-cook", "make-ahead"],
+  category: "snack",
+  tags: ["make-ahead"],
   minutes: 5,
   ingredients: [
     { ingredient: "cashews", amount: 31, note: { en: "raw", ru: "сырые" } },

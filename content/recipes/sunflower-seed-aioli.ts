@@ -2,8 +2,8 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "sauce",
-  tags: ["raw", "no-cook"],
+  category: "snack",
+  tags: ["raw"],
   minutes: 10,
   photo: "aiolli.jpg",
   ingredients: [

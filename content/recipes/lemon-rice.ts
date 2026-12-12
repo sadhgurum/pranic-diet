@@ -3,7 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   photo: "lemon-rice.jpg",
-  category: "side",
+  category: "main",
   tags: [],
   minutes: 25,
   ingredients: [

@@ -65,7 +65,7 @@ describe("build", () => {
       {
         slug: "oat-porridge",
         regions: ["india", "europe", "russia"],
-        tags: ["one-pot", "vegan", "nut-free", "under-15-min", "under-30-min"],
+        tags: ["one-pot", "vegan", "nut-free", "under-15-min"],
         negative: [],
         ingredients: [
           { ingredient: "oats", substitutes: { india: "poha" } },
@@ -76,7 +76,7 @@ describe("build", () => {
       },
       {
         slug: "garlic-toast",
-        tags: ["vegan", "nut-free", "under-30-min"],
+        tags: ["vegan", "nut-free"],
         negative: ["garlic"],
       },
     ]);

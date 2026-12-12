@@ -4,9 +4,9 @@ import { derivedTags, negativePranicIngredients, timeTags } from "./tags.ts";
 
 describe("time Tags", () => {
   it("derives time Tags from total time", () => {
-    expect(timeTags(15)).toStrictEqual(["under-15-min", "under-30-min"]);
-    expect(timeTags(16)).toStrictEqual(["under-30-min"]);
-    expect(timeTags(30)).toStrictEqual(["under-30-min"]);
+    expect(timeTags(15)).toStrictEqual(["under-15-min"]);
+    expect(timeTags(16)).toStrictEqual([]);
+    expect(timeTags(30)).toStrictEqual([]);
     expect(timeTags(31)).toStrictEqual([]);
   });
 });
@@ -16,7 +16,6 @@ describe("derivedTags", () => {
     expect(derivedTags(recipe(), LIST)).toStrictEqual([
       "nut-free",
       "under-15-min",
-      "under-30-min",
     ]);
   });
 

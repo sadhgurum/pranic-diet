@@ -2,8 +2,8 @@ import type { Recipe } from "../../src/domain/types.ts";
 import type { IngredientId } from "../ingredients.ts";
 
 export default {
-  category: "sauce",
-  tags: ["no-cook", "make-ahead"],
+  category: "snack",
+  tags: ["make-ahead"],
   minutes: 10,
   photo: "humus.jpg",
   ingredients: [

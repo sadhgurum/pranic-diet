@@ -9,11 +9,11 @@ An easy, fast, vegetarian dish (no eggs; dairy allowed) published in every Langu
 _Avoid_: Recept, dish page
 
 **Category**:
-The one kind of dish a Recipe is: Breakfast, Main, Soup, Salad, Side, Sauce, Snack, Dessert or Drink. The main way to browse.
+The one kind of dish a Recipe is: Breakfast, Main dishes, Soup, Salad, Snacks, sweets & dips, or Drink. The main way to browse.
 _Avoid_: Section, type, course
 
 **Tag**:
-A filterable property of a Recipe, many per Recipe (e.g. raw, no-cook, vegan, gluten-free).
+A filterable property of a Recipe, many per Recipe (e.g. raw, vegan, gluten-free).
 _Avoid_: Label, keyword
 
 **Article**:

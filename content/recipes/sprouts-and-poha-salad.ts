@@ -4,7 +4,7 @@ import type { IngredientId } from "../ingredients.ts";
 export default {
   photo: "sprouts-and-poha-salad.jpg",
   category: "salad",
-  tags: ["sprouts", "no-cook"],
+  tags: ["sprouts"],
   minutes: 15,
   ingredients: [
     {

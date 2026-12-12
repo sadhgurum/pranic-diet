@@ -3,7 +3,7 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   category: "salad",
-  tags: ["raw", "no-cook", "make-ahead"],
+  tags: ["raw", "make-ahead"],
   minutes: 10,
   photo: "carrot.jpg",
   ingredients: [

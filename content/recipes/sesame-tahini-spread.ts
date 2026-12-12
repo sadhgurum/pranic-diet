@@ -3,8 +3,8 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   photo: "sesame-tahini-spread.jpg",
-  category: "sauce",
-  tags: ["raw", "no-cook"],
+  category: "snack",
+  tags: ["raw"],
   minutes: 10,
   ingredients: [
     {

@@ -3,8 +3,8 @@ import type { IngredientId } from "../ingredients.ts";
 
 export default {
   photo: "no-bake-sesame-cookies.jpg",
-  category: "dessert",
-  tags: ["raw", "no-cook"],
+  category: "snack",
+  tags: ["raw"],
   minutes: 5,
   ingredients: [
     { ingredient: "sesame-seeds", amount: 105 },
