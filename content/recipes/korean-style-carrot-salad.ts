@@ -12,11 +12,6 @@ export default {
       amount: 335,
       note: { en: "sweet, grated", ru: "сладкая, тертая" },
     },
-    {
-      ingredient: "garlic",
-      amount: 6.5,
-      note: { en: "grated", ru: "тертый" },
-    },
     { ingredient: "sunflower-oil", amount: 20, optional: true },
     { ingredient: "lemon-juice", amount: 30 },
     { ingredient: "honey", amount: 9 },
@@ -36,7 +31,7 @@ export default {
     summary:
       "Tangy, gently spiced grated carrot with sesame and coriander. It disappears fast, so make plenty.",
     steps: [
-      "Grate the carrots and garlic into a bowl.",
+      "Grate the carrots into a bowl.",
       "Add the oil, if using, the lemon juice, honey, sesame seeds, fresh and ground coriander, pepper, chilli and salt, and mix well.",
       "Cover and leave in the fridge for 3 to 8 hours before serving.",
     ],
@@ -47,7 +42,7 @@ export default {
     summary:
       "Пикантная тертая морковь с кунжутом и кинзой. Съедается мгновенно, так что делайте побольше.",
     steps: [
-      "Натрите морковь и чеснок в миску.",
+      "Натрите морковь в миску.",
       "Добавьте масло, если используете, лимонный сок, мед, кунжут, кинзу, молотый кориандр, перец, чили и соль и хорошо перемешайте.",
       "Накройте и уберите в холодильник на 3–8 часов.",
     ],

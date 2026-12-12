@@ -15,15 +15,19 @@ export default {
     { ingredient: "coriander", amount: 7 },
     { ingredient: "soy-sauce", amount: 14 },
     { ingredient: "lemon-juice", amount: 14 },
-    { ingredient: "garlic", amount: 2.5 },
+    {
+      ingredient: "ginger",
+      amount: 2,
+      note: { en: "peeled, grated", ru: "очищенный, тертый" },
+    },
   ],
   en: {
-    title: "Sunflower seed aioli",
+    title: "Sunflower seed spread",
     summary:
-      "A thick, garlicky spread made from raw sunflower seeds instead of eggs and oil. Lovely on crispbread.",
+      "A thick spread made from raw sunflower seeds, coriander, lemon and ginger. Lovely on crispbread.",
     steps: [
       "Grind the sunflower seeds to a fine flour in a coffee grinder.",
-      "Blend the coriander, soy sauce, lemon juice and garlic until smooth.",
+      "Blend the coriander, soy sauce, lemon juice and ginger until smooth.",
       "Mix the ground seeds into the green sauce until you have a thick paste.",
     ],
     tips: [
@@ -32,12 +36,12 @@ export default {
     ],
   },
   ru: {
-    title: "Айоли из семечек",
+    title: "Паста из семечек",
     summary:
-      "Густой чесночный соус из сырых семечек подсолнечника, без яиц и масла. Отлично с хлебцами.",
+      "Густая паста из сырых семечек подсолнечника с кинзой, лимоном и имбирем. Отлично с хлебцами.",
     steps: [
       "Измельчите семечки в кофемолке в муку.",
-      "Взбейте в блендере кинзу, соевый соус, лимонный сок и чеснок.",
+      "Взбейте в блендере кинзу, соевый соус, лимонный сок и имбирь.",
       "Смешайте молотые семечки с зеленым соусом до густой пасты.",
     ],
     tips: [

@@ -22,22 +22,10 @@ export default {
     },
     { ingredient: "oregano", amount: 0.2 },
     { ingredient: "cumin", amount: 0.5 },
-    { ingredient: "sunflower-oil", amount: 3.5 },
-    {
-      ingredient: "onion",
-      amount: 26,
-      optional: true,
-      note: { en: "chopped", ru: "нарезанный" },
-    },
     {
       ingredient: "tomato",
       amount: 225,
       note: { en: "sliced", ru: "дольками" },
-    },
-    {
-      ingredient: "garlic",
-      amount: 3.5,
-      note: { en: "finely chopped", ru: "мелко нарезанный" },
     },
     { ingredient: "salt", amount: 4 },
     {
@@ -60,8 +48,7 @@ export default {
     steps: [
       "Rinse the beans in a sieve and pour boiling water from the kettle over them.",
       "Put the beans in a pot with the measured boiling water, paprika, chilli, pink pepper, oregano and cumin. Cover and simmer on a low heat for 20 minutes.",
-      "Meanwhile, warm the oil in a small pan and fry the onion, if using, until golden, then add it to the soup.",
-      "Add the tomatoes, garlic and salt and cook for 2 more minutes.",
+      "Add the tomatoes and salt and cook for 2 more minutes.",
       "Serve with fresh parsley and crumbled feta, if you like.",
     ],
     tips: [
@@ -76,8 +63,7 @@ export default {
     steps: [
       "Промойте фасоль в дуршлаге и ошпарьте кипятком из чайника.",
       "Переложите фасоль в кастрюлю, влейте отмеренный кипяток, добавьте паприку, чили, розовый перец, орегано и зиру. Накройте крышкой и варите на тихом огне 20 минут.",
-      "Тем временем разогрейте масло в небольшой сковороде и обжарьте лук до золотистого цвета, если используете, затем добавьте его в суп.",
-      "Добавьте помидоры, чеснок и соль и варите еще 2 минуты.",
+      "Добавьте помидоры и соль и варите еще 2 минуты.",
       "Подавайте со свежей петрушкой и брынзой по желанию.",
     ],
     tips: [

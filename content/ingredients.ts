@@ -4,7 +4,7 @@ import type { Ingredient, PieceNames, Region } from "../src/domain/types.ts";
  * The site's single shared list of Ingredients. Recipes refer to these ids.
  *
  * `pranic` follows the Pranic food list draft (see the pranic-food Article):
- * negative = garlic, onion, chilli, asafoetida, black tea, coffee, aubergine;
+ * negative = garlic, onion, green chilli, asafoetida, black tea, coffee, aubergine;
  * neutral = tomato, potato, refined or processed foods; the rest pranic.
  */
 
@@ -1028,9 +1028,9 @@ export const INGREDIENTS = {
     gramsPerCup: 110,
   },
   "chilli-flakes": {
-    name: { en: "chilli flakes", ru: "хлопья чили" },
+    name: { en: "red chilli flakes", ru: "хлопья красного чили" },
     regions: ALL,
-    pranic: "negative",
+    pranic: "pranic",
     measure: "solid",
     gramsPerCup: 90,
   },

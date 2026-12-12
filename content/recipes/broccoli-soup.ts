@@ -20,7 +20,6 @@ export default {
     { ingredient: "boiling-water", amount: 400 },
     { ingredient: "salt", amount: 4 },
     { ingredient: "cream", amount: 30 },
-    { ingredient: "garlic", amount: 5 },
     { ingredient: "ground-cardamom", amount: 0.3 },
     { ingredient: "ground-ginger", amount: 0.3 },
     { ingredient: "black-pepper", amount: 0.3 },
@@ -33,7 +32,7 @@ export default {
       "Warm the ghee in a pot and fry the cinnamon stick, cashews and mustard seeds until the nuts turn golden. Add the cumin for a few seconds.",
       "Add the broccoli and pour in enough boiling water to just cover it. Simmer for 5 to 7 minutes, until tender.",
       "Take out the cinnamon stick. Add the salt and blend the soup until smooth.",
-      "Add the cream, garlic, cardamom, ginger and pepper, blend again briefly and bring just to the boil.",
+      "Add the cream, cardamom, ginger and pepper, blend again briefly and bring just to the boil.",
     ],
   },
   ru: {
@@ -44,7 +43,7 @@ export default {
       "Разогрейте в кастрюле топленое масло и обжарьте палочку корицы, кешью и горчицу, пока орехи не зазолотятся. Добавьте зиру на несколько секунд.",
       "Положите брокколи и залейте кипятком так, чтобы он только покрыл капусту. Варите 5–7 минут до мягкости.",
       "Выньте палочку корицы. Посолите и пюрируйте суп блендером.",
-      "Добавьте сливки, чеснок, кардамон, имбирь и перец, еще раз коротко взбейте и доведите до кипения.",
+      "Добавьте сливки, кардамон, имбирь и перец, еще раз коротко взбейте и доведите до кипения.",
     ],
   },
 } satisfies Recipe<IngredientId>;

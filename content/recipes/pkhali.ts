@@ -11,7 +11,6 @@ export default {
     { ingredient: "coriander", amount: 16 },
     { ingredient: "spinach", amount: 80 },
     { ingredient: "lemon-juice", amount: 12 },
-    { ingredient: "garlic", amount: 1 },
     { ingredient: "salt", amount: 1 },
   ],
   en: {

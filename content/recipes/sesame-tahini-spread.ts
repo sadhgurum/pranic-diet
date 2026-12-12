@@ -20,7 +20,6 @@ export default {
       substitutes: { india: "coriander" },
       note: { en: "chopped", ru: "рубленая" },
     },
-    { ingredient: "garlic", amount: 2.5 },
     { ingredient: "chilli-flakes", amount: 0.1 },
     { ingredient: "salt", amount: 0.8 },
     { ingredient: "cumin", amount: 0.3, optional: true },
@@ -31,7 +30,7 @@ export default {
       "A thick, savoury sesame paste that tastes almost like cheese. Spread it on crispbread or use it as a dip.",
     steps: [
       "Grind the sesame seeds finely in a coffee grinder.",
-      "In a small blender, blend the sesame oil, lemon juice, parsley, garlic, chilli, salt and cumin, if using.",
+      "In a small blender, blend the sesame oil, lemon juice, parsley, chilli, salt and cumin, if using.",
       "Mix the ground sesame into the blended mixture until smooth and thick.",
     ],
     tips: [
@@ -44,7 +43,7 @@ export default {
       "Густая соленая кунжутная паста, по вкусу почти как сыр. Намазывайте на хлебцы или макайте в нее овощи.",
     steps: [
       "Мелко измельчите кунжут в кофемолке.",
-      "В мельничке или маленьком блендере перетрите кунжутное масло, лимонный сок, петрушку, чеснок, чили, соль и, по желанию, зиру.",
+      "В мельничке или маленьком блендере перетрите кунжутное масло, лимонный сок, петрушку, чили, соль и, по желанию, зиру.",
       "Смешайте молотый кунжут с этой смесью до однородной густой пасты.",
     ],
     tips: ["Для более жидкого соуса добавляйте воду по ложке и перемешивайте."],

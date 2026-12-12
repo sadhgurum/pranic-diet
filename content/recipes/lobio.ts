@@ -19,11 +19,6 @@ export default {
       note: { en: "diced", ru: "кубиками" },
     },
     {
-      ingredient: "onion",
-      amount: 59,
-      note: { en: "chopped", ru: "нарезанный" },
-    },
-    {
       ingredient: "bell-pepper",
       amount: 240,
       note: { en: "sliced", ru: "соломкой" },
@@ -47,7 +42,6 @@ export default {
     },
     { ingredient: "coriander-seeds", amount: 1.5 },
     { ingredient: "chilli-flakes", amount: 0.5 },
-    { ingredient: "garlic", amount: 8 },
     {
       ingredient: "coriander",
       amount: 11,
@@ -61,9 +55,9 @@ export default {
       "A Georgian-style stew of red beans, sweet peppers and walnuts. Hearty enough to eat on its own.",
     steps: [
       "Rinse the beans in a sieve and pour boiling water from the kettle over them.",
-      "Warm the ghee in a heavy pan and fry the carrot, onion and pepper until soft, about 7 minutes.",
+      "Warm the ghee in a heavy pan and fry the carrot and pepper until soft, about 7 minutes.",
       "Add the beans, tomatoes, walnuts, bay leaf, basil, khmeli suneli, ground coriander and chilli. Cover and stew on a low heat for about 10 minutes.",
-      "Add the garlic, fresh coriander and salt, and cook for 3 more minutes.",
+      "Add the fresh coriander and salt, and cook for 3 more minutes.",
     ],
     tips: [
       "To cook dried beans instead, soak about 85 g overnight and simmer for an hour or more until soft.",
@@ -76,9 +70,9 @@ export default {
       "Грузинское блюдо из красной фасоли, сладкого перца и грецких орехов. Сытное, можно есть без гарнира.",
     steps: [
       "Промойте фасоль в дуршлаге и ошпарьте кипятком из чайника.",
-      "Разогрейте топленое масло в казане или сотейнике и обжарьте морковь, лук и перец до мягкости, около 7 минут.",
+      "Разогрейте топленое масло в казане или сотейнике и обжарьте морковь и перец до мягкости, около 7 минут.",
       "Добавьте фасоль, помидоры, орехи, лавровый лист, базилик, хмели-сунели, молотый кориандр и чили. Накройте крышкой и тушите на тихом огне около 10 минут.",
-      "Добавьте чеснок, кинзу и соль и тушите еще 3 минуты.",
+      "Добавьте кинзу и соль и тушите еще 3 минуты.",
     ],
     tips: [
       "Если хотите сварить фасоль сами, замочите около 85 г сухой фасоли на ночь и варите час или дольше до мягкости.",

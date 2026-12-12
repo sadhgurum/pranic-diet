@@ -22,7 +22,6 @@ export default {
       amount: 0.4,
       substitutes: { india: "oregano" },
     },
-    { ingredient: "garlic", amount: 2.5 },
     {
       ingredient: "parsley",
       amount: 10,
@@ -43,12 +42,12 @@ export default {
     steps: [
       "Warm the ghee in a pot and fry the flour, stirring, until golden.",
       "Pour in the boiling water and stir until smooth.",
-      "Add the tomatoes, salt, pepper, herbs and garlic and bring to the boil.",
+      "Add the tomatoes, salt, pepper and herbs and bring to the boil.",
       "Blend until smooth and simmer for 1 more minute.",
       "Serve with the parsley and crumbled feta, if you like.",
     ],
     tips: [
-      "Garlic-rubbed rye crispbreads go well on the side.",
+      "Rye crispbreads go well on the side.",
       "Half the amount of dried oregano works in place of herbes de Provence.",
     ],
   },
@@ -59,12 +58,12 @@ export default {
     steps: [
       "Разогрейте в кастрюле топленое масло и обжарьте муку, помешивая, до золотистого цвета.",
       "Влейте кипяток и размешайте до однородности.",
-      "Добавьте помидоры, соль, перец, травы и чеснок и доведите до кипения.",
+      "Добавьте помидоры, соль, перец и травы и доведите до кипения.",
       "Пюрируйте блендером и варите еще минуту.",
       "Подавайте с петрушкой и, по желанию, с брынзой.",
     ],
     tips: [
-      "К супу хорошо подать ржаные хлебцы, натертые чесноком.",
+      "К супу хорошо подать ржаные хлебцы.",
       "Вместо прованских трав можно взять вдвое меньше сушеного орегано.",
     ],
   },

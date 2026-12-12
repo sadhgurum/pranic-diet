@@ -17,7 +17,6 @@ export default {
     { ingredient: "coriander-seeds", amount: 0.1 },
     { ingredient: "chilli-flakes", amount: 0.1 },
     { ingredient: "black-pepper", amount: 0.1 },
-    { ingredient: "garlic", amount: 1.5 },
   ],
   en: {
     title: "Hummus",

@@ -59,7 +59,7 @@ So the negative-pranic list is short:
 - garlic
 - onion
 - asafoetida (hing)
-- chilli
+- green chilli
 - aubergine (brinjal, eggplant)
 - coffee
 - tea

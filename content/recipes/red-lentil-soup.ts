@@ -20,7 +20,6 @@ export default {
     { ingredient: "sugar", amount: 1.5 },
     { ingredient: "salt", amount: 4 },
     { ingredient: "chilli-flakes", amount: 0.2, optional: true },
-    { ingredient: "garlic", amount: 5, optional: true },
     {
       ingredient: "coriander",
       amount: 10,
@@ -35,7 +34,7 @@ export default {
       "Rinse the lentils until the water runs clear.",
       "Put them in a pot with the boiling water, cumin, ginger, bay leaf, sugar and chilli, if using. Simmer for 12 to 15 minutes, until soft.",
       "Add the tomatoes and salt, bring back to the boil and turn off the heat.",
-      "Stir in the garlic, if using, and the coriander just before serving.",
+      "Stir in the coriander just before serving.",
     ],
     variations: [
       "For a Thai-Indian version, add 2 tablespoons of desiccated coconut and a little more sugar, or use coconut milk instead of the sugar.",
@@ -49,7 +48,7 @@ export default {
       "Промойте чечевицу до прозрачной воды.",
       "Залейте ее кипятком, добавьте зиру, имбирь, лавровый лист, сахар и, по желанию, чили. Варите 12–15 минут, пока чечевица не станет мягкой.",
       "Добавьте помидоры и соль, доведите до кипения и выключите.",
-      "Перед подачей добавьте чеснок, если используете, и кинзу.",
+      "Перед подачей добавьте кинзу.",
     ],
     variations: [
       "Для тайско-индийского варианта добавьте 2 ст. л. кокосовой стружки и чуть больше сахара или замените сахар кокосовым молоком.",

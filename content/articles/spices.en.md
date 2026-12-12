@@ -87,7 +87,7 @@ Here are the basic spices worth always having in the kitchen, with what each one
 | Lemon                                          | a touch of sourness                          |
 | Fresh herbs (coriander, parsley, dill, rocket) | taste, aroma and a pleasant bitterness       |
 
-Chilli (sharp heat) and garlic (pungent and bitter) are also common in many kitchens; both are negative-pranic.
+Green chilli (sharp heat) and garlic (pungent and bitter) are also common in many kitchens; both are considered negative-pranic. Dried red chilli is used in the Isha Ashram kitchen.
 
 ### For now and then
 

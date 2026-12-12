@@ -22,7 +22,6 @@ export default {
       note: { en: "chopped", ru: "нарезанные" },
     },
     { ingredient: "salt", amount: 5 },
-    { ingredient: "garlic", amount: 4.5 },
     {
       ingredient: "parsley",
       amount: 13,
@@ -38,7 +37,7 @@ export default {
       "Rinse the mung beans.",
       "Put them in a pot with the carrot, boiling water, cumin and bay leaf. Simmer for about 40 minutes, until the beans are soft.",
       "Add the tomatoes and salt, bring back to the boil and turn off the heat.",
-      "Stir in the garlic and parsley just before serving.",
+      "Stir in the parsley just before serving.",
     ],
     tips: [
       "Soak the mung beans overnight and they will cook in about 25 minutes.",
@@ -52,7 +51,7 @@ export default {
       "Промойте маш.",
       "Положите его в кастрюлю с морковью, залейте кипятком, добавьте зиру и лавровый лист. Варите около 40 минут, пока маш не станет мягким.",
       "Добавьте помидоры и соль, доведите до кипения и выключите.",
-      "Перед подачей добавьте чеснок и петрушку.",
+      "Перед подачей добавьте петрушку.",
     ],
     tips: ["Если замочить маш на ночь, он сварится примерно за 25 минут."],
   },
