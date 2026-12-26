@@ -1,20 +1,12 @@
 # Coding standards
 
-Rules for anyone (agent or human) changing this repo. Read `GLOSSARY.md` and `docs/adr/` first.
-
-## Stack
-
-- Node 26, npm, TypeScript run with `tsx`. No UI framework (ADR-0002).
-- Biome formats; oxlint lints; `tsc` typechecks; Vitest tests; dependency-cruiser enforces boundaries.
-- CI on `main` pushes and PRs: `format:check → typecheck → lint → test → build`; `main` deploys to GitHub Pages.
+Rules for anyone (agent or human) changing this repo. No UI framework (ADR-0002). Run `npm run check` before committing; a push to `main` deploys to GitHub Pages.
 
 ## The straitjacket
 
-- Every oxlint category (correctness, suspicious, pedantic, perf, style) is an error, type-aware, plus cherry-picked `restriction` rules (config adapted from mattpocock/sandcastle).
+- Every oxlint category is an error, type-aware (config adapted from mattpocock/sandcastle).
 - **Never write a lint disable comment and never add a per-file rule override.** Fix the code instead. Unused disable directives are errors.
 - The only relaxation is the `content/**` override for rules meaningless on data (ADR-0003). Don't widen it.
-- tsconfig is strict, including `noUncheckedIndexedAccess`, `verbatimModuleSyntax`, `erasableSyntaxOnly`, `noEmitOnError`.
-- Pre-commit (husky + lint-staged) formats staged files with Biome.
 
 ## Where code lives
 
